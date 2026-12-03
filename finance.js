@@ -1,0 +1,200 @@
+const FINANCE = [
+  {
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "meaning": "bank",
+    "sentence": "駅の前に銀行あるよ。",
+    "kana": "えきのまえにぎんこうあるよ。",
+    "romaji": "Eki no mae ni ginkō aru yo.",
+    "english": "There's a bank in front of the station.",
+    "topic": "Everyday banking",
+    "level": "N5"
+  },
+  {
+    "word": "給料",
+    "reading": "きゅうりょう",
+    "meaning": "pay; salary",
+    "sentence": "今日、給料入ったよ。",
+    "kana": "きょう、きゅうりょうはいったよ。",
+    "romaji": "Kyō, kyūryō haitta yo.",
+    "english": "I got paid today.",
+    "topic": "Pay and purchases",
+    "level": "N4"
+  },
+  {
+    "word": "お釣り",
+    "reading": "おつり",
+    "meaning": "change from a purchase",
+    "sentence": "お釣り、百円足りないかも。",
+    "kana": "おつり、ひゃくえんたりないかも。",
+    "romaji": "Otsuri, hyakuen tarinai kamo.",
+    "english": "I think my change is a hundred yen short.",
+    "topic": "Pay and purchases",
+    "level": "N4"
+  },
+  {
+    "word": "レジ袋",
+    "reading": "れじぶくろ",
+    "meaning": "shopping bag at checkout",
+    "sentence": "レジ袋、一枚お願いします。",
+    "kana": "れじぶくろ、いちまいおねがいします。",
+    "romaji": "Rejibukuro, ichimai onegai shimasu.",
+    "english": "One bag, please.",
+    "topic": "Pay and purchases",
+    "level": "N4"
+  },
+  {
+    "word": "口座",
+    "reading": "こうざ",
+    "meaning": "bank account",
+    "sentence": "給料、どの口座に入るの？",
+    "kana": "きゅうりょう、どのこうざにはいるの？",
+    "romaji": "Kyūryō, dono kōza ni hairu no?",
+    "english": "Which account does your pay go into?",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "税金",
+    "reading": "ぜいきん",
+    "meaning": "tax; taxes",
+    "sentence": "税金を引いたら、いくら残る？",
+    "kana": "ぜいきんをひいたら、いくらのこる？",
+    "romaji": "Zeikin o hiitara, ikura nokoru?",
+    "english": "How much is left after taxes?",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "meaning": "importing; imports",
+    "sentence": "この豆、ブラジルから輸入してるんだって。",
+    "kana": "このまめ、ぶらじるからゆにゅうしてるんだって。",
+    "romaji": "Kono mame, Burajiru kara yunyū shiteru n datte.",
+    "english": "Apparently they import these beans from Brazil.",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "輸出",
+    "reading": "ゆしゅつ",
+    "meaning": "exporting; exports",
+    "sentence": "うちのお茶、台湾にも輸出してるよ。",
+    "kana": "うちのおちゃ、たいわんにもゆしゅつしてるよ。",
+    "romaji": "Uchi no ocha, Taiwan ni mo yushutsu shiteru yo.",
+    "english": "We export our tea to Taiwan, too.",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "振込",
+    "reading": "ふりこみ",
+    "meaning": "bank transfer",
+    "sentence": "振込なら、明日の朝でもいいですか？",
+    "kana": "ふりこみなら、あしたのあさでもいいですか？",
+    "romaji": "Furikomi nara, ashita no asa demo ii desu ka?",
+    "english": "If I pay by bank transfer, would tomorrow morning work?",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "信用",
+    "reading": "しんよう",
+    "meaning": "trust; creditworthiness",
+    "sentence": "一度失った信用を取り戻すのって大変だよね。",
+    "kana": "いちどうしなったしんようをとりもどすのってたいへんだよね。",
+    "romaji": "Ichido ushinatta shin'yō o torimodosu no tte taihen da yo ne.",
+    "english": "It's hard to earn back trust once you've lost it.",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "送金",
+    "reading": "そうきん",
+    "meaning": "sending money; remittance",
+    "sentence": "海外に送金すると、手数料はいくらですか？",
+    "kana": "かいがいにそうきんすると、てすうりょうはいくらですか？",
+    "romaji": "Kaigai ni sōkin suru to, tesūryō wa ikura desu ka?",
+    "english": "How much does it cost to send money overseas?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "利子",
+    "reading": "りし",
+    "meaning": "interest on money",
+    "sentence": "この口座って、利子はつくの？",
+    "kana": "このこうざって、りしはつくの？",
+    "romaji": "Kono kōza tte, rishi wa tsuku no?",
+    "english": "Does this account earn interest?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "資金",
+    "reading": "しきん",
+    "meaning": "funds",
+    "sentence": "開店までに、あとどのくらい資金が必要ですか？",
+    "kana": "かいてんまでに、あとどのくらいしきんがひつようですか？",
+    "romaji": "Kaiten made ni, ato dono kurai shikin ga hitsuyō desu ka?",
+    "english": "How much more money do you need before you open?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "資本",
+    "reading": "しほん",
+    "meaning": "capital",
+    "sentence": "今ある資本だけで、もう一店舗出せそうですか？",
+    "kana": "いまあるしほんだけで、もういってんぽだせそうですか？",
+    "romaji": "Ima aru shihon dake de, mō ittenpo dasesō desu ka?",
+    "english": "Could we open another location with our existing capital?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "財務",
+    "reading": "ざいむ",
+    "meaning": "corporate finance; financial affairs",
+    "sentence": "その件は、財務の田中さんに聞いてみます。",
+    "kana": "そのけんは、ざいむのたなかさんにきいてみます。",
+    "romaji": "Sono ken wa, zaimu no Tanaka-san ni kiite mimasu.",
+    "english": "I'll ask Tanaka in finance about that.",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "市場占有率",
+    "reading": "しじょうせんゆうりつ",
+    "meaning": "market share",
+    "sentence": "国内の市場占有率は、去年からほぼ変わっていません。",
+    "kana": "こくないのしじょうせんゆうりつは、きょねんからほぼかわっていません。",
+    "romaji": "Kokunai no shijō sen'yūritsu wa, kyonen kara hobo kawatte imasen.",
+    "english": "Our domestic market share has barely changed since last year.",
+    "topic": "Financial reporting",
+    "level": "N1"
+  },
+  {
+    "word": "運転資金",
+    "reading": "うんてんしきん",
+    "meaning": "working capital",
+    "sentence": "売上は伸びていますが、運転資金にはまだ余裕がありません。",
+    "kana": "うりあげはのびていますが、うんてんしきんにはまだよゆうがありません。",
+    "romaji": "Uriage wa nobite imasu ga, unten shikin ni wa mada yoyū ga arimasen.",
+    "english": "Sales are growing, but our working capital is still tight.",
+    "topic": "Financial reporting",
+    "level": "N1"
+  },
+  {
+    "word": "営業利益",
+    "reading": "えいぎょうりえき",
+    "meaning": "operating profit",
+    "sentence": "原材料が値上がりして、営業利益が少し減りました。",
+    "kana": "げんざいりょうがねあがりして、えいぎょうりえきがすこしへりました。",
+    "romaji": "Genzairyō ga neagari shite, eigyō rieki ga sukoshi herimashita.",
+    "english": "Operating profit fell a little as raw material prices rose.",
+    "topic": "Financial reporting",
+    "level": "N1"
+  }
+];

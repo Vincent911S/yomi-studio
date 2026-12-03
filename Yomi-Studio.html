@@ -1,0 +1,1341 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yomi Studio · Japanese practice</title><style>*{box-sizing:border-box} :root{--ink:#252d46;--red:#ab4539;--bg:#fafaf7;--line:#dcddd5;--muted:#646963;--serif:Georgia,'Yu Mincho',serif}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Segoe UI',Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #cd8652;outline-offset:3px}aside{position:fixed;inset:0 auto 0 0;width:216px;background:#222a42;color:#faf8ef;padding:35px 18px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;margin:0 6px 50px;font:25px var(--serif);letter-spacing:-1px}.brand b{background:#ae5145;border:1px solid #d48372;box-shadow:inset 0 0 0 3px #ae5145,inset 0 0 0 4px #d48372;font:27px/40px var(--serif);width:40px;text-align:center}.navlabel,.eyebrow{font:600 11px/1.5 'Segoe UI',sans-serif;letter-spacing:1.8px}.navlabel{color:#b6bac6;margin:0 14px 12px}nav button{display:flex;align-items:center;gap:12px;text-align:left;width:100%;border:0;background:none;color:#cfd2db;border-radius:6px;padding:12px 14px;margin-bottom:6px;font-size:15px}nav button.active{background:#3c435b;color:white;box-shadow:inset 3px 0 #d88972}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}footer{margin-top:auto;border-top:1px solid #44495b;padding:20px 4px 0;display:flex;align-items:center;gap:12px}small{display:block;font-size:13px;color:var(--muted)}footer small{color:#bdc0cb}.avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#e3d6be;color:#303344;font:20px var(--serif)}main{margin-left:216px}header{padding:17px 4.5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}header i{font-style:normal;padding:0 10px;color:#999}header strong{color:var(--ink);font-weight:500}.date{display:flex;gap:8px;align-items:center}#view{max-width:1500px;margin:auto;padding:28px 4.5% 60px}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 30px/1.18 var(--serif)}h1{font-size:clamp(36px,3vw,52px);letter-spacing:-1.7px}h2{font-size:26px;letter-spacing:-.6px}h3{font-size:22px}.intro{margin:5px 0 22px;color:var(--muted)}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #cfcebf;border-radius:9px;background:#f1ecdc;min-height:246px;display:flex;align-items:center}.hero canvas{position:absolute;right:0;top:0;width:52%;height:100%;z-index:-1}.heroText{padding:28px 3.3%;width:55%}.eyebrow{color:var(--red);display:flex;align-items:center;gap:8px}.hero h2{font-size:clamp(32px,3vw,49px);margin:10px 0}.hero p{color:#525750;max-width:390px;font-size:15px}.btn{background:var(--red);border:1px solid var(--red);color:white;padding:10px 19px;border-radius:5px;font-weight:600;display:inline-flex;align-items:center;gap:8px}.hero .btn{margin:17px 0 0}.meta{font-size:13px;color:#606659;margin-left:12px}.cols{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;margin:20px 0}.panel,.path{background:#fff;border:1px solid var(--line);border-radius:8px}.panel{padding:21px 24px}.panelTitle{display:flex;align-items:center;justify-content:space-between;gap:10px}.panelTitle svg{color:#7a7d77}.wordRow{display:flex;align-items:center;gap:22px;margin:18px 0 13px}.tile{display:grid;place-items:center;background-color:#f5f2e7;background-image:linear-gradient(90deg,transparent 49.4%,#dedacc 50%,transparent 50.6%),linear-gradient(transparent 49.4%,#dedacc 50%,transparent 50.6%);border:1px solid #dcd8c9;border-radius:5px;min-width:88px;height:80px;font:36px var(--serif)}.jp{font-family:'Yu Mincho','Noto Serif JP',serif}.wordRow strong{font-size:19px}.sample{border-top:1px solid var(--line);padding-top:12px;font-size:17px}.sample small{margin-top:4px}.meter{height:7px;border-radius:6px;background:#e8e9e2;overflow:hidden;margin:9px 0 16px}.meter b{display:block;background:#77836a;height:100%}.goal{margin:21px 0 0;display:flex;justify-content:space-between;font-size:14px}.stats{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:12px}.stats b{font:25px var(--serif);display:block}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:26px 0 13px}.pathgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.path{padding:15px;display:flex;flex-direction:column;gap:6px}.path.current{border-color:#bcb5a2;background:#f7f5ed}.path .mark{font:23px var(--serif);color:#7c816f}.pill{font-size:12px;color:#746248}.link{border:0;background:none;padding:0;color:var(--red);font-size:14px}.list{display:grid;gap:10px}.list article{padding:15px 20px}.list summary{cursor:pointer}.search{padding:10px;width:100%;border:1px solid var(--line);border-radius:5px;margin:8px 0 16px}dialog{width:min(540px,92vw);padding:28px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--bg)}dialog::backdrop{background:#1b2134aa}.question{font-size:48px;text-align:center;margin:20px 0}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}.choice{padding:12px;border:1px solid var(--line);background:white;border-radius:6px;color:var(--ink)}.choice.correct{background:#e4ecdf;border-color:#698463}.choice.wrong{background:#f8e5e1;border-color:var(--red)}.feedback{margin:14px 0}.detail{margin:12px 0}.dim{color:var(--muted)}@media(max-width:1100px){aside{width:185px}.brand{font-size:22px}main{margin-left:185px}.meta{display:block;margin:6px 0 0}.heroText{width:57%}.path{padding:12px}.panel{padding:18px}}@media(max-width:760px){aside{position:static;width:auto;padding:12px 16px;display:block}.brand{margin:0 0 10px}.brand b{line-height:30px;width:30px;font-size:21px}.navlabel,footer{display:none}nav{display:flex}nav button{justify-content:center;padding:8px 5px;margin:0;font-size:13px;gap:5px}nav button.active{box-shadow:inset 0 -2px #d88972}main{margin:0}header{padding:12px 4%}#view{padding:20px 4%}.cols{grid-template-columns:1fr}.pathgrid{grid-template-columns:1fr 1fr}.heroText{width:65%;padding:19px}.hero canvas{width:43%}.hero h2{font-size:30px}.hero p{font-size:14px}.hero{min-height:240px}.date svg{display:none}}
+</style><style>.deskTitle,.unit,.result,.actions,.filters{display:flex;align-items:center;gap:12px}.deskTitle,.result{justify-content:space-between}.xpBadge{background:#f6ecd5;border:1px solid #ddc993;border-radius:20px;padding:6px 14px;color:#725526;font-weight:650;white-space:nowrap}.actions,.filters{flex-wrap:wrap;margin:16px 0 0}.hero .btn{margin:0}.outline,.filters button{background:#fffaf0;border:1px solid #bcad96;border-radius:5px;color:var(--ink);font-weight:600;padding:10px 15px}.filters button{background:#fff;padding:6px 13px}.filters button[aria-pressed=true]{background:var(--ink);color:white}.example{border-top:1px solid var(--line);padding-top:12px}.example p{font-size:19px}.example small,.romaji{margin-top:4px}.romaji{display:block;font-size:14px;color:#795243;font-style:italic}.jlpt-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.jlpt-path .path{text-align:left;color:var(--ink)}.jlpt-path .path:disabled{color:#626760;background:#f2f3ee;cursor:default}.jlpt-path .current{border:1px solid #bd7560;box-shadow:inset 0 3px #bd7560}.level-id{font:23px Georgia,serif}.unit{padding:13px 16px}.unitNo{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#f0efe7;color:#6f644f;flex-shrink:0}.unitActions{display:flex;gap:14px;margin-left:auto}.studyFace{text-align:center;padding:18px 8px;background:#f4f1e7;border:1px solid #dad5c4;border-radius:9px}.studyFace .question{margin:8px 0}.studyFace.turned{animation:flip-in .24s ease-out}.result{color:#784f36;background:#f3eee1;padding:8px 12px;border-radius:5px}.wide{justify-content:center;width:100%;margin-top:15px}.endStamp{font-size:36px;color:#b57833}.matchBoard{display:grid;grid-template-columns:1fr 1fr;gap:10px}.matchBoard .choice{min-height:48px}.matchBoard [aria-pressed=true]{box-shadow:0 0 0 2px var(--red)}.matchBoard .correct{opacity:.65}.matchNote{min-height:28px;margin:12px 0 0}.gameLink{margin-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:3px}dialog{max-height:90dvh;overflow:auto}nav button span{width:20px;text-align:center}button:hover:not(:disabled){filter:brightness(.96)}@keyframes flip-in{from{transform:perspective(500px) rotateY(20deg);opacity:.45}to{transform:rotateY(0);opacity:1}}@media(prefers-reduced-motion:reduce){.studyFace.turned{animation:none}}@media(max-width:850px){.jlpt-path{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}.heroText{width:64%}}@media(max-width:540px){.hero canvas{width:36%}.heroText{width:74%}.xpBadge{padding:4px 9px;font-size:14px}.jlpt-path{grid-template-columns:repeat(3,minmax(0,1fr))}.sectionhead{gap:12px}.sectionhead small{text-align:right}.unitActions{flex-direction:column;gap:4px}.hero h2{font-size:30px}.hero .actions{gap:6px}.actions button{font-size:14px;padding:8px 10px}}
+.routeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.routeGrid .btn{margin-top:12px}.routeTitle{display:flex;align-items:center;gap:12px;margin:12px 0}.routeTitle .tile{min-width:50px;height:50px;font-size:25px}.topicBanner{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:1px solid #d1d4c9;border-radius:7px;background:#eef0e8;padding:15px 20px;color:var(--ink)}.topicBanner b{font-size:14px}.topicBanner strong{font:22px Georgia,serif}@media(max-width:500px){nav button{font-size:12px}nav button span{display:none}}.odds{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:13px;margin:8px 0}.pack0{background:#faf2e8}.pack1{background:#efeff7}.btn:disabled{opacity:.55;cursor:default}.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:11px}.print{display:grid;text-align:center;align-content:center;gap:4px;border:1px solid #c6cabe;border-radius:8px;background:#f2f3eb;padding:12px 5px;min-height:155px}.print b{font:38px Georgia,serif}.print span{font-size:13px}.rarity1{background:#e1efe7;border-color:#a4c8ae}.rarity2{background:#e4e9fa;border-color:#a3b1d5}.rarity3{background:linear-gradient(145deg,#ffedbb,#efd3ae,#faf1cd);border-color:#c5a563}.print.missing{background:#f3f2ee;border-style:dashed;color:#696b68}.reveal .print{animation:flip-in .35s ease-out}@media(prefers-reduced-motion:reduce){.reveal .print{animation:none}}@media(max-width:760px){nav{flex-wrap:wrap}nav button{width:auto;flex:1}}</style></head>
+<body><aside><div class="brand"><b lang="ja">読</b><span>Yomi Studio</span></div><div class="navlabel">WORKSPACE</div><nav id="nav"></nav><footer><span class="avatar">V</span><div>Vincent<small>Personal workspace</small></div></footer></aside><main><header><span>Workspace <i>/</i> <strong id="crumb">Study desk</strong></span><span class="date" id="date"></span></header><section id="view"></section></main><dialog id="lesson" aria-label="Study session"><div id="practice"></div></dialog><script>const WORDS = [
+  {
+    "word": "予定",
+    "reading": "よてい",
+    "meaning": "plans",
+    "sentence": "明日って何か予定ある？",
+    "kana": "あしたってなにかよていある？",
+    "english": "Got any plans tomorrow?",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Ashita tte nanika yotei aru?"
+  },
+  {
+    "word": "今度",
+    "reading": "こんど",
+    "meaning": "next time",
+    "sentence": "今度、一緒に行こうよ。",
+    "kana": "こんど、いっしょにいこうよ。",
+    "english": "Let's go together next time.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Kondo, issho ni ikō yo."
+  },
+  {
+    "word": "週末",
+    "reading": "しゅうまつ",
+    "meaning": "weekend",
+    "sentence": "週末はずっと家にいたよ。",
+    "kana": "しゅうまつはずっとうちにいたよ。",
+    "english": "I was home all weekend.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Shūmatsu wa zutto uchi ni ita yo."
+  },
+  {
+    "word": "近所",
+    "reading": "きんじょ",
+    "meaning": "neighborhood",
+    "sentence": "近所においしいパン屋ができたよ。",
+    "kana": "きんじょにおいしいぱんやができたよ。",
+    "english": "A good bakery just opened in my neighborhood.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Kinjo ni oishii pan'ya ga dekita yo."
+  },
+  {
+    "word": "返信",
+    "reading": "へんしん",
+    "meaning": "reply",
+    "sentence": "返信遅くなってごめん！",
+    "kana": "へんしんおそくなってごめん！",
+    "english": "Sorry it took me so long to reply!",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N3",
+    "romaji": "Henshin osoku natte gomen!"
+  },
+  {
+    "word": "気分",
+    "reading": "きぶん",
+    "meaning": "mood",
+    "sentence": "今日はラーメンって気分。",
+    "kana": "きょうはらーめんってきぶん。",
+    "english": "I'm in the mood for ramen today.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Kyō wa rāmen tte kibun."
+  },
+  {
+    "word": "用事",
+    "reading": "ようじ",
+    "meaning": "something to do",
+    "sentence": "先に帰るね。ちょっと用事があって。",
+    "kana": "さきにかえるね。ちょっとようじがあって。",
+    "english": "I'm heading out. I've got something to take care of.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Saki ni kaeru ne. Chotto yōji ga atte."
+  },
+  {
+    "word": "場所",
+    "reading": "ばしょ",
+    "meaning": "place",
+    "sentence": "待ち合わせの場所、あとで送るね。",
+    "kana": "まちあわせのばしょ、あとでおくるね。",
+    "english": "I'll send you the meetup spot later.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Machiawase no basho, ato de okuru ne."
+  },
+  {
+    "word": "夕方",
+    "reading": "ゆうがた",
+    "meaning": "late afternoon",
+    "sentence": "夕方なら空いてるよ。",
+    "kana": "ゆうがたならあいてるよ。",
+    "english": "I'm free in the late afternoon.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Yūgata nara aiteru yo."
+  },
+  {
+    "word": "写真",
+    "reading": "しゃしん",
+    "meaning": "photo",
+    "sentence": "昨日の写真、送ってくれる？",
+    "kana": "きのうのしゃしん、おくってくれる？",
+    "english": "Can you send me yesterday's photos?",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N5",
+    "romaji": "Kinō no shashin, okutte kureru?"
+  },
+  {
+    "word": "注文",
+    "reading": "ちゅうもん",
+    "meaning": "order",
+    "sentence": "注文もう決めた？",
+    "kana": "ちゅうもんもうきめた？",
+    "english": "Know what you're gonna order?",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N4",
+    "romaji": "Chūmon mō kimeta?"
+  },
+  {
+    "word": "財布",
+    "reading": "さいふ",
+    "meaning": "wallet",
+    "sentence": "やば、財布忘れた。",
+    "kana": "やば、さいふわすれた。",
+    "english": "Oh crap, I forgot my wallet.",
+    "tier": 1,
+    "topic": "Everyday plans",
+    "level": "N5",
+    "romaji": "Yaba, saifu wasureta."
+  },
+  {
+    "word": "待ち合わせ",
+    "reading": "まちあわせ",
+    "meaning": "meeting up",
+    "sentence": "待ち合わせ、駅前でいい？",
+    "kana": "まちあわせ、えきまえでいい？",
+    "english": "Wanna meet out front of the station?",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Machiawase, ekimae de ii?"
+  },
+  {
+    "word": "改札",
+    "reading": "かいさつ",
+    "meaning": "ticket gate",
+    "sentence": "改札出たとこで待ってるね。",
+    "kana": "かいさつでたとこでまってるね。",
+    "english": "I'll wait just outside the ticket gates.",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Kaisatsu deta toko de matteru ne."
+  },
+  {
+    "word": "乗り換え",
+    "reading": "のりかえ",
+    "meaning": "transfer",
+    "sentence": "新宿で乗り換えだよね？",
+    "kana": "しんじゅくでのりかえだよね？",
+    "english": "We change trains at Shinjuku, right?",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N4",
+    "romaji": "Shinjuku de norikae da yo ne?"
+  },
+  {
+    "word": "混雑",
+    "reading": "こんざつ",
+    "meaning": "crowding",
+    "sentence": "混雑を避けたいし、ちょっと早めに出ようか。",
+    "kana": "こんざつをさけたいし、ちょっとはやめにでようか。",
+    "english": "Wanna head out a little early to beat the crowds?",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Konzatsu o saketai shi, chotto hayame ni deyō ka."
+  },
+  {
+    "word": "終電",
+    "reading": "しゅうでん",
+    "meaning": "last train",
+    "sentence": "そろそろ出ないと終電逃すよ。",
+    "kana": "そろそろでないとしゅうでんのがすよ。",
+    "english": "We'll miss the last train if we don't leave soon.",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Sorosoro denai to shūden nogasu yo."
+  },
+  {
+    "word": "寄り道",
+    "reading": "よりみち",
+    "meaning": "stop along the way",
+    "sentence": "帰りにちょっと寄り道していい？",
+    "kana": "かえりにちょっとよりみちしていい？",
+    "english": "Mind if we make a quick stop on the way back?",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N2",
+    "romaji": "Kaeri ni chotto yorimichi shite ii?"
+  },
+  {
+    "word": "片道",
+    "reading": "かたみち",
+    "meaning": "one way",
+    "sentence": "うちからだと片道一時間くらいかな。",
+    "kana": "うちからだとかたみちいちじかんくらいかな。",
+    "english": "It's about an hour each way from my place.",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Uchi kara da to katamichi ichijikan kurai kana."
+  },
+  {
+    "word": "行き先",
+    "reading": "いきさき",
+    "meaning": "destination",
+    "sentence": "行き先、まだ決めてないんだ。",
+    "kana": "いきさき、まだきめてないんだ。",
+    "english": "I still haven't decided where I'm going.",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Ikisaki, mada kimetenai n da."
+  },
+  {
+    "word": "坂道",
+    "reading": "さかみち",
+    "meaning": "hill",
+    "sentence": "この坂道、けっこうきついね。",
+    "kana": "このさかみち、けっこうきついね。",
+    "english": "This hill's pretty rough, huh?",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N3",
+    "romaji": "Kono sakamichi, kekkō kitsui ne."
+  },
+  {
+    "word": "運賃",
+    "reading": "うんちん",
+    "meaning": "fare",
+    "sentence": "バスの運賃、また上がったんだって。",
+    "kana": "ばすのうんちん、またあがったんだって。",
+    "english": "I heard bus fares went up again.",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N2",
+    "romaji": "Basu no unchin, mata agatta n datte."
+  },
+  {
+    "word": "穴場",
+    "reading": "あなば",
+    "meaning": "hidden gem",
+    "sentence": "ここ、実は夜景の穴場なんだよ。",
+    "kana": "ここ、じつはやけいのあなばなんだよ。",
+    "english": "This is actually a great little spot for the night view.",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N1",
+    "romaji": "Koko, jitsu wa yakei no anaba nan da yo."
+  },
+  {
+    "word": "合流",
+    "reading": "ごうりゅう",
+    "meaning": "joining up",
+    "sentence": "先に行ってて。あとで合流する！",
+    "kana": "さきにいってて。あとでごうりゅうする！",
+    "english": "Go on ahead. I'll catch up with you later!",
+    "tier": 2,
+    "topic": "Getting around",
+    "level": "N2",
+    "romaji": "Saki ni ittete. Ato de gōryū suru!"
+  },
+  {
+    "word": "打ち合わせ",
+    "reading": "うちあわせ",
+    "meaning": "meeting",
+    "sentence": "午後の打ち合わせ、三時からでしたっけ？",
+    "kana": "ごごのうちあわせ、さんじからでしたっけ？",
+    "english": "Our afternoon meeting starts at three, right?",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N3",
+    "romaji": "Gogo no uchiawase, sanji kara deshitakke?"
+  },
+  {
+    "word": "締め切り",
+    "reading": "しめきり",
+    "meaning": "deadline",
+    "sentence": "締め切り、金曜まで延ばせそうですか？",
+    "kana": "しめきり、きんようまでのばせそうですか？",
+    "english": "Do you think we could move the deadline to Friday?",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N3",
+    "romaji": "Shimekiri, kin'yō made nobasesō desu ka?"
+  },
+  {
+    "word": "見積もり",
+    "reading": "みつもり",
+    "meaning": "estimate",
+    "sentence": "見積もりが届いたら共有しますね。",
+    "kana": "みつもりがとどいたらきょうゆうしますね。",
+    "english": "I'll share the quote when it comes in.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N2",
+    "romaji": "Mitsumori ga todoitara kyōyū shimasu ne."
+  },
+  {
+    "word": "担当",
+    "reading": "たんとう",
+    "meaning": "being in charge",
+    "sentence": "この件、どなたが担当ですか？",
+    "kana": "このけん、どなたがたんとうですか？",
+    "english": "Who's handling this?",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N3",
+    "romaji": "Kono ken, donata ga tantō desu ka?"
+  },
+  {
+    "word": "進捗",
+    "reading": "しんちょく",
+    "meaning": "progress",
+    "sentence": "進捗だけ先に教えてもらえますか？",
+    "kana": "しんちょくだけさきにおしえてもらえますか？",
+    "english": "Could you give me a quick progress update first?",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N1",
+    "romaji": "Shinchoku dake saki ni oshiete moraemasu ka?"
+  },
+  {
+    "word": "提出",
+    "reading": "ていしゅつ",
+    "meaning": "submission",
+    "sentence": "資料、今日中に提出します。",
+    "kana": "しりょう、きょうじゅうにていしゅつします。",
+    "english": "I'll get the materials to you by the end of today.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N3",
+    "romaji": "Shiryō, kyōjū ni teishutsu shimasu."
+  },
+  {
+    "word": "調整",
+    "reading": "ちょうせい",
+    "meaning": "coordination",
+    "sentence": "日程はこっちで調整しますね。",
+    "kana": "にっていはこっちでちょうせいしますね。",
+    "english": "I'll coordinate the dates on my end.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N2",
+    "romaji": "Nittei wa kotchi de chōsei shimasu ne."
+  },
+  {
+    "word": "確認",
+    "reading": "かくにん",
+    "meaning": "checking",
+    "sentence": "念のため、数字だけ確認させてください。",
+    "kana": "ねんのため、すうじだけかくにんさせてください。",
+    "english": "Let me double-check the numbers, just to be safe.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N3",
+    "romaji": "Nen no tame, sūji dake kakunin sasete kudasai."
+  },
+  {
+    "word": "負担",
+    "reading": "ふたん",
+    "meaning": "burden",
+    "sentence": "それだと現場の負担が大きいですね。",
+    "kana": "それだとげんばのふたんがおおきいですね。",
+    "english": "That would put a lot on the people doing the work.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N2",
+    "romaji": "Sore da to genba no futan ga ōkii desu ne."
+  },
+  {
+    "word": "優先",
+    "reading": "ゆうせん",
+    "meaning": "priority",
+    "sentence": "今日はこっちの案件を優先しましょう。",
+    "kana": "きょうはこっちのあんけんをゆうせんしましょう。",
+    "english": "Let's tackle this project first today.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N2",
+    "romaji": "Kyō wa kotchi no anken o yūsen shimashō."
+  },
+  {
+    "word": "予算",
+    "reading": "よさん",
+    "meaning": "budget",
+    "sentence": "この案なら予算内でいけそうです。",
+    "kana": "このあんならよさんないでいけそうです。",
+    "english": "I think we can stay within budget with this option.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N3",
+    "romaji": "Kono an nara yosannai de ikesō desu."
+  },
+  {
+    "word": "取引先",
+    "reading": "とりひきさき",
+    "meaning": "business partner",
+    "sentence": "取引先から折り返しがありました。",
+    "kana": "とりひきさきからおりかえしがありました。",
+    "english": "Our business partner called back.",
+    "tier": 3,
+    "topic": "At work",
+    "level": "N2",
+    "romaji": "Torihikisaki kara orikaeshi ga arimashita."
+  },
+  {
+    "word": "資金繰り",
+    "reading": "しきんぐり",
+    "meaning": "cash flow management",
+    "sentence": "入金が遅れると、来月の資金繰りが厳しくなります。",
+    "kana": "にゅうきんがおくれると、らいげつのしきんぐりがきびしくなります。",
+    "english": "If the payment comes in late, cash will be tight next month.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N1",
+    "romaji": "Nyūkin ga okureru to, raigetsu no shikinguri ga kibishiku narimasu."
+  },
+  {
+    "word": "売上高",
+    "reading": "うりあげだか",
+    "meaning": "sales revenue",
+    "sentence": "売上高は伸びていますが、利益は横ばいです。",
+    "kana": "うりあげだかはのびていますが、りえきはよこばいです。",
+    "english": "Revenue is growing, but profit is flat.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N1",
+    "romaji": "Uriagedaka wa nobite imasu ga, rieki wa yokobai desu."
+  },
+  {
+    "word": "融資",
+    "reading": "ゆうし",
+    "meaning": "lending",
+    "sentence": "追加の融資について、銀行に相談してみます。",
+    "kana": "ついかのゆうしについて、ぎんこうにそうだんしてみます。",
+    "english": "I'll talk to the bank about getting an additional loan.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N1",
+    "romaji": "Tsuika no yūshi ni tsuite, ginkō ni sōdan shite mimasu."
+  },
+  {
+    "word": "利回り",
+    "reading": "りまわり",
+    "meaning": "yield",
+    "sentence": "手数料を引くと、実際の利回りはどれくらいですか？",
+    "kana": "てすうりょうをひくと、じっさいのりまわりはどれくらいですか？",
+    "english": "What's the actual yield after fees?",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N1",
+    "romaji": "Tesūryō o hiku to, jissai no rimawari wa dore kurai desu ka?"
+  },
+  {
+    "word": "為替",
+    "reading": "かわせ",
+    "meaning": "foreign exchange",
+    "sentence": "今期は為替の影響がかなり大きかったですね。",
+    "kana": "こんきはかわせのえいきょうがかなりおおきかったですね。",
+    "english": "Exchange rates had quite an impact this period.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N2",
+    "romaji": "Konki wa kawase no eikyō ga kanari ōkikatta desu ne."
+  },
+  {
+    "word": "採算",
+    "reading": "さいさん",
+    "meaning": "profitability",
+    "sentence": "この価格だと、採算が取れません。",
+    "kana": "このかかくだと、さいさんがとれません。",
+    "english": "We can't turn a profit at this price.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N1",
+    "romaji": "Kono kakaku da to, saisan ga toremasen."
+  },
+  {
+    "word": "需要",
+    "reading": "じゅよう",
+    "meaning": "demand",
+    "sentence": "需要が戻るまで、もう少しかかりそうです。",
+    "kana": "じゅようがもどるまで、もうすこしかかりそうです。",
+    "english": "It looks like it'll take a little longer for demand to recover.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N2",
+    "romaji": "Juyō ga modoru made, mō sukoshi kakarisō desu."
+  },
+  {
+    "word": "残高",
+    "reading": "ざんだか",
+    "meaning": "balance",
+    "sentence": "支払いの前に、口座の残高を確認しておきます。",
+    "kana": "しはらいのまえに、こうざのざんだかをかくにんしておきます。",
+    "english": "I'll check the account balance before we make the payment.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N2",
+    "romaji": "Shiharai no mae ni, kōza no zandaka o kakunin shite okimasu."
+  },
+  {
+    "word": "損失",
+    "reading": "そんしつ",
+    "meaning": "loss",
+    "sentence": "ここで売ると、損失が確定します。",
+    "kana": "ここでうると、そんしつがかくていします。",
+    "english": "If we sell here, we'll lock in the loss.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N2",
+    "romaji": "Koko de uru to, sonshitsu ga kakutei shimasu."
+  },
+  {
+    "word": "業績",
+    "reading": "ぎょうせき",
+    "meaning": "business results",
+    "sentence": "今期の業績は、当初の予想を上回りそうです。",
+    "kana": "こんきのぎょうせきは、とうしょのよそうをうわまわりそうです。",
+    "english": "This period's results look set to beat our initial forecast.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N1",
+    "romaji": "Konki no gyōseki wa, tōsho no yosō o uwamawarisō desu."
+  },
+  {
+    "word": "金利",
+    "reading": "きんり",
+    "meaning": "interest rate",
+    "sentence": "金利が上がると、利払いの負担も増えます。",
+    "kana": "きんりがあがると、りばらいのふたんもふえます。",
+    "english": "If interest rates rise, interest payments will weigh more heavily on us.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N2",
+    "romaji": "Kinri ga agaru to, ribarai no futan mo fuemasu."
+  },
+  {
+    "word": "見通し",
+    "reading": "みとおし",
+    "meaning": "outlook",
+    "sentence": "来期の見通しについては、まだ何とも言えません。",
+    "kana": "らいきのみとおしについては、まだなんともいえません。",
+    "english": "It's still too early to say how next period will look.",
+    "tier": 4,
+    "topic": "Business & finance",
+    "level": "N2",
+    "romaji": "Raiki no mitōshi ni tsuite wa, mada nantomo iemasen."
+  }
+];
+</script><script>function landscape(canvas){
+ const c=canvas.getContext('2d'),w=860,h=432;canvas.width=w;canvas.height=h;c.scale(1,1);
+ let seed=91;function rand(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
+ function shape(points,color){c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fillStyle=color;c.fill()}
+ c.fillStyle='#b85442';c.beginPath();c.arc(580,105,64,0,7);c.fill();
+ function ridge(points,col){shape([...points,[900,450],[-10,450]],col)}
+ ridge([[50,312],[175,262],[212,267],[312,207],[355,222],[437,171],[515,208],[643,164],[730,190],[860,143]],'#b8baab');
+ let fuji=[[95,330],[217,278],[299,234],[361,178],[422,103],[441,91],[459,95],[478,88],[501,106],[547,167],[596,206],[692,260],[819,291],[890,322]];
+ ridge(fuji,'#596777');shape([[361,178],[422,103],[441,91],[459,95],[478,88],[501,106],[547,167],[505,136],[523,170],[479,124],[481,147],[462,117],[430,153],[438,125],[395,165],[406,140]],'#ebe7d8');
+ for(let i=0;i<140;i++){let x=420+rand()*79,y=110+rand()*40;let d=(x-458)*2.7+rand()*62-31;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+d*.45,y+56,x+d*1.7,y+103+rand()*24);c.strokeStyle='rgba(224,225,207,.16)';c.lineWidth=rand()*1.6+.4;c.stroke()}
+ function hill(base,amp,shift,col){let p=[];for(let x=-8;x<=872;x+=4){let y=base+amp*Math.sin(x/130+shift)+8*Math.sin(x/41+shift)+3*Math.sin(x/19);p.push([x,y])}ridge(p,col);return p}
+ hill(271,31,1.5,'#929b91');hill(296,32,.1,'#6a7b79');let near=hill(345,32,3,'#424f5b');
+ function pine(x,y,s){c.strokeStyle='#354353';c.lineWidth=s*1.4;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-30*s);c.stroke();for(let k=0;k<4;k++){let top=y-(33-k*5)*s;shape([[x,top],[x-(2.6+k*1.4)*s,top+(7+k)*s],[x+.8*s,top+(5+k)*s],[x+(3+k*1.2)*s,top+(7+k)*s]],'#354353')}}
+ near.forEach(([x,y])=>{if(x>440&&rand()>.28)pine(x,y+2,.35+rand()*.65+(x-440)/720)});
+ hill(407,33,2.5,'#303d4d');for(let i=0;i<16000;i++){c.fillStyle=rand()>.5?'rgba(255,245,211,.16)':'rgba(37,40,37,.10)';c.fillRect(rand()*w,rand()*h,rand()*2+.6,1)}
+ let fade=c.createLinearGradient(0,0,180,0);fade.addColorStop(0,'#f1ecdc');fade.addColorStop(1,'rgba(241,236,220,0)');c.fillStyle=fade;c.fillRect(0,0,180,h);
+ c.fillStyle='#a54c3c';c.fillRect(791,30,34,57);c.strokeStyle='#f2ddc3';c.lineWidth=1;c.strokeRect(794,33,28,51);c.font='21px serif';c.fillStyle='#f2ddc3';c.fillText('富',797,54);c.fillText('士',797,77)
+}
+</script><script>const N5 = [
+  {"word":"一つ","reading":"ひとつ","meaning":"one thing","sentence":"これ、一つください。","kana":"これ、ひとつください。","romaji":"Kore, hitotsu kudasai.","english":"One of these, please.","topic":"Counting things","level":"N5"},
+  {"word":"二つ","reading":"ふたつ","meaning":"two things","sentence":"おにぎり、二つ買ってきたよ。","kana":"おにぎり、ふたつかってきたよ。","romaji":"Onigiri, futatsu katte kita yo.","english":"I got us two rice balls.","topic":"Counting things","level":"N5"},
+  {"word":"三つ","reading":"みっつ","meaning":"three things","sentence":"卵、あと三つあるよ。","kana":"たまご、あとみっつあるよ。","romaji":"Tamago, ato mittsu aru yo.","english":"We’ve got three eggs left.","topic":"Counting things","level":"N5"},
+  {"word":"四つ","reading":"よっつ","meaning":"four things","sentence":"いちご、四つ食べていい？","kana":"いちご、よっつたべていい？","romaji":"Ichigo, yottsu tabete ii?","english":"Can I have four strawberries?","topic":"Counting things","level":"N5"},
+  {"word":"五つ","reading":"いつつ","meaning":"five things","sentence":"お皿、五つ出してくれる？","kana":"おさら、いつつだしてくれる？","romaji":"Osara, itsutsu dashite kureru?","english":"Can you put out five plates?","topic":"Counting things","level":"N5"},
+  {"word":"六つ","reading":"むっつ","meaning":"six things","sentence":"パン、全部で六つあるよ。","kana":"ぱん、ぜんぶでむっつあるよ。","romaji":"Pan, zenbu de muttsu aru yo.","english":"There are six pieces of bread altogether.","topic":"Counting things","level":"N5"},
+  {"word":"七つ","reading":"ななつ","meaning":"seven things","sentence":"箱、七つもあるの？","kana":"はこ、ななつもあるの？","romaji":"Hako, nanatsu mo aru no?","english":"There are seven whole boxes?","topic":"Counting things","level":"N5"},
+  {"word":"八つ","reading":"やっつ","meaning":"eight things","sentence":"たこ焼き、八つ入ってるよ。","kana":"たこやき、やっつはいってるよ。","romaji":"Takoyaki, yattsu haitteru yo.","english":"There are eight takoyaki in here.","topic":"Counting things","level":"N5"},
+  {"word":"九つ","reading":"ここのつ","meaning":"nine things","sentence":"クッキー、九つ焼けたよ。","kana":"くっきー、ここのつやけたよ。","romaji":"Kukkī, kokonotsu yaketa yo.","english":"Nine cookies just came out of the oven.","topic":"Counting things","level":"N5"},
+  {"word":"十日","reading":"とおか","meaning":"the tenth day of the month","sentence":"十日なら空いてるよ。","kana":"とおかならあいてるよ。","romaji":"Tōka nara aiteru yo.","english":"I’m free on the tenth.","topic":"Counting things","level":"N5"},
+  {"word":"百円","reading":"ひゃくえん","meaning":"one hundred yen","sentence":"これ、百円だったよ。","kana":"これ、ひゃくえんだったよ。","romaji":"Kore, hyaku en datta yo.","english":"This was a hundred yen.","topic":"Prices & time","level":"N5"},
+  {"word":"千円","reading":"せんえん","meaning":"one thousand yen","sentence":"千円で足りるかな。","kana":"せんえんでたりるかな。","romaji":"Sen en de tariru kana.","english":"I wonder if a thousand yen is enough.","topic":"Prices & time","level":"N5"},
+  {"word":"一万円","reading":"いちまんえん","meaning":"ten thousand yen","sentence":"一万円しか持ってない。","kana":"いちまんえんしかもってない。","romaji":"Ichiman en shika mottenai.","english":"I’ve only got a ten-thousand-yen bill.","topic":"Prices & time","level":"N5"},
+  {"word":"何時","reading":"なんじ","meaning":"what time","sentence":"明日、何時に会う？","kana":"あした、なんじにあう？","romaji":"Ashita, nanji ni au?","english":"What time should we meet tomorrow?","topic":"Prices & time","level":"N5"},
+  {"word":"五分","reading":"ごふん","meaning":"five minutes","sentence":"あと五分で着くよ。","kana":"あとごふんでつくよ。","romaji":"Ato gofun de tsuku yo.","english":"I’ll be there in five minutes.","topic":"Prices & time","level":"N5"},
+  {"word":"半分","reading":"はんぶん","meaning":"half","sentence":"これ、半分ずつにしよ。","kana":"これ、はんぶんずつにしよ。","romaji":"Kore, hanbun zutsu ni shiyo.","english":"Let’s split this in half.","topic":"Prices & time","level":"N5"},
+  {"word":"午前","reading":"ごぜん","meaning":"morning; a.m.","sentence":"午前の授業、休みだって。","kana":"ごぜんのじゅぎょう、やすみだって。","romaji":"Gozen no jugyō, yasumi datte.","english":"Apparently our morning class is canceled.","topic":"Prices & time","level":"N5"},
+  {"word":"午後","reading":"ごご","meaning":"afternoon; p.m.","sentence":"午後なら家にいるよ。","kana":"ごごならいえにいるよ。","romaji":"Gogo nara ie ni iru yo.","english":"I’ll be home in the afternoon.","topic":"Prices & time","level":"N5"},
+  {"word":"今","reading":"いま","meaning":"now","sentence":"今、どこにいる？","kana":"いま、どこにいる？","romaji":"Ima, doko ni iru?","english":"Where are you now?","topic":"Prices & time","level":"N5"},
+  {"word":"毎日","reading":"まいにち","meaning":"every day","sentence":"最近、毎日ここに来てる。","kana":"さいきん、まいにちここにきてる。","romaji":"Saikin, mainichi koko ni kiteru.","english":"I’ve been coming here every day lately.","topic":"Prices & time","level":"N5"},
+  {"word":"今日","reading":"きょう","meaning":"today","sentence":"今日、何食べたい？","kana":"きょう、なにたべたい？","romaji":"Kyō, nani tabetai?","english":"What do you want to eat today?","topic":"Making plans","level":"N5"},
+  {"word":"明日","reading":"あした","meaning":"tomorrow","sentence":"明日、空いてる？","kana":"あした、あいてる？","romaji":"Ashita, aiteru?","english":"Are you free tomorrow?","topic":"Making plans","level":"N5"},
+  {"word":"来年","reading":"らいねん","meaning":"next year","sentence":"来年、日本に行くよ。","kana":"らいねん、にほんにいくよ。","romaji":"Rainen, Nihon ni iku yo.","english":"I’m going to Japan next year.","topic":"Making plans","level":"N5"},
+  {"word":"今月","reading":"こんげつ","meaning":"this month","sentence":"今月、いつ休み？","kana":"こんげつ、いつやすみ？","romaji":"Kongetsu, itsu yasumi?","english":"When do you have time off this month?","topic":"Making plans","level":"N5"},
+  {"word":"火曜日","reading":"かようび","meaning":"Tuesday","sentence":"火曜日、一緒に行かない？","kana":"かようび、いっしょにいかない？","romaji":"Kayōbi, issho ni ikanai?","english":"Want to go together on Tuesday?","topic":"Making plans","level":"N5"},
+  {"word":"水曜日","reading":"すいようび","meaning":"Wednesday","sentence":"水曜日はバイトなんだ。","kana":"すいようびはばいとなんだ。","romaji":"Suiyōbi wa baito nan da.","english":"I work on Wednesdays.","topic":"Making plans","level":"N5"},
+  {"word":"木曜日","reading":"もくようび","meaning":"Thursday","sentence":"じゃあ、木曜日にしよう。","kana":"じゃあ、もくようびにしよう。","romaji":"Jā, mokuyōbi ni shiyō.","english":"Then let’s do Thursday.","topic":"Making plans","level":"N5"},
+  {"word":"金曜日","reading":"きんようび","meaning":"Friday","sentence":"金曜日、飲みに行く？","kana":"きんようび、のみにいく？","romaji":"Kin'yōbi, nomi ni iku?","english":"Want to grab drinks on Friday?","topic":"Making plans","level":"N5"},
+  {"word":"土曜日","reading":"どようび","meaning":"Saturday","sentence":"土曜日は昼まで寝てた。","kana":"どようびはひるまでねてた。","romaji":"Doyōbi wa hiru made neteta.","english":"I slept until noon on Saturday.","topic":"Making plans","level":"N5"},
+  {"word":"日曜日","reading":"にちようび","meaning":"Sunday","sentence":"日曜日、迎えに行くよ。","kana":"にちようび、むかえにいくよ。","romaji":"Nichiyōbi, mukae ni iku yo.","english":"I’ll come pick you up on Sunday.","topic":"Making plans","level":"N5"},
+  {"word":"人","reading":"ひと","meaning":"person","sentence":"あの人、誰だっけ？","kana":"あのひと、だれだっけ？","romaji":"Ano hito, dare dakke?","english":"Who’s that again?","topic":"Family & people","level":"N5"},
+  {"word":"男の子","reading":"おとこのこ","meaning":"boy","sentence":"あの男の子、弟なの？","kana":"あのおとこのこ、おとうとなの？","romaji":"Ano otoko no ko, otōto na no?","english":"Is that boy your little brother?","topic":"Family & people","level":"N5"},
+  {"word":"女の子","reading":"おんなのこ","meaning":"girl","sentence":"あの女の子、歌うまいね。","kana":"あのおんなのこ、うたうまいね。","romaji":"Ano onna no ko, uta umai ne.","english":"That girl’s a great singer.","topic":"Family & people","level":"N5"},
+  {"word":"子ども","reading":"こども","meaning":"child; kid","sentence":"子どものころ、ここに住んでた。","kana":"こどものころ、ここにすんでた。","romaji":"Kodomo no koro, koko ni sundeta.","english":"I lived here as a kid.","topic":"Family & people","level":"N5"},
+  {"word":"父","reading":"ちち","meaning":"my father","sentence":"父は今、仕事中です。","kana":"ちちはいま、しごとちゅうです。","romaji":"Chichi wa ima, shigotochū desu.","english":"My dad’s at work right now.","topic":"Family & people","level":"N5"},
+  {"word":"母","reading":"はは","meaning":"my mother","sentence":"母も京都の出身です。","kana":"ははもきょうとのしゅっしんです。","romaji":"Haha mo Kyōto no shusshin desu.","english":"My mom’s from Kyoto too.","topic":"Family & people","level":"N5"},
+  {"word":"友だち","reading":"ともだち","meaning":"friend","sentence":"友だちも呼んでいい？","kana":"ともだちもよんでいい？","romaji":"Tomodachi mo yonde ii?","english":"Can I invite my friend too?","topic":"Family & people","level":"N5"},
+  {"word":"名前","reading":"なまえ","meaning":"name","sentence":"名前、なんて読むの？","kana":"なまえ、なんてよむの？","romaji":"Namae, nante yomu no?","english":"How do you pronounce your name?","topic":"Family & people","level":"N5"},
+  {"word":"先生","reading":"せんせい","meaning":"teacher","sentence":"先生、ちょっといいですか？","kana":"せんせい、ちょっといいですか？","romaji":"Sensei, chotto ii desu ka?","english":"Do you have a minute, sensei?","topic":"Family & people","level":"N5"},
+  {"word":"学生","reading":"がくせい","meaning":"student","sentence":"今はまだ学生なんだ。","kana":"いまはまだがくせいなんだ。","romaji":"Ima wa mada gakusei nan da.","english":"I’m still a student.","topic":"Family & people","level":"N5"},
+  {"word":"上","reading":"うえ","meaning":"on top; above","sentence":"鍵、机の上にあるよ。","kana":"かぎ、つくえのうえにあるよ。","romaji":"Kagi, tsukue no ue ni aru yo.","english":"Your keys are on the desk.","topic":"Finding your way","level":"N5"},
+  {"word":"下","reading":"した","meaning":"under; below","sentence":"バッグ、椅子の下だよ。","kana":"ばっぐ、いすのしただよ。","romaji":"Baggu, isu no shita da yo.","english":"Your bag’s under the chair.","topic":"Finding your way","level":"N5"},
+  {"word":"中","reading":"なか","meaning":"inside","sentence":"車の中で待ってるね。","kana":"くるまのなかでまってるね。","romaji":"Kuruma no naka de matteru ne.","english":"I’ll wait in the car.","topic":"Finding your way","level":"N5"},
+  {"word":"外","reading":"そと","meaning":"outside","sentence":"もう外にいるよ。","kana":"もうそとにいるよ。","romaji":"Mō soto ni iru yo.","english":"I’m already outside.","topic":"Finding your way","level":"N5"},
+  {"word":"右","reading":"みぎ","meaning":"right","sentence":"次の角、右だよ。","kana":"つぎのかど、みぎだよ。","romaji":"Tsugi no kado, migi da yo.","english":"Go right at the next corner.","topic":"Finding your way","level":"N5"},
+  {"word":"左","reading":"ひだり","meaning":"left","sentence":"ここ、左で合ってる？","kana":"ここ、ひだりであってる？","romaji":"Koko, hidari de atteru?","english":"We turn left here, right?","topic":"Finding your way","level":"N5"},
+  {"word":"前","reading":"まえ","meaning":"in front; before","sentence":"お店の前で待ってる。","kana":"おみせのまえでまってる。","romaji":"Omise no mae de matteru.","english":"I’m waiting in front of the shop.","topic":"Finding your way","level":"N5"},
+  {"word":"東口","reading":"ひがしぐち","meaning":"east exit","sentence":"東口で会おう。","kana":"ひがしぐちであおう。","romaji":"Higashiguchi de aō.","english":"Let’s meet at the east exit.","topic":"Finding your way","level":"N5"},
+  {"word":"西口","reading":"にしぐち","meaning":"west exit","sentence":"西口のほうが近いよ。","kana":"にしぐちのほうがちかいよ。","romaji":"Nishiguchi no hō ga chikai yo.","english":"The west exit is closer.","topic":"Finding your way","level":"N5"},
+  {"word":"北口","reading":"きたぐち","meaning":"north exit","sentence":"北口まで来られる？","kana":"きたぐちまでこられる？","romaji":"Kitaguchi made korareru?","english":"Can you get to the north exit?","topic":"Finding your way","level":"N5"},
+  {"word":"南口","reading":"みなみぐち","meaning":"south exit","sentence":"南口にコンビニあるよ。","kana":"みなみぐちにこんびにあるよ。","romaji":"Minamiguchi ni konbini aru yo.","english":"There’s a convenience store at the south exit.","topic":"Finding your way","level":"N5"},
+  {"word":"駅","reading":"えき","meaning":"station","sentence":"駅まで一緒に歩く？","kana":"えきまでいっしょにあるく？","romaji":"Eki made issho ni aruku?","english":"Want to walk to the station together?","topic":"Around town","level":"N5"},
+  {"word":"電車","reading":"でんしゃ","meaning":"train","sentence":"電車、もう来たよ。","kana":"でんしゃ、もうきたよ。","romaji":"Densha, mō kita yo.","english":"The train’s already here.","topic":"Around town","level":"N5"},
+  {"word":"車","reading":"くるま","meaning":"car","sentence":"今日、車で来たよ。","kana":"きょう、くるまできたよ。","romaji":"Kyō, kuruma de kita yo.","english":"I drove here today.","topic":"Around town","level":"N5"},
+  {"word":"道","reading":"みち","meaning":"road; way","sentence":"この道、夜は暗いよ。","kana":"このみち、よるはくらいよ。","romaji":"Kono michi, yoru wa kurai yo.","english":"This road gets dark at night.","topic":"Around town","level":"N5"},
+  {"word":"店","reading":"みせ","meaning":"shop; place to eat","sentence":"この店、よく来るの？","kana":"このみせ、よくくるの？","romaji":"Kono mise, yoku kuru no?","english":"Do you come to this place often?","topic":"Around town","level":"N5"},
+  {"word":"学校","reading":"がっこう","meaning":"school","sentence":"学校、何時に終わる？","kana":"がっこう、なんじにおわる？","romaji":"Gakkō, nanji ni owaru?","english":"What time does school end?","topic":"Around town","level":"N5"},
+  {"word":"会社","reading":"かいしゃ","meaning":"company; workplace","sentence":"会社、駅から近いの？","kana":"かいしゃ、えきからちかいの？","romaji":"Kaisha, eki kara chikai no?","english":"Is your office close to the station?","topic":"Around town","level":"N5"},
+  {"word":"本屋","reading":"ほんや","meaning":"bookstore","sentence":"帰りに本屋に寄ろう。","kana":"かえりにほんやによろう。","romaji":"Kaeri ni hon'ya ni yorō.","english":"Let’s stop by the bookstore on the way home.","topic":"Around town","level":"N5"},
+  {"word":"国","reading":"くに","meaning":"country","sentence":"どこの国に行きたい？","kana":"どこのくににいきたい？","romaji":"Doko no kuni ni ikitai?","english":"Which country do you want to visit?","topic":"Around town","level":"N5"},
+  {"word":"日本語","reading":"にほんご","meaning":"Japanese language","sentence":"日本語で話してみよう。","kana":"にほんごではなしてみよう。","romaji":"Nihongo de hanashite miyō.","english":"Let’s try speaking Japanese.","topic":"Around town","level":"N5"},
+  {"word":"山","reading":"やま","meaning":"mountain","sentence":"あの山、登ったことある？","kana":"あのやま、のぼったことある？","romaji":"Ano yama, nobotta koto aru?","english":"Have you climbed that mountain?","topic":"Outdoors & weather","level":"N5"},
+  {"word":"川","reading":"かわ","meaning":"river","sentence":"川の近くで休もう。","kana":"かわのちかくでやすもう。","romaji":"Kawa no chikaku de yasumō.","english":"Let’s take a break by the river.","topic":"Outdoors & weather","level":"N5"},
+  {"word":"雨","reading":"あめ","meaning":"rain","sentence":"雨、やんだみたい。","kana":"あめ、やんだみたい。","romaji":"Ame, yanda mitai.","english":"Looks like the rain stopped.","topic":"Outdoors & weather","level":"N5"},
+  {"word":"天気","reading":"てんき","meaning":"weather","sentence":"今日、いい天気だね。","kana":"きょう、いいてんきだね。","romaji":"Kyō, ii tenki da ne.","english":"Nice weather today, huh?","topic":"Outdoors & weather","level":"N5"},
+  {"word":"空","reading":"そら","meaning":"sky","sentence":"今日の空、きれいだね。","kana":"きょうのそら、きれいだね。","romaji":"Kyō no sora, kirei da ne.","english":"The sky looks beautiful today.","topic":"Outdoors & weather","level":"N5"},
+  {"word":"水","reading":"みず","meaning":"water","sentence":"水、もう少しいる？","kana":"みず、もうすこしいる？","romaji":"Mizu, mō sukoshi iru?","english":"Want a little more water?","topic":"Outdoors & weather","level":"N5"},
+  {"word":"花","reading":"はな","meaning":"flower","sentence":"この花、いいにおい。","kana":"このはな、いいにおい。","romaji":"Kono hana, ii nioi.","english":"This flower smells nice.","topic":"Outdoors & weather","level":"N5"},
+  {"word":"魚","reading":"さかな","meaning":"fish","sentence":"魚、焼いて食べよう。","kana":"さかな、やいてたべよう。","romaji":"Sakana, yaite tabeyō.","english":"Let’s grill the fish.","topic":"Outdoors & weather","level":"N5"},
+  {"word":"白い","reading":"しろい","meaning":"white","sentence":"あの白い車、うちのだよ。","kana":"あのしろいくるま、うちのだよ。","romaji":"Ano shiroi kuruma, uchi no da yo.","english":"That white car is ours.","topic":"Outdoors & weather","level":"N5"},
+  {"word":"長い","reading":"ながい","meaning":"long","sentence":"この橋、長いね。","kana":"このはし、ながいね。","romaji":"Kono hashi, nagai ne.","english":"This bridge is long, huh?","topic":"Outdoors & weather","level":"N5"},
+  {"word":"行く","reading":"いく","meaning":"to go","sentence":"コンビニ行くけど、何かいる？","kana":"こんびにいくけど、なにかいる？","romaji":"Konbini iku kedo, nanika iru?","english":"I’m going to the convenience store. Want anything?","topic":"Everyday actions","level":"N5"},
+  {"word":"来る","reading":"くる","meaning":"to come","sentence":"明日、うちに来る？","kana":"あした、うちにくる？","romaji":"Ashita, uchi ni kuru?","english":"Want to come over tomorrow?","topic":"Everyday actions","level":"N5"},
+  {"word":"入る","reading":"はいる","meaning":"to go in","sentence":"この店、入る？","kana":"このみせ、はいる？","romaji":"Kono mise, hairu?","english":"Want to go into this shop?","topic":"Everyday actions","level":"N5"},
+  {"word":"出る","reading":"でる","meaning":"to leave; go out","sentence":"今から家を出るよ。","kana":"いまからいえをでるよ。","romaji":"Ima kara ie o deru yo.","english":"I’m heading out now.","topic":"Everyday actions","level":"N5"},
+  {"word":"休む","reading":"やすむ","meaning":"to rest; take time off","sentence":"今日はもう休むね。","kana":"きょうはもうやすむね。","romaji":"Kyō wa mō yasumu ne.","english":"I’m calling it a day.","topic":"Everyday actions","level":"N5"},
+  {"word":"食べる","reading":"たべる","meaning":"to eat","sentence":"残り、食べる？","kana":"のこり、たべる？","romaji":"Nokori, taberu?","english":"Want the rest?","topic":"Everyday actions","level":"N5"},
+  {"word":"飲む","reading":"のむ","meaning":"to drink","sentence":"コーヒー飲む？","kana":"こーひーのむ？","romaji":"Kōhī nomu?","english":"Want some coffee?","topic":"Everyday actions","level":"N5"},
+  {"word":"買う","reading":"かう","meaning":"to buy","sentence":"これ、自分で買うよ。","kana":"これ、じぶんでかうよ。","romaji":"Kore, jibun de kau yo.","english":"I’ll buy this one myself.","topic":"Everyday actions","level":"N5"},
+  {"word":"見る","reading":"みる","meaning":"to watch; look","sentence":"あとで一緒に見る？","kana":"あとでいっしょにみる？","romaji":"Ato de issho ni miru?","english":"Want to watch it together later?","topic":"Everyday actions","level":"N5"},
+  {"word":"聞く","reading":"きく","meaning":"to listen; ask","sentence":"ちょっと先生に聞くね。","kana":"ちょっとせんせいにきくね。","romaji":"Chotto sensei ni kiku ne.","english":"I’ll go ask the teacher real quick.","topic":"Everyday actions","level":"N5"},
+  {"word":"話す","reading":"はなす","meaning":"to speak; talk","sentence":"続きはあとで話すね。","kana":"つづきはあとではなすね。","romaji":"Tsuzuki wa ato de hanasu ne.","english":"I’ll tell you the rest later.","topic":"Talking & describing","level":"N5"},
+  {"word":"言う","reading":"いう","meaning":"to say","sentence":"それ、日本語でなんて言うの？","kana":"それ、にほんごでなんていうの？","romaji":"Sore, Nihongo de nante iu no?","english":"How do you say that in Japanese?","topic":"Talking & describing","level":"N5"},
+  {"word":"書く","reading":"かく","meaning":"to write","sentence":"ここに名前を書くの？","kana":"ここになまえをかくの？","romaji":"Koko ni namae o kaku no?","english":"Do I write my name here?","topic":"Talking & describing","level":"N5"},
+  {"word":"読む","reading":"よむ","meaning":"to read","sentence":"この漢字、どう読むの？","kana":"このかんじ、どうよむの？","romaji":"Kono kanji, dō yomu no?","english":"How do you read this kanji?","topic":"Talking & describing","level":"N5"},
+  {"word":"大きい","reading":"おおきい","meaning":"big","sentence":"このサイズ、ちょっと大きいかな。","kana":"このさいず、ちょっとおおきいかな。","romaji":"Kono saizu, chotto ōkii kana.","english":"I think this size might be a little big.","topic":"Talking & describing","level":"N5"},
+  {"word":"小さい","reading":"ちいさい","meaning":"small","sentence":"もう少し小さいの、ありますか？","kana":"もうすこしちいさいの、ありますか？","romaji":"Mō sukoshi chiisai no, arimasu ka?","english":"Do you have one that’s a little smaller?","topic":"Talking & describing","level":"N5"},
+  {"word":"高い","reading":"たかい","meaning":"expensive; high","sentence":"これ、けっこう高いね。","kana":"これ、けっこうたかいね。","romaji":"Kore, kekkō takai ne.","english":"This is pretty expensive.","topic":"Talking & describing","level":"N5"},
+  {"word":"安い","reading":"やすい","meaning":"inexpensive","sentence":"こっちのほうが安いよ。","kana":"こっちのほうがやすいよ。","romaji":"Kotchi no hō ga yasui yo.","english":"This one’s cheaper.","topic":"Talking & describing","level":"N5"},
+  {"word":"新しい","reading":"あたらしい","meaning":"new","sentence":"新しいスマホ、どう？","kana":"あたらしいすまほ、どう？","romaji":"Atarashii sumaho, dō?","english":"How’s your new phone?","topic":"Talking & describing","level":"N5"},
+  {"word":"古い","reading":"ふるい","meaning":"old","sentence":"この写真、古いね。","kana":"このしゃしん、ふるいね。","romaji":"Kono shashin, furui ne.","english":"This photo is old, huh?","topic":"Talking & describing","level":"N5"},
+];
+</script><script>const MIDDLE = [
+  {"word":"予定","reading":"よてい","meaning":"plans","sentence":"明日の予定、もう決まった？","kana":"あしたのよてい、もうきまった？","romaji":"Ashita no yotei, mō kimatta?","english":"Got your plans sorted for tomorrow?","topic":"Making plans","level":"N4"},
+  {"word":"今度","reading":"こんど","meaning":"next time","sentence":"今度、一緒に行こうよ。","kana":"こんど、いっしょにいこうよ。","romaji":"Kondo, issho ni ikō yo.","english":"Let's go together next time.","topic":"Making plans","level":"N4"},
+  {"word":"週末","reading":"しゅうまつ","meaning":"weekend","sentence":"週末は何してる？","kana":"しゅうまつはなにしてる？","romaji":"Shūmatsu wa nani shiteru?","english":"What are you up to this weekend?","topic":"Making plans","level":"N4"},
+  {"word":"用事","reading":"ようじ","meaning":"something to take care of","sentence":"夕方ちょっと用事があって。","kana":"ゆうがたちょっとようじがあって。","romaji":"Yūgata chotto yōji ga atte.","english":"I've got something to take care of this evening.","topic":"Making plans","level":"N4"},
+  {"word":"場所","reading":"ばしょ","meaning":"place","sentence":"待つ場所、ここでいい？","kana":"まつばしょ、ここでいい？","romaji":"Matsu basho, koko de ii?","english":"Is this a good spot to wait?","topic":"Making plans","level":"N4"},
+  {"word":"夕方","reading":"ゆうがた","meaning":"late afternoon","sentence":"夕方には家にいるよ。","kana":"ゆうがたにはいえにいるよ。","romaji":"Yūgata ni wa ie ni iru yo.","english":"I'll be home by late afternoon.","topic":"Making plans","level":"N4"},
+  {"word":"近所","reading":"きんじょ","meaning":"neighborhood","sentence":"近所にいいパン屋があるよ。","kana":"きんじょにいいぱんやがあるよ。","romaji":"Kinjo ni ii pan'ya ga aru yo.","english":"There's a good bakery in my neighborhood.","topic":"Around town","level":"N4"},
+  {"word":"駅前","reading":"えきまえ","meaning":"in front of the station","sentence":"駅前でお茶しない？","kana":"えきまえでおちゃしない？","romaji":"Ekimae de ocha shinai?","english":"Want to grab tea near the station?","topic":"Around town","level":"N4"},
+  {"word":"道順","reading":"みちじゅん","meaning":"directions","sentence":"駅までの道順、わかる？","kana":"えきまでのみちじゅん、わかる？","romaji":"Eki made no michijun, wakaru?","english":"Do you know the way to the station?","topic":"Around town","level":"N4"},
+  {"word":"信号","reading":"しんごう","meaning":"traffic light","sentence":"次の信号を右だよ。","kana":"つぎのしんごうをみぎだよ。","romaji":"Tsugi no shingō o migi da yo.","english":"Turn right at the next light.","topic":"Around town","level":"N4"},
+  {"word":"通り","reading":"とおり","meaning":"street","sentence":"この通り、夜は静かだね。","kana":"このとおり、よるはしずかだね。","romaji":"Kono tōri, yoru wa shizuka da ne.","english":"This street's quiet at night, huh?","topic":"Around town","level":"N4"},
+  {"word":"運転","reading":"うんてん","meaning":"driving","sentence":"帰りは私が運転するよ。","kana":"かえりはわたしがうんてんするよ。","romaji":"Kaeri wa watashi ga unten suru yo.","english":"I'll drive on the way back.","topic":"Around town","level":"N4"},
+  {"word":"財布","reading":"さいふ","meaning":"wallet","sentence":"財布、車に置いてきた。","kana":"さいふ、くるまにおいてきた。","romaji":"Saifu, kuruma ni oite kita.","english":"I left my wallet in the car.","topic":"At a shop","level":"N4"},
+  {"word":"値段","reading":"ねだん","meaning":"price","sentence":"これ、値段が書いてないね。","kana":"これ、ねだんがかいてないね。","romaji":"Kore, nedan ga kaite nai ne.","english":"There's no price on this one.","topic":"At a shop","level":"N4"},
+  {"word":"売り場","reading":"うりば","meaning":"sales floor or section","sentence":"お酒の売り場って何階ですか？","kana":"おさけのうりばってなんがいですか？","romaji":"Osake no uriba tte nangai desu ka?","english":"Which floor sells alcohol?","topic":"At a shop","level":"N4"},
+  {"word":"店員","reading":"てんいん","meaning":"shop assistant","sentence":"店員さんに聞いてみよう。","kana":"てんいんさんにきいてみよう。","romaji":"Ten'in-san ni kiite miyō.","english":"Let's ask someone who works here.","topic":"At a shop","level":"N4"},
+  {"word":"小銭","reading":"こぜに","meaning":"loose change","sentence":"小銭、少しある？","kana":"こぜに、すこしある？","romaji":"Kozeni, sukoshi aru?","english":"Got any change?","topic":"At a shop","level":"N4"},
+  {"word":"袋","reading":"ふくろ","meaning":"bag","sentence":"袋は一枚で大丈夫です。","kana":"ふくろはいちまいでだいじょうぶです。","romaji":"Fukuro wa ichimai de daijōbu desu.","english":"One bag is fine, thanks.","topic":"At a shop","level":"N4"},
+  {"word":"注文","reading":"ちゅうもん","meaning":"order","sentence":"注文、もう決まった？","kana":"ちゅうもん、もうきまった？","romaji":"Chūmon, mō kimatta?","english":"Know what you're ordering yet?","topic":"Eating out","level":"N4"},
+  {"word":"料理","reading":"りょうり","meaning":"cooking or a dish","sentence":"この料理、家でも作れそう。","kana":"このりょうり、いえでもつくれそう。","romaji":"Kono ryōri, ie demo tsukuresō.","english":"I think I could make this at home.","topic":"Eating out","level":"N4"},
+  {"word":"味","reading":"あじ","meaning":"taste","sentence":"これ、どんな味？","kana":"これ、どんなあじ？","romaji":"Kore, donna aji?","english":"What's this taste like?","topic":"Eating out","level":"N4"},
+  {"word":"席","reading":"せき","meaning":"seat","sentence":"窓の近くの席、空いてるよ。","kana":"まどのちかくのせき、あいてるよ。","romaji":"Mado no chikaku no seki, aiteru yo.","english":"There's a seat free by the window.","topic":"Eating out","level":"N4"},
+  {"word":"予約","reading":"よやく","meaning":"reservation","sentence":"土曜なら予約したほうがいいよ。","kana":"どようならよやくしたほうがいいよ。","romaji":"Doyō nara yoyaku shita hō ga ii yo.","english":"If it's Saturday, you'd better book.","topic":"Eating out","level":"N4"},
+  {"word":"別々","reading":"べつべつ","meaning":"separately","sentence":"お会計、別々でもいいですか？","kana":"おかいけい、べつべつでもいいですか？","romaji":"Okaikei, betsubetsu demo ii desu ka?","english":"Could we pay separately?","topic":"Eating out","level":"N4"},
+  {"word":"授業","reading":"じゅぎょう","meaning":"class","sentence":"今日の授業、何時まで？","kana":"きょうのじゅぎょう、なんじまで？","romaji":"Kyō no jugyō, nanji made?","english":"What time does class end today?","topic":"Class and conversation","level":"N4"},
+  {"word":"宿題","reading":"しゅくだい","meaning":"homework","sentence":"宿題、もう出した？","kana":"しゅくだい、もうだした？","romaji":"Shukudai, mō dashita?","english":"Did you turn in your homework yet?","topic":"Class and conversation","level":"N4"},
+  {"word":"質問","reading":"しつもん","meaning":"question","sentence":"一つ質問してもいいですか？","kana":"ひとつしつもんしてもいいですか？","romaji":"Hitotsu shitsumon shite mo ii desu ka?","english":"Could I ask a question?","topic":"Class and conversation","level":"N4"},
+  {"word":"意味","reading":"いみ","meaning":"meaning","sentence":"今の言葉、どういう意味？","kana":"いまのことば、どういういみ？","romaji":"Ima no kotoba, dō iu imi?","english":"What does that word you just used mean?","topic":"Class and conversation","level":"N4"},
+  {"word":"発音","reading":"はつおん","meaning":"pronunciation","sentence":"この言葉の発音、合ってる？","kana":"このことばのはつおん、あってる？","romaji":"Kono kotoba no hatsuon, atteru?","english":"Am I pronouncing this word right?","topic":"Class and conversation","level":"N4"},
+  {"word":"練習","reading":"れんしゅう","meaning":"practice","sentence":"あとで少し練習しよう。","kana":"あとですこしれんしゅうしよう。","romaji":"Ato de sukoshi renshū shiyō.","english":"Let's practice a bit later.","topic":"Class and conversation","level":"N4"},
+  {"word":"気分","reading":"きぶん","meaning":"mood or how you feel","sentence":"今日は出かけたい気分。","kana":"きょうはでかけたいきぶん。","romaji":"Kyō wa dekaketai kibun.","english":"I feel like going out today.","topic":"Everyday check-ins","level":"N4"},
+  {"word":"心配","reading":"しんぱい","meaning":"worry","sentence":"心配してくれてありがと。","kana":"しんぱいしてくれてありがと。","romaji":"Shinpai shite kurete arigato.","english":"Thanks for looking out for me.","topic":"Everyday check-ins","level":"N4"},
+  {"word":"連絡","reading":"れんらく","meaning":"getting in touch","sentence":"着いたら連絡して。","kana":"ついたられんらくして。","romaji":"Tsuitara renraku shite.","english":"Let me know when you get there.","topic":"Everyday check-ins","level":"N4"},
+  {"word":"写真","reading":"しゃしん","meaning":"photo","sentence":"昨日の写真、あとで送るね。","kana":"きのうのしゃしん、あとでおくるね。","romaji":"Kinō no shashin, ato de okuru ne.","english":"I'll send you yesterday's photos later.","topic":"Everyday check-ins","level":"N4"},
+  {"word":"久しぶり","reading":"ひさしぶり","meaning":"for the first time in a while","sentence":"久しぶりにみんなで集まろうよ。","kana":"ひさしぶりにみんなであつまろうよ。","romaji":"Hisashiburi ni minna de atsumarō yo.","english":"It's been a while. Let's all get together.","topic":"Everyday check-ins","level":"N4"},
+  {"word":"都合","reading":"つごう","meaning":"availability or convenience","sentence":"来週ならいつ都合いい？","kana":"らいしゅうならいつつごういい？","romaji":"Raishū nara itsu tsugō ii?","english":"When works for you next week?","topic":"Everyday check-ins","level":"N4"},
+  {"word":"待ち合わせ","reading":"まちあわせ","meaning":"meeting up","sentence":"待ち合わせは改札の前にしよう。","kana":"まちあわせはかいさつのまえにしよう。","romaji":"Machiawase wa kaisatsu no mae ni shiyō.","english":"Let's meet in front of the ticket gates.","topic":"Travel connections","level":"N3"},
+  {"word":"改札","reading":"かいさつ","meaning":"ticket gate","sentence":"どっちの改札にいる？","kana":"どっちのかいさつにいる？","romaji":"Dotchi no kaisatsu ni iru?","english":"Which ticket gate are you at?","topic":"Travel connections","level":"N3"},
+  {"word":"乗り換え","reading":"のりかえ","meaning":"transfer","sentence":"京都まで乗り換えなしで行けるよ。","kana":"きょうとまでのりかえなしでいけるよ。","romaji":"Kyōto made norikae nashi de ikeru yo.","english":"You can get to Kyoto without changing trains.","topic":"Travel connections","level":"N3"},
+  {"word":"終電","reading":"しゅうでん","meaning":"last train","sentence":"終電、まだ間に合うかな。","kana":"しゅうでん、まだまにあうかな。","romaji":"Shūden, mada maniau kana.","english":"Think we can still catch the last train?","topic":"Travel connections","level":"N3"},
+  {"word":"片道","reading":"かたみち","meaning":"one way","sentence":"ここから片道でどのくらい？","kana":"ここからかたみちでどのくらい？","romaji":"Koko kara katamichi de dono kurai?","english":"How long does it take one way from here?","topic":"Travel connections","level":"N3"},
+  {"word":"往復","reading":"おうふく","meaning":"round trip","sentence":"往復で二時間くらいだよ。","kana":"おうふくでにじかんくらいだよ。","romaji":"Ōfuku de nijikan kurai da yo.","english":"It's about two hours there and back.","topic":"Travel connections","level":"N3"},
+  {"word":"混雑","reading":"こんざつ","meaning":"crowding","sentence":"朝の混雑を避けて行こう。","kana":"あさのこんざつをさけていこう。","romaji":"Asa no konzatsu o sakete ikō.","english":"Let's go when we can avoid the morning rush.","topic":"Out and about","level":"N3"},
+  {"word":"行き先","reading":"いきさき","meaning":"destination","sentence":"行き先、まだ決めてないんだ。","kana":"いきさき、まだきめてないんだ。","romaji":"Ikisaki, mada kimete nain da.","english":"I haven't picked a destination yet.","topic":"Out and about","level":"N3"},
+  {"word":"寄り道","reading":"よりみち","meaning":"detour or stop along the way","sentence":"ちょっと寄り道して帰ろうよ。","kana":"ちょっとよりみちしてかえろうよ。","romaji":"Chotto yorimichi shite kaerō yo.","english":"Let's make a little stop on the way home.","topic":"Out and about","level":"N3"},
+  {"word":"目印","reading":"めじるし","meaning":"landmark","sentence":"赤い看板が目印だよ。","kana":"あかいかんばんがめじるしだよ。","romaji":"Akai kanban ga mejirushi da yo.","english":"Look for the red sign.","topic":"Out and about","level":"N3"},
+  {"word":"運賃","reading":"うんちん","meaning":"fare","sentence":"空港までの運賃っていくら？","kana":"くうこうまでのうんちんっていくら？","romaji":"Kūkō made no unchin tte ikura?","english":"How much is the fare to the airport?","topic":"Out and about","level":"N3"},
+  {"word":"観光","reading":"かんこう","meaning":"sightseeing","sentence":"午前中だけ観光しようか。","kana":"ごぜんちゅうだけかんこうしようか。","romaji":"Gozenchū dake kankō shiyō ka.","english":"Shall we just do some sightseeing in the morning?","topic":"Out and about","level":"N3"},
+  {"word":"返信","reading":"へんしん","meaning":"reply","sentence":"返信遅くなってごめん。","kana":"へんしんおそくなってごめん。","romaji":"Henshin osoku natte gomen.","english":"Sorry it took me a while to get back to you.","topic":"Keeping in touch","level":"N3"},
+  {"word":"相談","reading":"そうだん","meaning":"asking for advice","sentence":"ちょっと相談に乗ってくれる？","kana":"ちょっとそうだんにのってくれる？","romaji":"Chotto sōdan ni notte kureru?","english":"Could I get your advice on something?","topic":"Keeping in touch","level":"N3"},
+  {"word":"伝言","reading":"でんごん","meaning":"message to pass on","sentence":"伝言、お願いできますか？","kana":"でんごん、おねがいできますか？","romaji":"Dengon, onegai dekimasu ka?","english":"Could you pass on a message?","topic":"Keeping in touch","level":"N3"},
+  {"word":"誤解","reading":"ごかい","meaning":"misunderstanding","sentence":"それ、たぶん誤解だよ。","kana":"それ、たぶんごかいだよ。","romaji":"Sore, tabun gokai da yo.","english":"I think that's a misunderstanding.","topic":"Keeping in touch","level":"N3"},
+  {"word":"理由","reading":"りゆう","meaning":"reason","sentence":"そう思った理由、聞いてもいい？","kana":"そうおもったりゆう、きいてもいい？","romaji":"Sō omotta riyū, kiite mo ii?","english":"Can I ask what made you think that?","topic":"Keeping in touch","level":"N3"},
+  {"word":"誘い","reading":"さそい","meaning":"invitation","sentence":"せっかくの誘いだし、行ってみようかな。","kana":"せっかくのさそいだし、いってみようかな。","romaji":"Sekkaku no sasoi da shi, itte miyō kana.","english":"They went out of their way to invite me. Maybe I'll go.","topic":"Keeping in touch","level":"N3"},
+  {"word":"打ち合わせ","reading":"うちあわせ","meaning":"coordination meeting","sentence":"明日の打ち合わせ、何時からですか？","kana":"あしたのうちあわせ、なんじからですか？","romaji":"Ashita no uchiawase, nanji kara desu ka?","english":"What time does tomorrow's meeting start?","topic":"Working together","level":"N3"},
+  {"word":"担当","reading":"たんとう","meaning":"being in charge","sentence":"受付は私が担当します。","kana":"うけつけはわたしがたんとうします。","romaji":"Uketsuke wa watashi ga tantō shimasu.","english":"I'll take care of reception.","topic":"Working together","level":"N3"},
+  {"word":"確認","reading":"かくにん","meaning":"checking or confirming","sentence":"念のため、時間だけ確認させてください。","kana":"ねんのため、じかんだけかくにんさせてください。","romaji":"Nen no tame, jikan dake kakunin sasete kudasai.","english":"Let me just confirm the time to be sure.","topic":"Working together","level":"N3"},
+  {"word":"提出","reading":"ていしゅつ","meaning":"handing something in","sentence":"これはいつまでに提出すればいいですか？","kana":"これはいつまでにていしゅつすればいいですか？","romaji":"Kore wa itsu made ni teishutsu sureba ii desu ka?","english":"When do I need to hand this in?","topic":"Working together","level":"N3"},
+  {"word":"締め切り","reading":"しめきり","meaning":"deadline","sentence":"締め切り、金曜じゃなかったっけ？","kana":"しめきり、きんようじゃなかったっけ？","romaji":"Shimekiri, kin'yō janakatta kke?","english":"Wasn't the deadline Friday?","topic":"Working together","level":"N3"},
+  {"word":"資料","reading":"しりょう","meaning":"materials or documents","sentence":"資料、先に送っておきますね。","kana":"しりょう、さきにおくっておきますね。","romaji":"Shiryō, saki ni okutte okimasu ne.","english":"I'll send the materials ahead of time.","topic":"Working together","level":"N3"},
+  {"word":"予算","reading":"よさん","meaning":"budget","sentence":"一泊の予算、どのくらい？","kana":"いっぱくのよさん、どのくらい？","romaji":"Ippaku no yosan, dono kurai?","english":"What's our budget per night?","topic":"Money and shopping","level":"N3"},
+  {"word":"費用","reading":"ひよう","meaning":"expense or cost","sentence":"引っ越しの費用、思ったよりかかった。","kana":"ひっこしのひよう、おもったよりかかった。","romaji":"Hikkoshi no hiyō, omotta yori kakatta.","english":"Moving cost more than I expected.","topic":"Money and shopping","level":"N3"},
+  {"word":"支払い","reading":"しはらい","meaning":"payment","sentence":"支払いはカードでもいいですか？","kana":"しはらいはかーどでもいいですか？","romaji":"Shiharai wa kādo demo ii desu ka?","english":"Can I pay by card?","topic":"Money and shopping","level":"N3"},
+  {"word":"割引","reading":"わりびき","meaning":"discount","sentence":"学生なら割引があるよ。","kana":"がくせいならわりびきがあるよ。","romaji":"Gakusei nara waribiki ga aru yo.","english":"You get a discount if you're a student.","topic":"Money and shopping","level":"N3"},
+  {"word":"現金","reading":"げんきん","meaning":"cash","sentence":"この店、現金しか使えないよ。","kana":"このみせ、げんきんしかつかえないよ。","romaji":"Kono mise, genkin shika tsukaenai yo.","english":"This place only takes cash.","topic":"Money and shopping","level":"N3"},
+  {"word":"貯金","reading":"ちょきん","meaning":"savings","sentence":"旅行のために貯金してる。","kana":"りょこうのためにちょきんしてる。","romaji":"Ryokō no tame ni chokin shiteru.","english":"I'm saving up for a trip.","topic":"Money and shopping","level":"N3"},
+  {"word":"経験","reading":"けいけん","meaning":"experience","sentence":"接客の経験はありますか？","kana":"せっきゃくのけいけんはありますか？","romaji":"Sekkyaku no keiken wa arimasu ka?","english":"Do you have experience working with customers?","topic":"Deciding what to do","level":"N3"},
+  {"word":"条件","reading":"じょうけん","meaning":"condition or requirement","sentence":"この条件なら続けられそう。","kana":"このじょうけんならつづけられそう。","romaji":"Kono jōken nara tsuzukeraresō.","english":"I think I can keep doing it on these terms.","topic":"Deciding what to do","level":"N3"},
+  {"word":"希望","reading":"きぼう","meaning":"preference or wish","sentence":"希望の時間帯はありますか？","kana":"きぼうのじかんたいはありますか？","romaji":"Kibō no jikantai wa arimasu ka?","english":"Do you have a preferred time slot?","topic":"Deciding what to do","level":"N3"},
+  {"word":"選択","reading":"せんたく","meaning":"choice","sentence":"それも一つの選択だよ。","kana":"それもひとつのせんたくだよ。","romaji":"Sore mo hitotsu no sentaku da yo.","english":"That's an option too.","topic":"Deciding what to do","level":"N3"},
+  {"word":"判断","reading":"はんだん","meaning":"judgment or decision","sentence":"今の情報だけじゃ判断できないな。","kana":"いまのじょうほうだけじゃはんだんできないな。","romaji":"Ima no jōhō dake ja handan dekinai na.","english":"I can't make a call with just the information we have.","topic":"Deciding what to do","level":"N3"},
+  {"word":"結果","reading":"けっか","meaning":"result","sentence":"面接の結果、もう来た？","kana":"めんせつのけっか、もうきた？","romaji":"Mensetsu no kekka, mō kita?","english":"Have you heard back about the interview yet?","topic":"Deciding what to do","level":"N3"}
+];
+</script><script>const ADVANCED = [
+  {"word":"運休","reading":"うんきゅう","meaning":"service suspension","sentence":"強風で午後のフェリーは運休だって。","kana":"きょうふうでごごのふぇりーはうんきゅうだって。","romaji":"Kyōfū de gogo no ferī wa unkyū datte.","english":"They said the afternoon ferry is canceled because of the high winds.","topic":"Getting around","level":"N2"},
+  {"word":"精算","reading":"せいさん","meaning":"settling a fare or bill","sentence":"乗り越した分はどこで精算できますか？","kana":"のりこしたぶんはどこでせいさんできますか？","romaji":"Norikoshita bun wa doko de seisan dekimasu ka?","english":"Where can I pay the extra fare for traveling past my stop?","topic":"Getting around","level":"N2"},
+  {"word":"渋滞","reading":"じゅうたい","meaning":"traffic jam","sentence":"この渋滞だと、空港に着くのは八時過ぎかな。","kana":"このじゅうたいだと、くうこうにつくのははちじすぎかな。","romaji":"Kono jūtai da to, kūkō ni tsuku no wa hachiji sugi kana.","english":"With this traffic, we'll probably get to the airport after eight.","topic":"Getting around","level":"N2"},
+  {"word":"迂回","reading":"うかい","meaning":"detour","sentence":"工事で迂回しなきゃいけないみたい。","kana":"こうじでうかいしなきゃいけないみたい。","romaji":"Kōji de ukai shinakya ikenai mitai.","english":"Looks like we have to take a detour because of the construction.","topic":"Getting around","level":"N2"},
+  {"word":"合流","reading":"ごうりゅう","meaning":"meeting up with others","sentence":"先に行ってて。あとで合流するね。","kana":"さきにいってて。あとでごうりゅうするね。","romaji":"Saki ni ittete. Ato de gōryū suru ne.","english":"Go on ahead. I'll catch up with you later.","topic":"Getting around","level":"N2"},
+  {"word":"経由","reading":"けいゆ","meaning":"via; by way of","sentence":"大阪まで名古屋経由で行くつもり。","kana":"おおさかまでなごやけいゆでいくつもり。","romaji":"Ōsaka made Nagoya keiyu de iku tsumori.","english":"I'm planning to go to Osaka via Nagoya.","topic":"Getting around","level":"N2"},
+  {"word":"調整","reading":"ちょうせい","meaning":"coordination; adjustment","sentence":"日程の調整、お願いできますか？","kana":"にっていのちょうせい、おねがいできますか？","romaji":"Nittei no chōsei, onegai dekimasu ka?","english":"Could you coordinate the dates?","topic":"Making arrangements","level":"N2"},
+  {"word":"延期","reading":"えんき","meaning":"postponement","sentence":"雨なら試合は延期だって。","kana":"あめならしあいはえんきだって。","romaji":"Ame nara shiai wa enki datte.","english":"They said they'll postpone the game if it rains.","topic":"Making arrangements","level":"N2"},
+  {"word":"手配","reading":"てはい","meaning":"arranging; booking","sentence":"帰りのタクシーはこっちで手配するよ。","kana":"かえりのたくしーはこっちでてはいするよ。","romaji":"Kaeri no takushī wa kotchi de tehai suru yo.","english":"I'll book the taxi back.","topic":"Making arrangements","level":"N2"},
+  {"word":"候補","reading":"こうほ","meaning":"candidate; possible choice","sentence":"店の候補、三つくらい送っとくね。","kana":"みせのこうほ、みっつくらいおくっとくね。","romaji":"Mise no kōho, mittsu kurai okuttoku ne.","english":"I'll send you about three places we could go.","topic":"Making arrangements","level":"N2"},
+  {"word":"優先","reading":"ゆうせん","meaning":"priority","sentence":"今日は締め切りが近い方を優先しよう。","kana":"きょうはしめきりがちかいほうをゆうせんしよう。","romaji":"Kyō wa shimekiri ga chikai hō o yūsen shiyō.","english":"Let's prioritize the one with the earlier deadline today.","topic":"Making arrangements","level":"N2"},
+  {"word":"負担","reading":"ふたん","meaning":"burden; strain","sentence":"毎週だと、ちょっと負担かも。","kana":"まいしゅうだと、ちょっとふたんかも。","romaji":"Maishū da to, chotto futan kamo.","english":"Every week might be a bit much for me.","topic":"Making arrangements","level":"N2"},
+  {"word":"見積もり","reading":"みつもり","meaning":"cost estimate","sentence":"修理の見積もり、もう届いた？","kana":"しゅうりのみつもり、もうとどいた？","romaji":"Shūri no mitsumori, mō todoita?","english":"Did the repair estimate come in?","topic":"On the job","level":"N2"},
+  {"word":"取引先","reading":"とりひきさき","meaning":"client; business partner","sentence":"午後は取引先に顔を出してきます。","kana":"ごごはとりひきさきにかおをだしてきます。","romaji":"Gogo wa torihikisaki ni kao o dashite kimasu.","english":"I'm stopping by a client's office this afternoon.","topic":"On the job","level":"N2"},
+  {"word":"承認","reading":"しょうにん","meaning":"approval","sentence":"部長の承認が下りたら発注します。","kana":"ぶちょうのしょうにんがおりたらはっちゅうします。","romaji":"Buchō no shōnin ga oritara hatchū shimasu.","english":"I'll place the order once the department head approves it.","topic":"On the job","level":"N2"},
+  {"word":"交渉","reading":"こうしょう","meaning":"negotiation","sentence":"納期はまだ交渉できそうです。","kana":"のうきはまだこうしょうできそうです。","romaji":"Nōki wa mada kōshō dekisō desu.","english":"It looks like we can still negotiate the delivery date.","topic":"On the job","level":"N2"},
+  {"word":"契約","reading":"けいやく","meaning":"contract","sentence":"契約の前に、ここだけ確認していいですか？","kana":"けいやくのまえに、ここだけかくにんしていいですか？","romaji":"Keiyaku no mae ni, koko dake kakunin shite ii desu ka?","english":"Before we sign, could I check this one point?","topic":"On the job","level":"N2"},
+  {"word":"請求","reading":"せいきゅう","meaning":"billing; requesting payment","sentence":"同じ金額が二回請求されてる。","kana":"おなじきんがくがにかいせいきゅうされてる。","romaji":"Onaji kingaku ga nikai seikyū sareteru.","english":"I've been charged the same amount twice.","topic":"On the job","level":"N2"},
+  {"word":"残高","reading":"ざんだか","meaning":"account balance","sentence":"口座の残高、確認しておこう。","kana":"こうざのざんだか、かくにんしておこう。","romaji":"Kōza no zandaka, kakunin shite okō.","english":"I'd better check my account balance.","topic":"Money in conversation","level":"N2"},
+  {"word":"需要","reading":"じゅよう","meaning":"demand","sentence":"この辺、シェアオフィスの需要ってあるのかな。","kana":"このへん、しぇあおふぃすのじゅようってあるのかな。","romaji":"Kono hen, shea ofisu no juyō tte aru no kana.","english":"I wonder if there's demand for shared offices around here.","topic":"Money in conversation","level":"N2"},
+  {"word":"供給","reading":"きょうきゅう","meaning":"supply","sentence":"人気すぎて、供給が追いついてないらしいよ。","kana":"にんきすぎて、きょうきゅうがおいついてないらしいよ。","romaji":"Ninki sugite, kyōkyū ga oitsuite nai rashii yo.","english":"Apparently it's so popular they can't keep up with demand.","topic":"Money in conversation","level":"N2"},
+  {"word":"金利","reading":"きんり","meaning":"interest rate","sentence":"このローン、金利が結構高いね。","kana":"このろーん、きんりがけっこうたかいね。","romaji":"Kono rōn, kinri ga kekkō takai ne.","english":"The interest rate on this loan is pretty high.","topic":"Money in conversation","level":"N2"},
+  {"word":"損失","reading":"そんしつ","meaning":"financial loss","sentence":"思ったより損失は小さかったよ。","kana":"おもったよりそんしつはちいさかったよ。","romaji":"Omotta yori sonshitsu wa chiisakatta yo.","english":"The loss was smaller than I'd expected.","topic":"Money in conversation","level":"N2"},
+  {"word":"業績","reading":"ぎょうせき","meaning":"business performance","sentence":"今期の業績、去年よりいいみたい。","kana":"こんきのぎょうせき、きょねんよりいいみたい。","romaji":"Konki no gyōseki, kyonen yori ii mitai.","english":"Looks like we're doing better this period than last year.","topic":"Money in conversation","level":"N2"},
+  {"word":"配慮","reading":"はいりょ","meaning":"consideration for others","sentence":"時間帯だけは少し配慮してほしいな。","kana":"じかんたいだけはすこしはいりょしてほしいな。","romaji":"Jikantai dake wa sukoshi hairyo shite hoshii na.","english":"I just wish they'd be a little more considerate about the time.","topic":"Reading the room","level":"N1"},
+  {"word":"意図","reading":"いと","meaning":"intention","sentence":"そういう意図で言ったわけじゃないよ。","kana":"そういういとでいったわけじゃないよ。","romaji":"Sō iu ito de itta wake janai yo.","english":"That's not what I meant when I said it.","topic":"Reading the room","level":"N1"},
+  {"word":"本音","reading":"ほんね","meaning":"true feelings","sentence":"本音を言うと、もう少し続けたい。","kana":"ほんねをいうと、もうすこしつづけたい。","romaji":"Honne o iu to, mō sukoshi tsuzuketai.","english":"Honestly, I'd like to keep going a little longer.","topic":"Reading the room","level":"N1"},
+  {"word":"建前","reading":"たてまえ","meaning":"publicly stated position","sentence":"自由参加っていうのは建前で、みんな来るよ。","kana":"じゆうさんかっていうのはたてまえで、みんなくるよ。","romaji":"Jiyū sanka tte iu no wa tatemae de, minna kuru yo.","english":"They call it optional, but everyone shows up.","topic":"Reading the room","level":"N1"},
+  {"word":"遠回し","reading":"とおまわし","meaning":"indirect; roundabout","sentence":"遠回しに断られた気がする。","kana":"とおまわしにことわられたきがする。","romaji":"Tōmawashi ni kotowarareta ki ga suru.","english":"I think that was their way of turning me down.","topic":"Reading the room","level":"N1"},
+  {"word":"心当たり","reading":"こころあたり","meaning":"an idea about what happened","sentence":"鍵が落ちてたんだけど、心当たりある？","kana":"かぎがおちてたんだけど、こころあたりある？","romaji":"Kagi ga ochiteta n da kedo, kokoroatari aru?","english":"I found a key. Any idea whose it might be?","topic":"Reading the room","level":"N1"},
+  {"word":"根拠","reading":"こんきょ","meaning":"grounds; supporting evidence","sentence":"その数字の根拠って何ですか？","kana":"そのすうじのこんきょってなんですか？","romaji":"Sono sūji no konkyo tte nan desu ka?","english":"What are you basing that number on?","topic":"Making a case","level":"N1"},
+  {"word":"前提","reading":"ぜんてい","meaning":"premise; assumption","sentence":"その前提が変わると、結論も変わります。","kana":"そのぜんていがかわると、けつろんもかわります。","romaji":"Sono zentei ga kawaru to, ketsuron mo kawarimasu.","english":"If that assumption changes, the conclusion changes too.","topic":"Making a case","level":"N1"},
+  {"word":"妥当","reading":"だとう","meaning":"reasonable; appropriate","sentence":"この条件なら、妥当な金額だと思う。","kana":"このじょうけんなら、だとうなきんがくだとおもう。","romaji":"Kono jōken nara, datō na kingaku da to omou.","english":"Given those terms, I think it's a reasonable amount.","topic":"Making a case","level":"N1"},
+  {"word":"懸念","reading":"けねん","meaning":"concern; apprehension","sentence":"現場からは人手不足を懸念する声も出ています。","kana":"げんばからはひとでぶそくをけねんするこえもでています。","romaji":"Genba kara wa hitodebusoku o kenen suru koe mo dete imasu.","english":"People on the ground have also raised concerns about understaffing.","topic":"Making a case","level":"N1"},
+  {"word":"折り合い","reading":"おりあい","meaning":"compromise; agreement","sentence":"値段の折り合いがつけば、お願いしたいです。","kana":"ねだんのおりあいがつけば、おねがいしたいです。","romaji":"Nedan no oriai ga tsukeba, onegai shitai desu.","english":"If we can agree on a price, I'd like to go ahead.","topic":"Making a case","level":"N1"},
+  {"word":"見通し","reading":"みとおし","meaning":"outlook; prospect","sentence":"再開の見通しはまだ立っていません。","kana":"さいかいのみとおしはまだたっていません。","romaji":"Saikai no mitōshi wa mada tatte imasen.","english":"We still don't know when we can resume.","topic":"Making a case","level":"N1"},
+  {"word":"進捗","reading":"しんちょく","meaning":"progress on a task","sentence":"進捗を五分だけ共有してもらえますか？","kana":"しんちょくをごふんだけきょうゆうしてもらえますか？","romaji":"Shinchoku o gofun dake kyōyū shite moraemasu ka?","english":"Could you take five minutes to update us on your progress?","topic":"Following a project","level":"N1"},
+  {"word":"打開","reading":"だかい","meaning":"breaking through a difficult situation","sentence":"この状況を打開する手はないかな。","kana":"このじょうきょうをだかいするてはないかな。","romaji":"Kono jōkyō o dakai suru te wa nai kana.","english":"I wonder if there's a way to break this deadlock.","topic":"Following a project","level":"N1"},
+  {"word":"是正","reading":"ぜせい","meaning":"correction of a problem","sentence":"部署ごとの待遇の差を是正したいんです。","kana":"ぶしょごとのたいぐうのさをぜせいしたいんです。","romaji":"Busho goto no taigū no sa o zesei shitai n desu.","english":"We'd like to address the differences in how staff are treated across departments.","topic":"Following a project","level":"N1"},
+  {"word":"方策","reading":"ほうさく","meaning":"course of action; measure","sentence":"ほかに取れそうな方策はありますか？","kana":"ほかにとれそうなほうさくはありますか？","romaji":"Hoka ni toresō na hōsaku wa arimasu ka?","english":"Are there any other steps we could take?","topic":"Following a project","level":"N1"},
+  {"word":"着手","reading":"ちゃくしゅ","meaning":"starting work on something","sentence":"優先順位が決まったら、すぐ着手します。","kana":"ゆうせんじゅんいがきまったら、すぐちゃくしゅします。","romaji":"Yūsen jun'i ga kimattara, sugu chakushu shimasu.","english":"I'll get started as soon as we've set the priorities.","topic":"Following a project","level":"N1"},
+  {"word":"余地","reading":"よち","meaning":"room; leeway","sentence":"やり方を見直す余地はまだあります。","kana":"やりかたをみなおすよちはまだあります。","romaji":"Yarikata o minaosu yochi wa mada arimasu.","english":"There's still room to rethink how we do this.","topic":"Following a project","level":"N1"},
+  {"word":"融資","reading":"ゆうし","meaning":"lending; financing","sentence":"新しい店舗の融資について相談したいんですが。","kana":"あたらしいてんぽのゆうしについてそうだんしたいんですが。","romaji":"Atarashii tenpo no yūshi ni tsuite sōdan shitai n desu ga.","english":"I'd like to ask about financing for a new location.","topic":"At the finance desk","level":"N1"},
+  {"word":"為替","reading":"かわせ","meaning":"foreign exchange","sentence":"海外の売上は為替の影響を受けやすいです。","kana":"かいがいのうりあげはかわせのえいきょうをうけやすいです。","romaji":"Kaigai no uriage wa kawase no eikyō o ukeyasui desu.","english":"Overseas sales are sensitive to exchange rates.","topic":"At the finance desk","level":"N1"},
+  {"word":"利回り","reading":"りまわり","meaning":"investment yield","sentence":"手数料を引いた後の利回りはどれくらいですか？","kana":"てすうりょうをひいたあとのりまわりはどれくらいですか？","romaji":"Tesūryō o hiita ato no rimawari wa dore kurai desu ka?","english":"What is the yield after fees?","topic":"At the finance desk","level":"N1"},
+  {"word":"採算","reading":"さいさん","meaning":"profitability","sentence":"この価格だと、採算が合わないですね。","kana":"このかかくだと、さいさんがあわないですね。","romaji":"Kono kakaku da to, saisan ga awanai desu ne.","english":"At that price, we wouldn't break even.","topic":"At the finance desk","level":"N1"},
+  {"word":"資金繰り","reading":"しきんぐり","meaning":"cash flow management","sentence":"入金が遅れると、資金繰りが厳しくなる。","kana":"にゅうきんがおくれると、しきんぐりがきびしくなる。","romaji":"Nyūkin ga okureru to, shikinguri ga kibishiku naru.","english":"If the payment is late, cash flow will get tight.","topic":"At the finance desk","level":"N1"},
+  {"word":"売上高","reading":"うりあげだか","meaning":"sales revenue","sentence":"売上高は伸びましたが、利益は横ばいです。","kana":"うりあげだかはのびましたが、りえきはよこばいです。","romaji":"Uriage-daka wa nobimashita ga, rieki wa yokobai desu.","english":"Revenue grew, but profit stayed flat.","topic":"At the finance desk","level":"N1"},
+];
+</script><script>const FINANCE = [
+  {
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "meaning": "bank",
+    "sentence": "駅の前に銀行あるよ。",
+    "kana": "えきのまえにぎんこうあるよ。",
+    "romaji": "Eki no mae ni ginkō aru yo.",
+    "english": "There's a bank in front of the station.",
+    "topic": "Everyday banking",
+    "level": "N5"
+  },
+  {
+    "word": "給料",
+    "reading": "きゅうりょう",
+    "meaning": "pay; salary",
+    "sentence": "今日、給料入ったよ。",
+    "kana": "きょう、きゅうりょうはいったよ。",
+    "romaji": "Kyō, kyūryō haitta yo.",
+    "english": "I got paid today.",
+    "topic": "Pay and purchases",
+    "level": "N4"
+  },
+  {
+    "word": "お釣り",
+    "reading": "おつり",
+    "meaning": "change from a purchase",
+    "sentence": "お釣り、百円足りないかも。",
+    "kana": "おつり、ひゃくえんたりないかも。",
+    "romaji": "Otsuri, hyakuen tarinai kamo.",
+    "english": "I think my change is a hundred yen short.",
+    "topic": "Pay and purchases",
+    "level": "N4"
+  },
+  {
+    "word": "レジ袋",
+    "reading": "れじぶくろ",
+    "meaning": "shopping bag at checkout",
+    "sentence": "レジ袋、一枚お願いします。",
+    "kana": "れじぶくろ、いちまいおねがいします。",
+    "romaji": "Rejibukuro, ichimai onegai shimasu.",
+    "english": "One bag, please.",
+    "topic": "Pay and purchases",
+    "level": "N4"
+  },
+  {
+    "word": "口座",
+    "reading": "こうざ",
+    "meaning": "bank account",
+    "sentence": "給料、どの口座に入るの？",
+    "kana": "きゅうりょう、どのこうざにはいるの？",
+    "romaji": "Kyūryō, dono kōza ni hairu no?",
+    "english": "Which account does your pay go into?",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "税金",
+    "reading": "ぜいきん",
+    "meaning": "tax; taxes",
+    "sentence": "税金を引いたら、いくら残る？",
+    "kana": "ぜいきんをひいたら、いくらのこる？",
+    "romaji": "Zeikin o hiitara, ikura nokoru?",
+    "english": "How much is left after taxes?",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "meaning": "importing; imports",
+    "sentence": "この豆、ブラジルから輸入してるんだって。",
+    "kana": "このまめ、ぶらじるからゆにゅうしてるんだって。",
+    "romaji": "Kono mame, Burajiru kara yunyū shiteru n datte.",
+    "english": "Apparently they import these beans from Brazil.",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "輸出",
+    "reading": "ゆしゅつ",
+    "meaning": "exporting; exports",
+    "sentence": "うちのお茶、台湾にも輸出してるよ。",
+    "kana": "うちのおちゃ、たいわんにもゆしゅつしてるよ。",
+    "romaji": "Uchi no ocha, Taiwan ni mo yushutsu shiteru yo.",
+    "english": "We export our tea to Taiwan, too.",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "振込",
+    "reading": "ふりこみ",
+    "meaning": "bank transfer",
+    "sentence": "振込なら、明日の朝でもいいですか？",
+    "kana": "ふりこみなら、あしたのあさでもいいですか？",
+    "romaji": "Furikomi nara, ashita no asa demo ii desu ka?",
+    "english": "If I pay by bank transfer, would tomorrow morning work?",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "信用",
+    "reading": "しんよう",
+    "meaning": "trust; creditworthiness",
+    "sentence": "一度失った信用を取り戻すのって大変だよね。",
+    "kana": "いちどうしなったしんようをとりもどすのってたいへんだよね。",
+    "romaji": "Ichido ushinatta shin'yō o torimodosu no tte taihen da yo ne.",
+    "english": "It's hard to earn back trust once you've lost it.",
+    "topic": "Accounts and trade",
+    "level": "N3"
+  },
+  {
+    "word": "送金",
+    "reading": "そうきん",
+    "meaning": "sending money; remittance",
+    "sentence": "海外に送金すると、手数料はいくらですか？",
+    "kana": "かいがいにそうきんすると、てすうりょうはいくらですか？",
+    "romaji": "Kaigai ni sōkin suru to, tesūryō wa ikura desu ka?",
+    "english": "How much does it cost to send money overseas?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "利子",
+    "reading": "りし",
+    "meaning": "interest on money",
+    "sentence": "この口座って、利子はつくの？",
+    "kana": "このこうざって、りしはつくの？",
+    "romaji": "Kono kōza tte, rishi wa tsuku no?",
+    "english": "Does this account earn interest?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "資金",
+    "reading": "しきん",
+    "meaning": "funds",
+    "sentence": "開店までに、あとどのくらい資金が必要ですか？",
+    "kana": "かいてんまでに、あとどのくらいしきんがひつようですか？",
+    "romaji": "Kaiten made ni, ato dono kurai shikin ga hitsuyō desu ka?",
+    "english": "How much more money do you need before you open?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "資本",
+    "reading": "しほん",
+    "meaning": "capital",
+    "sentence": "今ある資本だけで、もう一店舗出せそうですか？",
+    "kana": "いまあるしほんだけで、もういってんぽだせそうですか？",
+    "romaji": "Ima aru shihon dake de, mō ittenpo dasesō desu ka?",
+    "english": "Could we open another location with our existing capital?",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "財務",
+    "reading": "ざいむ",
+    "meaning": "corporate finance; financial affairs",
+    "sentence": "その件は、財務の田中さんに聞いてみます。",
+    "kana": "そのけんは、ざいむのたなかさんにきいてみます。",
+    "romaji": "Sono ken wa, zaimu no Tanaka-san ni kiite mimasu.",
+    "english": "I'll ask Tanaka in finance about that.",
+    "topic": "Corporate finance",
+    "level": "N2"
+  },
+  {
+    "word": "市場占有率",
+    "reading": "しじょうせんゆうりつ",
+    "meaning": "market share",
+    "sentence": "国内の市場占有率は、去年からほぼ変わっていません。",
+    "kana": "こくないのしじょうせんゆうりつは、きょねんからほぼかわっていません。",
+    "romaji": "Kokunai no shijō sen'yūritsu wa, kyonen kara hobo kawatte imasen.",
+    "english": "Our domestic market share has barely changed since last year.",
+    "topic": "Financial reporting",
+    "level": "N1"
+  },
+  {
+    "word": "運転資金",
+    "reading": "うんてんしきん",
+    "meaning": "working capital",
+    "sentence": "売上は伸びていますが、運転資金にはまだ余裕がありません。",
+    "kana": "うりあげはのびていますが、うんてんしきんにはまだよゆうがありません。",
+    "romaji": "Uriage wa nobite imasu ga, unten shikin ni wa mada yoyū ga arimasen.",
+    "english": "Sales are growing, but our working capital is still tight.",
+    "topic": "Financial reporting",
+    "level": "N1"
+  },
+  {
+    "word": "営業利益",
+    "reading": "えいぎょうりえき",
+    "meaning": "operating profit",
+    "sentence": "原材料が値上がりして、営業利益が少し減りました。",
+    "kana": "げんざいりょうがねあがりして、えいぎょうりえきがすこしへりました。",
+    "romaji": "Genzairyō ga neagari shite, eigyō rieki ga sukoshi herimashita.",
+    "english": "Operating profit fell a little as raw material prices rose.",
+    "topic": "Financial reporting",
+    "level": "N1"
+  }
+];
+</script><script>const THEMES = [
+  {name:'Business & finance',description:'Read prices, handle bank transfers, and discuss a company’s results.',mark:'円',chapters:[
+    ['Prices and payments','百円 千円 一万円 安い 高い 買う お釣り レジ袋'],
+    ['Money at the bank','銀行 口座 給料 現金 貯金 振込 送金 残高'],
+    ['A day at the office','会社 担当 取引先 見積もり 請求 締め切り'],
+    ['Budgeting and borrowing','予算 費用 税金 金利 融資 資金 信用 利子'],
+    ['Markets and trade','需要 供給 輸入 輸出 為替 利回り 市場占有率'],
+    ['Reading financial results','財務 資本 売上高 営業利益 業績 損失 採算 運転資金 資金繰り 見通し']
+  ]},
+  {name:'Everyday conversation',description:'Make plans, catch up with friends, and understand what people mean.',mark:'話',chapters:[
+    ['Making plans','今日 明日 今 友だち 行く 来る'],
+    ['Arranging a meetup','予定 今度 週末 用事 待ち合わせ 場所'],
+    ['Keeping in touch','連絡 返信 誘い 相談 伝言 誤解'],
+    ['Reading between the lines','本音 建前 意図 心当たり 遠回し 配慮']
+  ]},
+  {name:'Getting around',description:'Find your exit, catch a train, and work around travel delays.',mark:'旅',chapters:[
+    ['Finding the station','駅 電車 道 右 左 東口 西口'],
+    ['Getting across town','駅前 信号 道順 運転 行き先 目印'],
+    ['Train connections','改札 片道 往復 乗り換え 終電 運賃'],
+    ['Changing the route','運休 渋滞 迂回 合流 経由 精算']
+  ]},
+  {name:'At work',description:'Take part in meetings, follow up with coworkers, and report progress.',mark:'働',chapters:[
+    ['Office basics','会社 名前 人 聞く 話す 書く 読む'],
+    ['A team meeting','打ち合わせ 資料 確認 相談 担当 提出'],
+    ['Getting approval','承認 調整 契約 交渉 条件 負担'],
+    ['Reporting progress','進捗 前提 懸念 根拠 方策 打開']
+  ]}
+];
+</script><script>const PACKS = [
+  {name:'Festival pack',price:30,size:3,odds:[65,25,9,1],mark:'祭'},
+  {name:'Moonlight pack',price:75,size:5,odds:[40,38,18,4],mark:'月'}
+];
+const RARITIES=['Common','Uncommon','Rare','Legendary'];
+const PRINTS=[
+  [['雨','あめ','Rain'],['山','やま','Mountain'],['川','かわ','River'],['花','はな','Flower'],['雲','くも','Cloud']],
+  [['桜','さくら','Cherry blossom'],['竹','たけ','Bamboo'],['蛍','ほたる','Firefly'],['椿','つばき','Camellia']],
+  [['満月','まんげつ','Full moon'],['紅葉','もみじ','Maple leaves'],['流星','りゅうせい','Shooting star']],
+  [['鳳凰','ほうおう','Phoenix'],['麒麟','きりん','Kirin']]
+];
+const printCatalog=PRINTS.flatMap((group,tier)=>group.map(([word,kana,name])=>({word,kana,name,tier})));
+let chest={spent:0,copies:{},latest:[]},chestDB=null,shopBusy=false,shopMessage='';
+function rollPack(pack,random=Math.random){
+  return Array.from({length:pack.size},()=>{
+    let roll=random()*100,tier=0;
+    while(tier<3 && roll>=pack.odds[tier]){roll-=pack.odds[tier];tier++;}
+    return PRINTS[tier][Math.floor(random()*PRINTS[tier].length)][0];
+  });
+}
+function packContents(wallet,pack,earned,draws){
+  if(earned-wallet.spent<pack.price)throw Error('Earn a little more XP to open this pack.');
+  const copies={...wallet.copies};
+  for(const word of draws)copies[word]=(copies[word]||0)+1;
+  return {spent:wallet.spent+pack.price,copies,latest:draws};
+}
+async function openChest(){
+  if(chestDB)return chestDB;
+  chestDB=new Promise((resolve,reject)=>{
+    const request=indexedDB.open('yomi-studio-collection',1);
+    request.onupgradeneeded=()=>request.result.createObjectStore('collection');
+    request.onerror=()=>reject(request.error);
+    request.onsuccess=()=>resolve(request.result);
+  });
+  return chestDB;
+}
+async function chestTransaction(pack){
+  const db=await openChest();
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('collection',pack?'readwrite':'readonly');
+    const store=tx.objectStore('collection'),request=store.get('wallet');
+    let updated,reason;
+    request.onsuccess=()=>{
+      updated=request.result||{spent:0,copies:{},latest:[]};
+      if(!pack)return;
+      try{
+        const earned=JSON.parse(localStorage.getItem(storageKey))?.xp || 0;
+        updated=packContents(updated,pack,earned,rollPack(pack));
+        store.put(updated,'wallet');
+      }catch(e){reason=e;tx.abort();}
+    };
+    tx.oncomplete=()=>resolve(updated);
+    tx.onabort=()=>reject(reason||tx.error);
+    tx.onerror=()=>reject(reason||tx.error);
+  });
+}
+function collectible(p,quantity,reveal=false){
+  return `<article class="print rarity${p.tier} ${quantity?'owned':'missing'}"><small>${RARITIES[p.tier]}</small><b lang="ja">${quantity?p.word:'？'}</b><span>${quantity?p.kana:'Uncollected'}</span><strong>${quantity?p.name:'Hidden card'}</strong>${quantity&&!reveal?'<small>×'+quantity+' owned</small>':''}</article>`;
+}
+function paintShop(){
+  const balance=Math.max(0,state.xp-chest.spent);
+  $('#view').innerHTML=`<div class="deskTitle"><div><h1>Card shop</h1><p class="intro">Spend study XP on collectible Japanese prints.</p></div><span class="xpBadge">✦ ${balance} XP available</span></div><div class="routeGrid">${PACKS.map((p,i)=>`<article class="panel pack pack${i}"><div class="eyebrow">${p.size} CARDS</div><div class="routeTitle"><span class="tile">${p.mark}</span><h2>${p.name}</h2></div><small>Chance per card</small><div class="odds">${p.odds.map((o,j)=>'<span>'+RARITIES[j]+' '+o+'%</span>').join('')}</div><button class="btn" data-pack="${i}" ${shopBusy||balance<p.price?'disabled':''}>Open for ${p.price} XP</button></article>`).join('')}</div><p role="status">${shopMessage}</p>${chest.latest.length?`<div class="sectionhead"><h2>Latest pulls</h2></div><div class="prints reveal">${chest.latest.map(w=>collectible(printCatalog.find(p=>p.word===w),1,true)).join('')}</div>`:''}<div class="sectionhead"><h2>Your collection</h2><small>${Object.keys(chest.copies).length} / ${printCatalog.length} collected</small></div><div class="prints">${printCatalog.map(p=>collectible(p,chest.copies[p.word]||0)).join('')}</div>`;
+}
+async function visitShop(pack){
+  if(shopBusy)return;
+  shopBusy=true;shopMessage='';paintShop();
+  try{chest=await chestTransaction(pack);if(pack)shopMessage=pack.name+' opened.';}
+  catch(e){shopMessage=e?.message?.startsWith('Earn a little')?e.message:'Collection storage is unavailable. No XP was spent.';}
+  finally{shopBusy=false;if(page==='shop')paintShop();}
+}
+</script><script>const $ = selector => document.querySelector(selector);
+const levels = ['N5','N4','N3','N2','N1'];
+const levelNames = ['Foundations','Everyday life','Independent reading','Advanced reading','Nuance & expression'];
+const curriculum = [...N5, ...MIDDLE, ...ADVANCED];
+const vocabulary = new Map([...WORDS,...FINANCE].map(word => [word.word, word]));
+for (const word of curriculum) vocabulary.set(word.word, word);
+const units = levels.map(level => {
+  const groups = new Map();
+  for (const word of curriculum.filter(w => w.level === level)) {
+    if (!groups.has(word.topic)) groups.set(word.topic, []);
+    groups.get(word.topic).push(word);
+  }
+  return [...groups].map(([name, words]) => ({name,words,level}));
+});
+const storageKey = 'yomi-studio-jlpt-v2';
+const dayKey = (time = Date.now()) => new Date(time).toLocaleDateString('sv-SE');
+function loadState() {
+  let previous;
+  try {
+    const current = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (current?.version === 2) return current;
+    previous = JSON.parse(localStorage.getItem('yomi-studio-v1'));
+  } catch {}
+  return {version:2,cards:previous?.cards || {},logs:previous?.logs || [],studied:{},cleared:{},xp:0,best:0,selected:0};
+}
+const state = loadState();
+const card = w => state.cards[w.word] || {rank:0,tries:0,due:0};
+const mastered = w => card(w).rank >= 2;
+const passed = w => Boolean(state.cleared[w.word] || card(w).rank > 0);
+const complete = u => u.words.every(passed);
+function openLevel() {
+  let i=0;
+  while (i<4 && units[i].every(complete)) i++;
+  return i;
+}
+let selected = Math.max(0,Math.min(state.selected || 0,openLevel()));
+function activeUnit(i=selected) { return units[i].find(u => !complete(u)) || units[i].at(-1); }
+let storeFailed=false;
+function save() {
+  try {localStorage.setItem(storageKey,JSON.stringify(state));}
+  catch {storeFailed=true;}
+}
+const routes=THEMES.map(theme=>({...theme,units:theme.chapters.map(([name,keys])=>({name,words:keys.split(' ').map(key=>vocabulary.get(key)),level:theme.name}))}));
+let route=routes.find(r=>r.name===state.route);
+const currentUnits=()=>route?route.units:units[selected];
+const currentUnit=()=>route?(route.units.find(u=>!complete(u))||route.units.at(-1)):activeUnit();
+const pageNames={desk:'Study desk',paths:'Topic paths',shop:'Card shop',bank:'Word bank',progress:'Progress'};
+const glyph={desk:'▦',paths:'道',shop:'✦',bank:'本',progress:'◴'};
+let page='desk',bankLevel=levels[selected],bankQuery='',session=null;
+const dailyLogs=()=>state.logs.filter(l=>dayKey(l.t)===dayKey());
+function streak() {
+  const days=new Set(state.logs.map(l=>dayKey(l.t))),d=new Date();let n=0;
+  if (!days.has(dayKey(d))) d.setDate(d.getDate()-1);
+  while(days.has(dayKey(d))) {n++;d.setDate(d.getDate()-1);}
+  return n;
+}
+function example(w) {
+  return `<div class="example"><p lang="ja">${w.sentence}</p><small lang="ja">${w.kana}</small><span class="romaji" lang="ja-Latn">${w.romaji}</span><small>${w.english}</small></div>`;
+}
+function meter(value,total){return `<div class="meter"><b style="width:${Math.min(100,100*value/total)}%"></b></div>`;}
+function metrics() {
+  const logs=dailyLogs(),tested=state.logs.filter(l=>!l.mode || l.mode==='quiz');
+  const accuracy=tested.length?Math.round(100*tested.filter(l=>l.ok).length/tested.length)+'%':'—';
+  return `<div class="panel"><h2>Practice record</h2><div class="goal"><span>Today’s goal</span><strong>${logs.length} / 10 cards</strong></div>${meter(logs.length,10)}<div class="stats"><div><b>${streak()}</b><small>Day streak</small></div><div><b>${accuracy}</b><small>Quiz accuracy</small></div><div><b>${state.best}</b><small>Best combo</small></div></div></div>`;
+}
+function pathView() {
+  return `<div class="sectionhead"><h2>Your JLPT path</h2><small>Vocabulary study bands</small></div><div class="jlpt-path">${levels.map((l,i)=>`<button class="path ${!route&&selected===i?'current':''}" data-level="${i}" ${i>openLevel()?'disabled':''}><span class="level-id">${l}</span><strong>${levelNames[i]}</strong><small>${i>openLevel()?'Locked':!route&&i===selected?'Studying':'Available'}</small></button>`).join('')}</div>`;
+}
+function readied(w){const r=card(w);return r.tries>0 && r.due<=Date.now();}
+function unitList(){
+  const active=currentUnit(),group=currentUnits();
+  return `<div class="sectionhead"><h2>${route?route.name:levels[selected]} units</h2><small>${group.filter(complete).length} / ${group.length} cleared</small></div><div class="list">${group.map((u,i)=>{
+    const cleared=complete(u),available=route||cleared||u===active;
+    return `<div class="panel unit"><div class="unitNo">${cleared?'✓':String(i+1).padStart(2,'0')}</div><div><strong>${u.name}</strong><small>${u.words.filter(passed).length} / ${u.words.length} readings passed</small></div><div class="unitActions">${available?`<button class="link" data-mode="flash" data-unit="${i}">Flashcards</button><button class="link" data-mode="quiz" data-unit="${i}">Quiz</button><button class="link" data-mode="match" data-unit="${i}">Match</button>`:'<small>Locked</small>'}</div></div>`;
+  }).join('')}</div>`;
+}
+function draw(){
+  $('#crumb').textContent=pageNames[page];
+  $('#nav').innerHTML=Object.keys(pageNames).map(k=>`<button class="${k===page?'active':''}" data-page="${k}"><span aria-hidden="true">${glyph[k]}</span>${pageNames[k]}</button>`).join('');
+  if(page==='shop'){paintShop();return;}
+  const u=currentUnit();
+  if(page==='paths'){
+    $('#view').innerHTML='<h1>Topic paths</h1><p class="intro">Follow a subject across levels. Words you pass here also count toward your JLPT progress.</p><div class="routeGrid">'+routes.map((r,i)=>`<article class="panel"><div class="eyebrow">${r.units.length} UNITS</div><div class="routeTitle"><span class="tile jp">${r.mark}</span><h2>${r.name}</h2></div><p>${r.description}</p><div class="goal"><small>Readings passed</small><strong>${r.units.flatMap(u=>u.words).filter(passed).length} / ${r.units.flatMap(u=>u.words).length}</strong></div><button class="btn" data-route="${i}">Study this path</button></article>`).join('')+'</div>';
+  }
+  if(page==='desk'){
+    const w=u.words.find(w=>!passed(w)) || u.words[0];
+    $('#view').innerHTML=`<div class="deskTitle"><div><h1>Your study desk</h1><p class="intro">Welcome back, Vincent.</p></div><span class="xpBadge">✦ ${state.xp} XP</span></div><div class="hero"><canvas aria-label="Woodblock-style landscape of Mount Fuji"></canvas><div class="heroText"><div class="eyebrow">${u.level} · UNIT ${currentUnits().indexOf(u)+1}</div><h2>${u.name}</h2><p>Learn the readings with flashcards, then test yourself to clear this unit.</p><div class="actions"><button class="btn" data-mode="flash">Study flashcards</button><button class="outline" data-mode="quiz">Reading quiz</button></div><button class="link gameLink" data-mode="match">Play kana match</button></div></div><div class="cols"><div class="panel"><h2>Word in focus</h2><div class="wordRow"><span class="tile jp" lang="ja">${w.word}</span><div><strong lang="ja">${w.reading}</strong><small>${w.meaning}</small></div></div>${example(w)}</div>${metrics()}</div><button class="topicBanner" data-page="paths"><span><strong>Study by topic</strong><small>Business &amp; finance · Everyday conversation · Travel · Work</small></span><b>Explore paths</b></button>${pathView()}${unitList()}`;
+    landscape($('canvas'));
+  }
+  if(page==='progress'){
+    const known=[...vocabulary.values()].filter(mastered).length;
+    $('#view').innerHTML=`<h1>Your progress</h1><p class="intro">${known} words mastered · ${state.xp} XP earned</p>${metrics()}${pathView()}${unitList()}<p class="detail dim">Pass each reading once to open the next unit. Two correct quiz readings on separate days mark a word as mastered. The levels are curated study bands and cover a selection of JLPT vocabulary.</p>`;
+  }
+  if(page==='bank'){
+    $('#view').innerHTML=`<h1>Word bank</h1><p class="intro">Explore readings, romaji, and everyday examples by level.</p><div class="filters">${[...levels,'Previously studied'].map(l=>`<button data-filter="${l}" aria-pressed="${l===bankLevel}">${l}</button>`).join('')}</div><input class="search" aria-label="Search vocabulary" placeholder="Search by word, reading, or meaning"><div class="list" id="entries"></div>`;
+    $('.search').value=bankQuery;
+    $('.search').oninput=e=>{bankQuery=e.target.value;drawBank();};
+    drawBank();
+  }
+  if(storeFailed) $('#view').insertAdjacentHTML('afterbegin','<p role="alert">Browser storage is unavailable. This visit’s progress is held in memory.</p>');
+}
+function drawBank(){
+  const source=bankLevel==='Previously studied'?[...vocabulary.values()].filter(w=>card(w).tries||state.studied[w.word]||state.matches?.[w.word]):[...curriculum,...FINANCE].filter(w=>w.level===bankLevel);
+  const query=bankQuery.trim().toLowerCase();
+  $('#entries').innerHTML=source.filter(w=>[w.word,w.reading,w.meaning,w.romaji,w.topic].some(s=>s.toLowerCase().includes(query))).map(w=>`<article class="panel"><details><summary><b lang="ja">${w.word}</b> · ${w.meaning}<small>${w.level} · ${w.topic} · ${mastered(w)?'Mastered':passed(w)?'Passed':state.studied[w.word]||card(w).tries?'Learning':'New'}</small></summary><p class="detail" lang="ja">${w.reading}</p>${example(w)}</details></article>`).join('')||'<p>No matching words.</p>';
+}
+function sequence(unit,mode,mixed) {
+  const now=Date.now(),earlier=route?route.units:units.slice(0,selected+1).flat(),position=earlier.indexOf(unit);
+  const due=mixed?earlier.slice(0,position).flatMap(u=>u.words).filter(readied).sort((a,b)=>card(a).due-card(b).due).slice(0,1):[];
+  function priority(w) {
+    if(mode==='flash') {
+      const entry=state.studied[w.word];
+      if(entry?.again && entry.due<=now)return [0,entry.due];
+      if(!entry)return [1,0];
+      return [2,entry.due];
+    }
+    if(readied(w))return [0,card(w).due];
+    if(!passed(w))return [1,card(w).tries?card(w).due:0];
+    return [2,card(w).due];
+  }
+  const sorted=[...unit.words].sort((a,b)=>{const x=priority(a),y=priority(b);return x[0]-y[0]||x[1]-y[1];});
+  return [...sorted.slice(0,4),...due,...sorted.slice(4)].slice(0,5);
+}
+function start(mode,unitIndex){
+  const unit=unitIndex===undefined?currentUnit():currentUnits()[Number(unitIndex)];
+  if(!unit || (!route&&!complete(unit)&&activeUnit()!==unit))return;
+  session={mode,unit,cards:sequence(unit,mode,unitIndex===undefined),i:0,combo:0,right:0,xp:0,flipped:false,graded:false,newUnit:false};
+  $('#lesson').showModal();
+  if(mode==='match') startMatch(); else showQuestion();
+}
+function startMatch(){
+  const s=session;
+  const used=new Set();
+  s.cards=s.cards.filter(w=>{if(used.has(w.reading))return false;used.add(w.reading);return true;});
+  const readings=shuffle(s.cards.map((_,i)=>i));
+  const tile=(i,side)=>`<button class="choice" lang="ja" data-pair="${i}" data-side="${side}" aria-pressed="false">${side==='word'?s.cards[i].word:s.cards[i].reading}</button>`;
+  $('#practice').innerHTML=`<div class="panelTitle"><span class="eyebrow">KANA MATCH</span><button class="link" data-close>Close</button></div><h2 class="detail">Match the readings</h2><p class="intro">Pick a word and its kana partner.</p><div class="matchBoard">${s.cards.map((_,i)=>tile(i,'word')+tile(readings[i],'kana')).join('')}</div><div class="matchNote" aria-live="polite" id="matchNote"></div>`;
+}
+function selectPair(b){
+  const s=session,first=s.pick;
+  if(first)first.setAttribute('aria-pressed','false');
+  if(first===b){s.pick=null;return;}
+  if(!first || first.dataset.side===b.dataset.side){s.pick=b;b.setAttribute('aria-pressed','true');return;}
+  s.pick=null;
+  if(first.dataset.pair!==b.dataset.pair){$('#matchNote').textContent='Try a different pair.';return;}
+  for(const t of [first,b]){t.classList.add('correct');t.disabled=true;}
+  const w=s.cards[Number(b.dataset.pair)];
+  state.matches ||= {};
+  const xp=state.matches[w.word]===dayKey()?0:3;
+  state.matches[w.word]=dayKey();
+  state.logs.push({t:Date.now(),ok:true,mode:'match'});
+  state.xp+=xp;s.xp+=xp;s.right++;save();draw();
+  $('#matchNote').innerHTML=`<b>${w.word} · ${w.reading}</b> · ${w.meaning} ${xp?'(+'+xp+' XP)':''}${example(w)}`;
+  if(s.right===s.cards.length)$('#matchNote').insertAdjacentHTML('beforeend',`<p class="detail">Board cleared! ${s.xp} XP earned.</p><button class="btn" data-close>Back to desk</button>`);
+}
+function shuffle(array){
+  for(let i=array.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[array[i],array[j]]=[array[j],array[i]];}
+  return array;
+}
+const currentWord=()=>session.cards[session.i];
+function showQuestion(){
+  const s=session,w=currentWord(),flash=s.mode==='flash';
+  s.graded=false;s.flipped=false;
+  const readings=shuffle([...new Set(curriculum.filter(v=>v.level===w.level&&v.reading!==w.reading).map(v=>v.reading))]).slice(0,3);
+  $('#practice').innerHTML=`<div class="panelTitle"><span class="eyebrow">${w.level} · ${flash?'FLASHCARDS':'READING QUIZ'}</span><button class="link" data-close>Close</button></div><div class="goal"><span>${w.topic}</span><strong>${s.i+1} / ${s.cards.length}</strong></div>${meter(s.i,s.cards.length)}<div id="face" class="studyFace"><small>${flash?'Say the reading aloud':'Choose the reading'}</small><div class="question jp" lang="ja">${w.word}</div><p lang="ja">${w.sentence}</p></div>${flash?'<button class="btn wide" data-flip>Flip card</button>':`<div class="choices">${shuffle([w.reading,...readings]).map(r=>`<button class="choice" data-answer="${r}" lang="ja">${r}</button>`).join('')}</div>`}<div id="feedback" aria-live="polite"></div>`;
+}
+function flip(){
+  const s=session,w=currentWord();if(s.flipped||s.mode!=='flash')return;s.flipped=true;
+  $('#face').classList.add('turned');
+  $('#face').innerHTML=`<h2 lang="ja">${w.word} · ${w.reading}</h2><p class="detail">${w.meaning}</p>${example(w)}`;
+  $('[data-flip]').remove();
+  $('#feedback').innerHTML='<div class="actions"><button class="outline" data-rate="again">Study again</button><button class="btn" data-rate="got">Got it</button></div>';
+}
+function record(ok){
+  const s=session,w=currentWord(),now=Date.now(),flash=s.mode==='flash';
+  if(s.graded||(flash&&!s.flipped))return;
+  s.graded=true;
+  const before=complete(s.unit),beforeLevel=openLevel();
+  let xp=0;
+  if(flash){
+    const old=state.studied[w.word];
+    xp=old?.day===dayKey()?0:2;
+    state.studied[w.word]={again:!ok,day:dayKey(),due:now+(ok?86400000:60000)};
+  }else{
+    const r=card(w);
+    if(ok){if(r.lastCorrect!==dayKey()){r.rank=Math.min(5,r.rank+1);xp=10;}r.lastCorrect=dayKey();state.cleared[w.word]=true;}
+    else{if(r.rank>0)state.cleared[w.word]=true;r.rank=0;r.lastCorrect=null;}
+    r.tries++;r.due=now+(ok?[0,1,3,7,15,30][r.rank]*86400000:60000);state.cards[w.word]=r;
+    s.combo=ok?s.combo+1:0;state.best=Math.max(state.best,s.combo);
+    if(!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
+    if(openLevel()>beforeLevel){selected=openLevel();state.selected=selected;}
+  }
+  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();draw();
+  if(flash){advance();return;}
+  document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;b.classList.toggle('correct',b.dataset.answer===w.reading);});
+  $('#feedback').innerHTML=`<div class="result"><strong>${ok?'Correct!':'Reading: '+w.reading}</strong><span>${xp?'+'+xp+' XP':''} ${s.combo>=2?' · '+s.combo+' combo':''}</span></div><p class="detail"><b lang="ja">${w.word}（${w.reading}）</b> · ${w.meaning}</p>${example(w)}<button class="btn wide" data-next>${s.i===s.cards.length-1?'Finish quiz':'Next word'}</button>`;
+  $('[data-next]').focus();
+}
+function advance(){
+  const s=session;
+  if(!s?.graded)return;
+  if(++s.i<s.cards.length){showQuestion();return;}
+  const flash=s.mode==='flash';
+  $('#practice').innerHTML=`<div class="endStamp" aria-hidden="true">✦</div><div class="eyebrow">SESSION COMPLETE</div><h2 class="detail">${s.newUnit?'Unit cleared!':'おつかれさま！'}</h2><p>${flash?s.cards.length+' flashcards reviewed.':s.right+' of '+s.cards.length+' readings correct.'} You earned ${s.xp} XP.</p><div class="actions"><button class="btn" data-close>Back to desk</button>${flash?'<button class="outline" data-test-reviewed>Quiz these words</button>':''}</div>`;
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.disabled)return;
+  const d=b.dataset;
+  if(d.page){page=d.page;draw();if(page==='shop')visitShop();window.scrollTo(0,0);}
+  else if(d.pack!==undefined)visitShop(PACKS[Number(d.pack)]);
+  else if(d.route!==undefined){route=routes[Number(d.route)];state.route=route.name;page='desk';save();draw();window.scrollTo(0,0);}
+  else if(d.level!==undefined){route=undefined;state.route=null;selected=Number(d.level);state.selected=selected;bankLevel=levels[selected];save();draw();}
+  else if(d.filter){bankLevel=d.filter;draw();}
+  else if(d.mode)start(d.mode,d.unit);
+  else if(d.pair!==undefined)selectPair(b);
+  else if('close' in d)$('#lesson').close();
+  else if('flip' in d)flip();
+  else if(d.rate)record(d.rate==='got');
+  else if(d.answer){const ok=d.answer===currentWord().reading;if(!ok)b.classList.add('wrong');record(ok);}
+  else if('next' in d)advance();
+  else if('testReviewed' in d){session={...session,mode:'quiz',i:0,combo:0,right:0,xp:0,newUnit:false};showQuestion();}
+});
+$('#date').textContent=new Date().toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+draw();
+</script></body></html>
+
