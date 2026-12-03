@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yomi Studio · Japanese practice</title><style>*{box-sizing:border-box} :root{--ink:#252d46;--red:#ab4539;--bg:#fafaf7;--line:#dcddd5;--muted:#646963;--serif:Georgia,'Yu Mincho',serif}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Segoe UI',Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #cd8652;outline-offset:3px}aside{position:fixed;inset:0 auto 0 0;width:216px;background:#222a42;color:#faf8ef;padding:35px 18px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;margin:0 6px 50px;font:25px var(--serif);letter-spacing:-1px}.brand b{background:#ae5145;border:1px solid #d48372;box-shadow:inset 0 0 0 3px #ae5145,inset 0 0 0 4px #d48372;font:27px/40px var(--serif);width:40px;text-align:center}.navlabel,.eyebrow{font:600 11px/1.5 'Segoe UI',sans-serif;letter-spacing:1.8px}.navlabel{color:#b6bac6;margin:0 14px 12px}nav button{display:flex;align-items:center;gap:12px;text-align:left;width:100%;border:0;background:none;color:#cfd2db;border-radius:6px;padding:12px 14px;margin-bottom:6px;font-size:15px}nav button.active{background:#3c435b;color:white;box-shadow:inset 3px 0 #d88972}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}footer{margin-top:auto;border-top:1px solid #44495b;padding:20px 4px 0;display:flex;align-items:center;gap:12px}small{display:block;font-size:13px;color:var(--muted)}footer small{color:#bdc0cb}.avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#e3d6be;color:#303344;font:20px var(--serif)}main{margin-left:216px}header{padding:17px 4.5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}header i{font-style:normal;padding:0 10px;color:#999}header strong{color:var(--ink);font-weight:500}.date{display:flex;gap:8px;align-items:center}#view{max-width:1500px;margin:auto;padding:28px 4.5% 60px}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 30px/1.18 var(--serif)}h1{font-size:clamp(36px,3vw,52px);letter-spacing:-1.7px}h2{font-size:26px;letter-spacing:-.6px}h3{font-size:22px}.intro{margin:5px 0 22px;color:var(--muted)}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #cfcebf;border-radius:9px;background:#f1ecdc;min-height:246px;display:flex;align-items:center}.hero canvas{position:absolute;right:0;top:0;width:52%;height:100%;z-index:-1}.heroText{padding:28px 3.3%;width:55%}.eyebrow{color:var(--red);display:flex;align-items:center;gap:8px}.hero h2{font-size:clamp(32px,3vw,49px);margin:10px 0}.hero p{color:#525750;max-width:390px;font-size:15px}.btn{background:var(--red);border:1px solid var(--red);color:white;padding:10px 19px;border-radius:5px;font-weight:600;display:inline-flex;align-items:center;gap:8px}.hero .btn{margin:17px 0 0}.meta{font-size:13px;color:#606659;margin-left:12px}.cols{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;margin:20px 0}.panel,.path{background:#fff;border:1px solid var(--line);border-radius:8px}.panel{padding:21px 24px}.panelTitle{display:flex;align-items:center;justify-content:space-between;gap:10px}.panelTitle svg{color:#7a7d77}.wordRow{display:flex;align-items:center;gap:22px;margin:18px 0 13px}.tile{display:grid;place-items:center;background-color:#f5f2e7;background-image:linear-gradient(90deg,transparent 49.4%,#dedacc 50%,transparent 50.6%),linear-gradient(transparent 49.4%,#dedacc 50%,transparent 50.6%);border:1px solid #dcd8c9;border-radius:5px;min-width:88px;height:80px;font:36px var(--serif)}.jp{font-family:'Yu Mincho','Noto Serif JP',serif}.wordRow strong{font-size:19px}.sample{border-top:1px solid var(--line);padding-top:12px;font-size:17px}.sample small{margin-top:4px}.meter{height:7px;border-radius:6px;background:#e8e9e2;overflow:hidden;margin:9px 0 16px}.meter b{display:block;background:#77836a;height:100%}.goal{margin:21px 0 0;display:flex;justify-content:space-between;font-size:14px}.stats{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:12px}.stats b{font:25px var(--serif);display:block}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:26px 0 13px}.pathgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.path{padding:15px;display:flex;flex-direction:column;gap:6px}.path.current{border-color:#bcb5a2;background:#f7f5ed}.path .mark{font:23px var(--serif);color:#7c816f}.pill{font-size:12px;color:#746248}.link{border:0;background:none;padding:0;color:var(--red);font-size:14px}.list{display:grid;gap:10px}.list article{padding:15px 20px}.list summary{cursor:pointer}.search{padding:10px;width:100%;border:1px solid var(--line);border-radius:5px;margin:8px 0 16px}dialog{width:min(540px,92vw);padding:28px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--bg)}dialog::backdrop{background:#1b2134aa}.question{font-size:48px;text-align:center;margin:20px 0}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}.choice{padding:12px;border:1px solid var(--line);background:white;border-radius:6px;color:var(--ink)}.choice.correct{background:#e4ecdf;border-color:#698463}.choice.wrong{background:#f8e5e1;border-color:var(--red)}.feedback{margin:14px 0}.detail{margin:12px 0}.dim{color:var(--muted)}@media(max-width:1100px){aside{width:185px}.brand{font-size:22px}main{margin-left:185px}.meta{display:block;margin:6px 0 0}.heroText{width:57%}.path{padding:12px}.panel{padding:18px}}@media(max-width:760px){aside{position:static;width:auto;padding:12px 16px;display:block}.brand{margin:0 0 10px}.brand b{line-height:30px;width:30px;font-size:21px}.navlabel,footer{display:none}nav{display:flex}nav button{justify-content:center;padding:8px 5px;margin:0;font-size:13px;gap:5px}nav button.active{box-shadow:inset 0 -2px #d88972}main{margin:0}header{padding:12px 4%}#view{padding:20px 4%}.cols{grid-template-columns:1fr}.pathgrid{grid-template-columns:1fr 1fr}.heroText{width:65%;padding:19px}.hero canvas{width:43%}.hero h2{font-size:30px}.hero p{font-size:14px}.hero{min-height:240px}.date svg{display:none}}
 </style><style>.deskTitle,.unit,.result,.actions,.filters{display:flex;align-items:center;gap:12px}.deskTitle,.result{justify-content:space-between}.xpBadge{background:#f6ecd5;border:1px solid #ddc993;border-radius:20px;padding:6px 14px;color:#725526;font-weight:650;white-space:nowrap}.actions,.filters{flex-wrap:wrap;margin:16px 0 0}.hero .btn{margin:0}.outline,.filters button{background:#fffaf0;border:1px solid #bcad96;border-radius:5px;color:var(--ink);font-weight:600;padding:10px 15px}.filters button{background:#fff;padding:6px 13px}.filters button[aria-pressed=true]{background:var(--ink);color:white}.example{border-top:1px solid var(--line);padding-top:12px}.example p{font-size:19px}.example small,.romaji{margin-top:4px}.romaji{display:block;font-size:14px;color:#795243;font-style:italic}.jlpt-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.jlpt-path .path{text-align:left;color:var(--ink)}.jlpt-path .path:disabled{color:#626760;background:#f2f3ee;cursor:default}.jlpt-path .current{border:1px solid #bd7560;box-shadow:inset 0 3px #bd7560}.level-id{font:23px Georgia,serif}.unit{padding:13px 16px}.unitNo{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#f0efe7;color:#6f644f;flex-shrink:0}.unitActions{display:flex;gap:14px;margin-left:auto}.studyFace{text-align:center;padding:18px 8px;background:#f4f1e7;border:1px solid #dad5c4;border-radius:9px}.studyFace .question{margin:8px 0}.studyFace.turned{animation:flip-in .24s ease-out}.result{color:#784f36;background:#f3eee1;padding:8px 12px;border-radius:5px}.wide{justify-content:center;width:100%;margin-top:15px}.endStamp{font-size:36px;color:#b57833}.matchBoard{display:grid;grid-template-columns:1fr 1fr;gap:10px}.matchBoard .choice{min-height:48px}.matchBoard [aria-pressed=true]{box-shadow:0 0 0 2px var(--red)}.matchBoard .correct{opacity:.65}.matchNote{min-height:28px;margin:12px 0 0}.gameLink{margin-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:3px}dialog{max-height:90dvh;overflow:auto}nav button span{width:20px;text-align:center}button:hover:not(:disabled){filter:brightness(.96)}@keyframes flip-in{from{transform:perspective(500px) rotateY(20deg);opacity:.45}to{transform:rotateY(0);opacity:1}}@media(prefers-reduced-motion:reduce){.studyFace.turned{animation:none}}@media(max-width:850px){.jlpt-path{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}.heroText{width:64%}}@media(max-width:540px){.hero canvas{width:36%}.heroText{width:74%}.xpBadge{padding:4px 9px;font-size:14px}.jlpt-path{grid-template-columns:repeat(3,minmax(0,1fr))}.sectionhead{gap:12px}.sectionhead small{text-align:right}.unitActions{flex-direction:column;gap:4px}.hero h2{font-size:30px}.hero .actions{gap:6px}.actions button{font-size:14px;padding:8px 10px}}
-.routeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.routeGrid .btn{margin-top:12px}.routeTitle{display:flex;align-items:center;gap:12px;margin:12px 0}.routeTitle .tile{min-width:50px;height:50px;font-size:25px}.topicBanner{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:1px solid #d1d4c9;border-radius:7px;background:#eef0e8;padding:15px 20px;color:var(--ink)}.topicBanner b{font-size:14px}.topicBanner strong{font:22px Georgia,serif}@media(max-width:500px){nav button{font-size:12px}nav button span{display:none}}.odds{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:13px;margin:8px 0}.pack0{background:#faf2e8}.pack1{background:#efeff7}.btn:disabled{opacity:.55;cursor:default}.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:11px}.print{display:grid;text-align:center;align-content:center;gap:4px;border:1px solid #c6cabe;border-radius:8px;background:#f2f3eb;padding:12px 5px;min-height:155px}.print b{font:38px Georgia,serif}.print span{font-size:13px}.rarity1{background:#e1efe7;border-color:#a4c8ae}.rarity2{background:#e4e9fa;border-color:#a3b1d5}.rarity3{background:linear-gradient(145deg,#ffedbb,#efd3ae,#faf1cd);border-color:#c5a563}.print.missing{background:#f3f2ee;border-style:dashed;color:#696b68}.reveal .print{animation:flip-in .35s ease-out}@media(prefers-reduced-motion:reduce){.reveal .print{animation:none}}@media(max-width:760px){nav{flex-wrap:wrap}nav button{width:auto;flex:1}}</style></head>
+.routeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.routeGrid .btn{margin-top:12px}.routeTitle{display:flex;align-items:center;gap:12px;margin:12px 0}.routeTitle .tile{min-width:50px;height:50px;font-size:25px}.topicBanner{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:1px solid #d1d4c9;border-radius:7px;background:#eef0e8;padding:15px 20px;color:var(--ink)}.topicBanner b{font-size:14px}.topicBanner strong{font:22px Georgia,serif}@media(max-width:500px){nav button{font-size:12px}nav button span{display:none}}.odds{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:13px;margin:8px 0}.pack0{background:#faf2e8}.pack1{background:#efeff7}.btn:disabled{opacity:.55;cursor:default}.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:11px}.print{display:grid;text-align:center;align-content:center;gap:4px;border:1px solid #c6cabe;border-radius:8px;background:#f2f3eb;padding:12px 5px;min-height:155px}.print b{font:38px Georgia,serif}.print span{font-size:13px}.rarity1{background:#e1efe7;border-color:#a4c8ae}.rarity2{background:#e4e9fa;border-color:#a3b1d5}.rarity3{background:linear-gradient(145deg,#ffedbb,#efd3ae,#faf1cd);border-color:#c5a563}.print.missing{background:#f3f2ee;border-style:dashed;color:#696b68}.reveal .print{animation:flip-in .35s ease-out}@media(prefers-reduced-motion:reduce){.reveal .print{animation:none}}@media(max-width:760px){nav{flex-wrap:wrap}nav button{width:auto;flex:1}}.songPanel{margin:18px 0}.songPanel iframe{display:block;width:100%;height:152px;border:0;border-radius:12px;margin:16px 0 4px}.songForm{display:grid;gap:12px;margin-top:15px}.songForm label{display:grid;gap:4px}.songForm input,.songForm textarea,#songPick{font:inherit;padding:8px;border:1px solid var(--line);border-radius:5px;max-width:100%}.songForm textarea{resize:vertical}.lyricLines{white-space:pre-wrap;font-size:25px;line-height:2.15;margin:16px 0 0;overflow-wrap:anywhere}.lyricLines rt{font-size:12px;color:#85483d}.songPanel .romaji{white-space:pre-wrap}.songPanel h2{margin-top:5px}#songError{color:var(--red)}</style></head>
 <body><aside><div class="brand"><b lang="ja">読</b><span>Yomi Studio</span></div><div class="navlabel">WORKSPACE</div><nav id="nav"></nav><footer><span class="avatar">V</span><div>Vincent<small>Personal workspace</small></div></footer></aside><main><header><span>Workspace <i>/</i> <strong id="crumb">Study desk</strong></span><span class="date" id="date"></span></header><section id="view"></section></main><dialog id="lesson" aria-label="Study session"><div id="practice"></div></dialog><script>const WORDS = [
   {
     "word": "予定",
@@ -1113,6 +1113,126 @@ async function visitShop(pack){
   catch(e){shopMessage=e?.message?.startsWith('Earn a little')?e.message:'Collection storage is unavailable. No XP was spent.';}
   finally{shopBusy=false;if(page==='shop')paintShop();}
 }
+</script><script>// A track ID is the only user-supplied value sent to Spotify.
+function spotifyTrack(value) {
+  const raw=value.trim();
+  const uri=/^spotify:track:([a-zA-Z0-9]{22})$/.exec(raw);
+  if(uri)return uri[1];
+  try {
+    const url=new URL(raw);
+    if(url.origin!=='https://open.spotify.com')return null;
+    return /^\/(?:intl-[\w-]+\/)?track\/([a-zA-Z0-9]{22})\/?$/.exec(url.pathname)?.[1]||null;
+  }catch{return null;}
+}
+const safeSongText=value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const songTerms=[
+  ['桜','さくら','cherry blossom','sakura'],['弥生','やよい','traditional name for the third lunar month','yayoi'],['空','そら','sky','sora'],
+  ['君','きみ','you','kimi'],['僕','ぼく','I','boku'],['私','わたし','I','watashi'],['夢','ゆめ','dream','yume'],['恋','こい','romantic love','koi'],
+  ['心','こころ','heart; mind','kokoro'],['涙','なみだ','tears','namida'],['声','こえ','voice','koe'],['夜','よる','night','yoru'],
+  ['未来','みらい','future','mirai'],['記憶','きおく','memory','kioku'],['世界','せかい','world','sekai'],['季節','きせつ','season','kisetsu'],
+  ['笑顔','えがお','smile','egao'],['言葉','ことば','words','kotoba'],['光','ひかり','light','hikari'],['星','ほし','star','hoshi'],
+  ['雨','あめ','rain','ame'],['風','かぜ','wind','kaze'],['思い出','おもいで','memory; recollection','omoide'],['約束','やくそく','promise','yakusoku'],
+  ['夜空','よぞら','night sky','yozora'],['気持ち','きもち','feeling','kimochi'],['二人','ふたり','two people','futari'],['永遠','えいえん','eternity','eien']
+];
+const starterSong={id:'sakura',title:'さくらさくら · Sakura Sakura',track:'6wZ69s8nOLJDQMjzmHFZI3',lines:'桜 さくら\n弥生の空は',guide:'Sakura sakura / Yayoi no sora wa',terms:[]};
+let songId='sakura';
+const songShelf=()=>[starterSong,...(state.songs||[])];
+function songRomaji(kana){
+  const table={};
+  const rows=[
+    ['あいうえお','a i u e o'],['かきくけこ','ka ki ku ke ko'],['さしすせそ','sa shi su se so'],['たちつてと','ta chi tsu te to'],
+    ['なにぬねの','na ni nu ne no'],['はひふへほ','ha hi fu he ho'],['まみむめも','ma mi mu me mo'],['やゆよ','ya yu yo'],['らりるれろ','ra ri ru re ro'],
+    ['わをん','wa o n'],['がぎぐげご','ga gi gu ge go'],['ざじずぜぞ','za ji zu ze zo'],['だぢづでど','da ji zu de do'],['ばびぶべぼ','ba bi bu be bo'],['ぱぴぷぺぽ','pa pi pu pe po'],['ぁぃぅぇぉ','a i u e o']
+  ];
+  for(const [letters,sounds] of rows)[...letters].forEach((c,i)=>table[c]=sounds.split(' ')[i]);
+  const text=kana.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));let result='',double=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];if(c==='っ'){double=true;continue;}
+    if(c==='ー'){result+=result.match(/[aeiou]$/)?.[0]||'';continue;}
+    let sound=table[c]||c;
+    if('ゃゅょ'.includes(text[i+1]||' ')&&sound.endsWith('i')){
+      const vowel={ゃ:'a',ゅ:'u',ょ:'o'}[text[++i]];
+      sound=sound.slice(0,-1)+(/^(shi|chi|ji)$/.test(sound)?'':'y')+vowel;
+    }
+    if(double){result+=sound.startsWith('ch')?'t':sound[0];double=false;}
+    result+=sound;
+  }return result;
+}
+const selectedSong=()=>songShelf().find(s=>s.id===songId)||starterSong;
+function lyricDictionary(song){
+  const dictionary=new Map([...vocabulary.values()].map(w=>[w.word,{word:w.word,reading:w.reading,meaning:w.meaning}]));
+  for(const [word,reading,meaning,latin] of songTerms)dictionary.set(word,{word,reading,meaning,latin});
+  for(const w of song.terms)dictionary.set(w.word,w);
+  return dictionary;
+}
+function lyricParts(song){
+  const dict=lyricDictionary(song),parts=[];
+  const tokenizer=new Intl.Segmenter('ja',{granularity:'word'});
+  for(const {segment} of tokenizer.segment(song.lines)){
+    const entry=dict.get(segment);
+    parts.push({text:segment,entry});
+  }
+  // Explicitly annotated words take priority over automatic segmentation.
+  for(const w of [...song.terms].sort((a,b)=>b.word.length-a.word.length)){
+    if(parts.some(p=>p.entry?.word===w.word))continue;
+    if(song.lines.includes(w.word))parts.push({text:'',entry:w});
+  }
+  return parts;
+}
+function lyricWords(song){
+  const parts=lyricParts(song);
+  return [...new Map(parts.filter(p=>p.entry).map(p=>[p.entry.word,p.entry])).values()];
+}
+function showSongs(){
+  const song=selectedSong(),esc=safeSongText;
+  const words=lyricWords(song),track=/^[a-zA-Z0-9]{22}$/.test(song.track)?song.track:'';
+  $('#view').innerHTML=`<h1>Song study</h1><p class="intro">Listen for a line you recognize, then practice reading it.</p>
+    <div class="actions"><label>Song <select id="songPick">${songShelf().map(s=>`<option value="${esc(s.id)}" ${s.id===song.id?'selected':''}>${esc(s.title)}</option>`).join('')}</select></label><button class="btn" data-add-song>Add a song</button></div>
+    <div class="panel songPanel"><div class="eyebrow">LISTEN & READ</div><h2>${esc(song.title)}</h2>
+    ${track?`<iframe title="Spotify track player" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/track/${track}"></iframe><a class="link" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/track/${track}">Open track in Spotify</a>`:''}
+    <div class="lyricLines" lang="ja">${lyricParts(song).map(p=>p.entry&&p.text?`<ruby>${esc(p.text)}<rt>${esc(p.entry.reading)}</rt></ruby>`:esc(p.text)).join('')}</div>
+    ${song.guide?`<p class="romaji">${esc(song.guide)}</p>`:''}
+    ${song.id==='sakura'?'<small>Traditional song · opening excerpt, modern spelling. Recordings may use a different verse.</small>':''}</div>
+    <div class="sectionhead"><h2>Words in this excerpt</h2><small>${words.length} words</small></div>
+    <div class="list">${words.map(w=>`<div class="panel unit"><strong lang="ja">${esc(w.word)}</strong><span>${esc(w.reading)}${' · '+esc(w.latin||songRomaji(w.reading))}</span><small>${esc(w.meaning)}</small></div>`).join('')||'<p>Add a word and its reading below to start practicing this excerpt.</p>'}</div>
+    <div class="actions"><button class="btn" data-song-mode="quiz" ${words.length?'':'disabled'}>Quiz these readings</button><button class="outline" data-song-mode="flash" ${words.length?'':'disabled'}>Study flashcards</button>${song.id!=='sakura'?'<button class="link" data-edit-song>Edit song or add a reading</button>':''}</div>`;
+  $('#songPick').onchange=e=>{songId=e.target.value;showSongs();};
+}
+function songEditor(edit){
+  const s=edit?selectedSong():{title:'',track:'',lines:'',guide:'',terms:[]},esc=safeSongText;
+  $('#practice').innerHTML=`<div class="panelTitle"><h2>${edit?'Edit song':'Add a song'}</h2><button class="link" data-close>Close</button></div><form id="songForm" class="songForm">
+  <label>Song title<input name="title" required maxlength="100" value="${esc(s.title)}"></label>
+  <label>Spotify track link or URI<input name="track" placeholder="https://open.spotify.com/track/…" value="${s.track?'https://open.spotify.com/track/'+s.track:''}"></label>
+  <label>Japanese excerpt<textarea name="lines" rows="3" required maxlength="1200" placeholder="Paste the lines you want to learn">${esc(s.lines)}</textarea></label>
+  <label>Line romaji (optional)<input name="guide" maxlength="2000" value="${esc(s.guide)}"></label>
+  <label>Extra readings (optional)<small>One per line: word | hiragana | meaning. Use this for a word we missed or a reading specific to this song.</small><textarea name="terms" rows="3" placeholder="景色 | けしき | scenery">${esc(s.terms.map(w=>[w.word,w.reading,w.meaning].join(' | ')).join('\n'))}</textarea></label>
+  <small>Spotify supplies the player. Paste the excerpt yourself. Your songs are saved in this browser.</small><p id="songError" role="alert"></p><button class="btn">Save song</button></form>`;
+  $('#lesson').showModal();
+  $('#songForm').onsubmit=e=>{
+    e.preventDefault();const fields=new FormData(e.target),val=k=>String(fields.get(k)||'').trim(),track=spotifyTrack(val('track')),lines=val('lines');
+    const error=message=>{$('#songError').textContent=message;};
+    if(!val('title')||!lines)return error('Enter a title and a Japanese excerpt.');
+    if(val('track')&&!track)return error('Paste a Spotify track link or spotify:track URI. For a short link, open it and copy the full track URL.');
+    const terms=[];
+    for(const line of val('terms').split('\n').filter(l=>l.trim())){
+      const fields=line.split('|').map(t=>t.trim());
+      if(fields.length!==3||!lines.includes(fields[0])||! /^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}々ー]+$/u.test(fields[0])||! /^[ぁ-ゖー]+$/.test(fields[1])||!fields[2])return error('Each extra reading needs a word from the excerpt, hiragana, and a meaning separated by |.');
+      terms.push({word:fields[0],reading:fields[1],meaning:fields[2]});
+    }
+    const record={id:edit?s.id:crypto.randomUUID(),title:val('title'),track:track||'',lines,guide:val('guide'),terms};
+    state.songs=[...(state.songs||[]).filter(old=>old.id!==record.id),record];songId=record.id;save();$('#lesson').close();showSongs();
+  };
+}
+function startSongPractice(mode){
+  const song=selectedSong();
+  const cards=lyricWords(song).map(w=>{
+    const line=song.lines.split('\n').find(l=>l.includes(w.word))||w.word;
+    return {word:w.word,reading:w.reading,meaning:safeSongText(w.meaning),sentence:safeSongText(line),kana:w.reading,romaji:w.latin||songRomaji(w.reading),english:'',level:vocabulary.get(w.word)?.level||'N5',topic:'Song study'};
+  }).sort((a,b)=>Number(passed(a))-Number(passed(b))||card(a).due-card(b).due);
+  if(!cards.length)return;
+  session={mode,lyric:true,unit:{words:cards},cards:cards.slice(0,5),i:0,combo:0,right:0,xp:0,newUnit:false};
+  $('#lesson').showModal();showQuestion();
+}
 </script><script>const $ = selector => document.querySelector(selector);
 const levels = ['N5','N4','N3','N2','N1'];
 const levelNames = ['Foundations','Everyday life','Independent reading','Advanced reading','Nuance & expression'];
@@ -1159,8 +1279,8 @@ const routes=THEMES.map(theme=>({...theme,units:theme.chapters.map(([name,keys])
 let route=routes.find(r=>r.name===state.route);
 const currentUnits=()=>route?route.units:units[selected];
 const currentUnit=()=>route?(route.units.find(u=>!complete(u))||route.units.at(-1)):activeUnit();
-const pageNames={desk:'Study desk',paths:'Topic paths',shop:'Card shop',bank:'Word bank',progress:'Progress'};
-const glyph={desk:'▦',paths:'道',shop:'✦',bank:'本',progress:'◴'};
+const pageNames={desk:'Study desk',paths:'Topic paths',songs:'Song study',shop:'Card shop',bank:'Word bank',progress:'Progress'};
+const glyph={songs:'♫',desk:'▦',paths:'道',shop:'✦',bank:'本',progress:'◴'};
 let page='desk',bankLevel=levels[selected],bankQuery='',session=null;
 const dailyLogs=()=>state.logs.filter(l=>dayKey(l.t)===dayKey());
 function streak() {
@@ -1192,6 +1312,7 @@ function unitList(){
 function draw(){
   $('#crumb').textContent=pageNames[page];
   $('#nav').innerHTML=Object.keys(pageNames).map(k=>`<button class="${k===page?'active':''}" data-page="${k}"><span aria-hidden="true">${glyph[k]}</span>${pageNames[k]}</button>`).join('');
+  if(page==='songs'){showSongs();return;}
   if(page==='shop'){paintShop();return;}
   const u=currentUnit();
   if(page==='paths'){
@@ -1302,10 +1423,10 @@ function record(ok){
     else{if(r.rank>0)state.cleared[w.word]=true;r.rank=0;r.lastCorrect=null;}
     r.tries++;r.due=now+(ok?[0,1,3,7,15,30][r.rank]*86400000:60000);state.cards[w.word]=r;
     s.combo=ok?s.combo+1:0;state.best=Math.max(state.best,s.combo);
-    if(!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
+    if(!s.lyric&&!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
     if(openLevel()>beforeLevel){selected=openLevel();state.selected=selected;}
   }
-  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();draw();
+  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();if(!s.lyric)draw();
   if(flash){advance();return;}
   document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;b.classList.toggle('correct',b.dataset.answer===w.reading);});
   $('#feedback').innerHTML=`<div class="result"><strong>${ok?'Correct!':'Reading: '+w.reading}</strong><span>${xp?'+'+xp+' XP':''} ${s.combo>=2?' · '+s.combo+' combo':''}</span></div><p class="detail"><b lang="ja">${w.word}（${w.reading}）</b> · ${w.meaning}</p>${example(w)}<button class="btn wide" data-next>${s.i===s.cards.length-1?'Finish quiz':'Next word'}</button>`;
@@ -1316,12 +1437,15 @@ function advance(){
   if(!s?.graded)return;
   if(++s.i<s.cards.length){showQuestion();return;}
   const flash=s.mode==='flash';
-  $('#practice').innerHTML=`<div class="endStamp" aria-hidden="true">✦</div><div class="eyebrow">SESSION COMPLETE</div><h2 class="detail">${s.newUnit?'Unit cleared!':'おつかれさま！'}</h2><p>${flash?s.cards.length+' flashcards reviewed.':s.right+' of '+s.cards.length+' readings correct.'} You earned ${s.xp} XP.</p><div class="actions"><button class="btn" data-close>Back to desk</button>${flash?'<button class="outline" data-test-reviewed>Quiz these words</button>':''}</div>`;
+  $('#practice').innerHTML=`<div class="endStamp" aria-hidden="true">✦</div><div class="eyebrow">SESSION COMPLETE</div><h2 class="detail">${s.newUnit?'Unit cleared!':'おつかれさま！'}</h2><p>${flash?s.cards.length+' flashcards reviewed.':s.right+' of '+s.cards.length+' readings correct.'} You earned ${s.xp} XP.</p><div class="actions"><button class="btn" data-close>${s.lyric?'Back to song':'Back to desk'}</button>${flash?'<button class="outline" data-test-reviewed>Quiz these words</button>':''}</div>`;
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
   const d=b.dataset;
   if(d.page){page=d.page;draw();if(page==='shop')visitShop();window.scrollTo(0,0);}
+  else if('addSong' in d)songEditor(false);
+  else if('editSong' in d)songEditor(true);
+  else if(d.songMode)startSongPractice(d.songMode);
   else if(d.pack!==undefined)visitShop(PACKS[Number(d.pack)]);
   else if(d.route!==undefined){route=routes[Number(d.route)];state.route=route.name;page='desk';save();draw();window.scrollTo(0,0);}
   else if(d.level!==undefined){route=undefined;state.route=null;selected=Number(d.level);state.selected=selected;bankLevel=levels[selected];save();draw();}

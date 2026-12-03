@@ -44,8 +44,8 @@ const routes=THEMES.map(theme=>({...theme,units:theme.chapters.map(([name,keys])
 let route=routes.find(r=>r.name===state.route);
 const currentUnits=()=>route?route.units:units[selected];
 const currentUnit=()=>route?(route.units.find(u=>!complete(u))||route.units.at(-1)):activeUnit();
-const pageNames={desk:'Study desk',paths:'Topic paths',shop:'Card shop',bank:'Word bank',progress:'Progress'};
-const glyph={desk:'▦',paths:'道',shop:'✦',bank:'本',progress:'◴'};
+const pageNames={desk:'Study desk',paths:'Topic paths',songs:'Song study',shop:'Card shop',bank:'Word bank',progress:'Progress'};
+const glyph={songs:'♫',desk:'▦',paths:'道',shop:'✦',bank:'本',progress:'◴'};
 let page='desk',bankLevel=levels[selected],bankQuery='',session=null;
 const dailyLogs=()=>state.logs.filter(l=>dayKey(l.t)===dayKey());
 function streak() {
@@ -77,6 +77,7 @@ function unitList(){
 function draw(){
   $('#crumb').textContent=pageNames[page];
   $('#nav').innerHTML=Object.keys(pageNames).map(k=>`<button class="${k===page?'active':''}" data-page="${k}"><span aria-hidden="true">${glyph[k]}</span>${pageNames[k]}</button>`).join('');
+  if(page==='songs'){showSongs();return;}
   if(page==='shop'){paintShop();return;}
   const u=currentUnit();
   if(page==='paths'){
@@ -187,10 +188,10 @@ function record(ok){
     else{if(r.rank>0)state.cleared[w.word]=true;r.rank=0;r.lastCorrect=null;}
     r.tries++;r.due=now+(ok?[0,1,3,7,15,30][r.rank]*86400000:60000);state.cards[w.word]=r;
     s.combo=ok?s.combo+1:0;state.best=Math.max(state.best,s.combo);
-    if(!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
+    if(!s.lyric&&!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
     if(openLevel()>beforeLevel){selected=openLevel();state.selected=selected;}
   }
-  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();draw();
+  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();if(!s.lyric)draw();
   if(flash){advance();return;}
   document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;b.classList.toggle('correct',b.dataset.answer===w.reading);});
   $('#feedback').innerHTML=`<div class="result"><strong>${ok?'Correct!':'Reading: '+w.reading}</strong><span>${xp?'+'+xp+' XP':''} ${s.combo>=2?' · '+s.combo+' combo':''}</span></div><p class="detail"><b lang="ja">${w.word}（${w.reading}）</b> · ${w.meaning}</p>${example(w)}<button class="btn wide" data-next>${s.i===s.cards.length-1?'Finish quiz':'Next word'}</button>`;
@@ -201,12 +202,15 @@ function advance(){
   if(!s?.graded)return;
   if(++s.i<s.cards.length){showQuestion();return;}
   const flash=s.mode==='flash';
-  $('#practice').innerHTML=`<div class="endStamp" aria-hidden="true">✦</div><div class="eyebrow">SESSION COMPLETE</div><h2 class="detail">${s.newUnit?'Unit cleared!':'おつかれさま！'}</h2><p>${flash?s.cards.length+' flashcards reviewed.':s.right+' of '+s.cards.length+' readings correct.'} You earned ${s.xp} XP.</p><div class="actions"><button class="btn" data-close>Back to desk</button>${flash?'<button class="outline" data-test-reviewed>Quiz these words</button>':''}</div>`;
+  $('#practice').innerHTML=`<div class="endStamp" aria-hidden="true">✦</div><div class="eyebrow">SESSION COMPLETE</div><h2 class="detail">${s.newUnit?'Unit cleared!':'おつかれさま！'}</h2><p>${flash?s.cards.length+' flashcards reviewed.':s.right+' of '+s.cards.length+' readings correct.'} You earned ${s.xp} XP.</p><div class="actions"><button class="btn" data-close>${s.lyric?'Back to song':'Back to desk'}</button>${flash?'<button class="outline" data-test-reviewed>Quiz these words</button>':''}</div>`;
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
   const d=b.dataset;
   if(d.page){page=d.page;draw();if(page==='shop')visitShop();window.scrollTo(0,0);}
+  else if('addSong' in d)songEditor(false);
+  else if('editSong' in d)songEditor(true);
+  else if(d.songMode)startSongPractice(d.songMode);
   else if(d.pack!==undefined)visitShop(PACKS[Number(d.pack)]);
   else if(d.route!==undefined){route=routes[Number(d.route)];state.route=route.name;page='desk';save();draw();window.scrollTo(0,0);}
   else if(d.level!==undefined){route=undefined;state.route=null;selected=Number(d.level);state.selected=selected;bankLevel=levels[selected];save();draw();}
