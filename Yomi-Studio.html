@@ -1304,15 +1304,48 @@ function loadJapaneseTokenizer(){
   }).catch(e=>{tokenizerReady=null;throw e;});
   return tokenizerReady;
 }
+const lyricExpressions=[
+  ['予想通り','よそうどおり','just as expected'],['予想どおり','よそうどおり','just as expected'],
+  ['予想の通り','よそうのとおり','as expected'],['予想した通り','よそうしたとおり','just as predicted'],
+  ['いつも通り','いつもどおり','as usual'],['いつもどおり','いつもどおり','as usual'],
+  ['予定通り','よていどおり','as planned'],['計画通り','けいかくどおり','according to plan'],
+  ['時間通り','じかんどおり','on time'],['約束通り','やくそくどおり','as promised'],
+  ['期待通り','きたいどおり','as hoped or expected'],['思い通り','おもいどおり','the way one wants'],
+  ['言った通り','いったとおり','just as someone said'],['その通り','そのとおり','exactly right; just so'],
+  ['通り過ぎる','とおりすぎる','to pass by'],['通りすがり','とおりすがり','passing by'],
+  ['この通りを歩く','このとおりをあるく','to walk down this street'],
+  ['気がする','きがする','to have the feeling that…'],['気にする','きにする','to mind; to worry about'],
+  ['気が付く','きがつく','to notice; to realize'],['目が覚める','めがさめる','to wake up'],
+  ['手を振る','てをふる','to wave'],['胸が痛い','むねがいたい','my chest or heart aches']
+].map(([word,reading,meaning])=>({word,reading,meaning}));
 function lineTokens(song,line,tokenizer,dict){
   const words=tokenizer?tokenizer.tokenize(line):[...new Intl.Segmenter('ja',{granularity:'word'}).segment(line)].map(p=>({surface_form:p.segment}));
-  return words.map(t=>{
+  const phrases=[...song.terms.map(w=>({...w,source:'Your song note'})),...lyricExpressions.map(w=>({...w,source:'Phrase meaning'}))].sort((a,b)=>b.word.length-a.word.length);
+  const result=[];
+  for(let i=0;i<words.length;i++){
+    const t=words[i];
+    // Only join complete, adjacent tokens. A substring inside a different word
+    // (or across punctuation) is insufficient evidence for a phrase reading.
+    let joined=false;
+    for(const phrase of phrases){
+      if(!phrase.word.startsWith(t.surface_form))continue;
+      let surface=t.surface_form,end=i;
+      while(surface.length<phrase.word.length&&end+1<words.length)surface+=words[++end].surface_form;
+      if(surface!==phrase.word)continue;
+      if(surface==='その通り'&&['を','で','に','沿い'].includes(words[end+1]?.surface_form))continue;
+      result.push({...phrase,latin:songRomaji(phrase.reading)});i=end;joined=true;break;
+    }
+    if(joined)continue;
     const word=t.surface_form,known=dict.get(word),custom=song.terms.find(w=>w.word===word);
     const reading=hira(custom?.reading||t.reading||known?.reading||(!hasHan(word)?word:''));
     const spoken=t.pos==='助詞'?({'は':'わ','へ':'え','を':'お'}[word]||reading):reading;
     const latin=custom?songRomaji(reading):songRomaji(spoken||'…');
-    return {word,reading,latin,meaning:custom?.meaning||known?.meaning||dict.get(t.basic_form)?.meaning||''};
-  });
+    const entry=known||dict.get(t.basic_form);
+    const compatible=entry&&(!t.reading||word!==entry.word||hira(t.reading)===entry.reading);
+    const suffix=word==='通り'&&reading==='どおり'&&t.pos_detail_1==='接尾';
+    result.push({word,reading,latin,meaning:suffix?'in accordance with; as…':compatible?entry.meaning:'',source:suffix?'Suffix meaning':'Dictionary gloss'});
+  }
+  return result;
 }
 function renderLyricRows(song,tokenizer){
   const host=$('#lyricRows');if(!host)return;
@@ -1336,16 +1369,25 @@ function openCharacter(song,token){
   const esc=safeSongText,list=state.lyricPicks||[],same=p=>p.song===song.id&&p.char===token.char&&p.word===token.word&&p.reading===token.reading;
   const already=list.some(same);
   $('#practice').innerHTML=`<div class="panelTitle"><span class="eyebrow">KANJI FROM A SONG</span><button class="link" data-close>Close</button></div><div class="question jp">${esc(token.char)}</div><h3>${esc(token.word)}</h3>
-    <p>${token.reading?esc(token.reading)+' · '+esc(songRomaji(token.reading)):'Word reading unavailable'}</p><p>${esc(token.meaning)}</p><div class="example" lang="ja">${esc(token.line)}</div><p id="charDetail" class="detail" aria-live="polite"></p><button id="keepChar" class="btn" ${already?'disabled':''}>${already?'Saved to this song':'Save for review'}</button>`;
+    <p>${token.reading?esc(token.reading)+' · '+esc(songRomaji(token.reading)):'Word reading unavailable'}</p><small>${esc(token.source||'Dictionary gloss')}</small><p>${esc(token.meaning||'Contextual meaning unavailable')}</p><div class="example" lang="ja">${esc(token.line)}</div><small lang="en">${esc(englishCache(token.line))}</small><details><summary>General kanji meanings and readings</summary><p id="charDetail" class="detail" aria-live="polite">Loading character entry…</p></details><button id="keepChar" class="btn" ${already?'disabled':''}>${already?'Saved to this song':'Save for review'}</button>`;
   $('#lesson').showModal();
   $('#keepChar').onclick=e=>{state.lyricPicks=[...(state.lyricPicks||[]).filter(p=>!same(p)),{...token,song:song.id}];save();e.target.disabled=true;e.target.textContent='Saved to this song';drawSavedPicks(song);};
   const info=$('#charDetail');
   fetch('https://kanjiapi.dev/v1/kanji/'+encodeURIComponent(token.char),{signal:AbortSignal.timeout(8000)}).then(r=>r.ok?r.json():null).then(data=>{
-    if(data)info.textContent=[data.meanings?.slice(0,5).join(', '),[...(data.kun_readings||[]),...(data.on_readings||[])].slice(0,8).join(' · ')].filter(Boolean).join(' — ');
-  }).catch(()=>{});
+    info.textContent=data?[data.meanings?.slice(0,5).join(', '),[...(data.kun_readings||[]),...(data.on_readings||[])].slice(0,8).join(' · ')].filter(Boolean).join(' — '):'Character entry unavailable.';
+  }).catch(()=>{info.textContent='Character entry unavailable.';});
 }
 function drawSavedPicks(song){
   const el=$('#savedLyricPicks');if(!el)return;const picks=(state.lyricPicks||[]).filter(p=>p.song===song.id);
+  let changed=false;
+  for(const p of picks){
+    if(!p.line||p.source==='Your song note')continue;
+    const matches=lineTokens(song,p.line,null,lyricDictionary(song)).filter(t=>t.word.includes(p.char));
+    if(matches.length===1&&matches[0].source!=='Dictionary gloss'&&(matches[0].word!==p.word||matches[0].meaning!==p.meaning)){
+      Object.assign(p,matches[0]);changed=true;
+    }
+  }
+  if(changed)save();
   el.replaceChildren();
   if(!picks.length)return;
   const h=document.createElement('h3');h.textContent='Saved kanji';el.append(h);
@@ -1469,8 +1511,14 @@ function lyricParts(song){
   return parts;
 }
 function lyricWords(song){
-  const parts=lyricParts(song);
-  return [...new Map(parts.filter(p=>p.entry).map(p=>[p.entry.word,p.entry])).values()];
+  const dict=lyricDictionary(song),found=new Map();
+  for(const line of song.lines.split(/\r?\n/)){
+    for(const part of lineTokens(song,line,null,dict)){
+      if(part.meaning&&part.reading)found.set(part.word,part);
+    }
+  }
+  for(const term of song.terms)if(song.lines.includes(term.word))found.set(term.word,term);
+  return [...found.values()];
 }
 function showSongs(){
   const song=selectedSong(),esc=safeSongText;

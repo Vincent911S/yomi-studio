@@ -65,8 +65,14 @@ function lyricParts(song){
   return parts;
 }
 function lyricWords(song){
-  const parts=lyricParts(song);
-  return [...new Map(parts.filter(p=>p.entry).map(p=>[p.entry.word,p.entry])).values()];
+  const dict=lyricDictionary(song),found=new Map();
+  for(const line of song.lines.split(/\r?\n/)){
+    for(const part of lineTokens(song,line,null,dict)){
+      if(part.meaning&&part.reading)found.set(part.word,part);
+    }
+  }
+  for(const term of song.terms)if(song.lines.includes(term.word))found.set(term.word,term);
+  return [...found.values()];
 }
 function showSongs(){
   const song=selectedSong(),esc=safeSongText;
