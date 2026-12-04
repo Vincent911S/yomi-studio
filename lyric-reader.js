@@ -103,7 +103,7 @@ function renderLyricRows(song,tokenizer){
       return `<button class="lyricChar" data-char="${id}" aria-label="Study ${esc(c)}">${esc(c)}</button>`;
     }).join('')).join('');
     const romaji=manual.length===lines.length&&manual[n]?manual[n]:parts.map(p=>p.latin).join(' ').replace(/\s+/g,' ').trim();
-    return `<div class="songLine" data-line="${n}"><div lang="ja">${japanese}</div><small lang="ja-Latn">${esc(romaji)}</small></div>`;
+    return `<div class="songLine" data-line="${n}"><div lang="ja">${japanese}</div><small lang="ja-Latn">${esc(romaji)}</small>${englishRow(line)}</div>`;
   }).join('');
   host.onclick=e=>{const b=e.target.closest('[data-char]');if(b)openCharacter(song,tokens[Number(b.dataset.char)]);};
 }
@@ -171,7 +171,7 @@ function bindLyricImport(){
   backup.onsubmit=e=>{e.preventDefault();run(backup.elements.title.value.trim());};
 }
 function attachLyricReader(song){
-  drawSavedPicks(song);renderLyricRows(song,null);bindLyricImport();bindFollow(song);
+  drawSavedPicks(song);renderLyricRows(song,null);bindLyricImport();bindFollow(song);bindEnglish(song);
   const hint=$('#readingStatus');
   loadJapaneseTokenizer().then(t=>{
     if(!hint.isConnected)return;renderLyricRows(song,t);hint.textContent='Tap a kanji to see its reading in this word.';

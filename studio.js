@@ -75,6 +75,7 @@ function unitList(){
   }).join('')}</div>`;
 }
 function draw(){
+  showBuddy();
   $('#crumb').textContent=pageNames[page];
   $('#nav').innerHTML=Object.keys(pageNames).map(k=>`<button class="${k===page?'active':''}" data-page="${k}"><span aria-hidden="true">${glyph[k]}</span>${pageNames[k]}</button>`).join('');
   if(page==='songs'){showSongs();return;}
@@ -160,6 +161,7 @@ function shuffle(array){
 }
 const currentWord=()=>session.cards[session.i];
 function showQuestion(){
+  showBuddy();
   const s=session,w=currentWord(),flash=s.mode==='flash';
   s.graded=false;s.flipped=false;
   const readings=shuffle([...new Set(curriculum.filter(v=>v.level===w.level&&v.reading!==w.reading).map(v=>v.reading))]).slice(0,3);
@@ -191,7 +193,7 @@ function record(ok){
     if(!s.lyric&&!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
     if(openLevel()>beforeLevel){selected=openLevel();state.selected=selected;}
   }
-  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();if(!s.lyric)draw();
+  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();if(!s.lyric)draw();showBuddy(ok?'Nice reading!':'Let’s try it again.');
   if(flash){advance();return;}
   document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;b.classList.toggle('correct',b.dataset.answer===w.reading);});
   $('#feedback').innerHTML=`<div class="result"><strong>${ok?'Correct!':'Reading: '+w.reading}</strong><span>${xp?'+'+xp+' XP':''} ${s.combo>=2?' · '+s.combo+' combo':''}</span></div><p class="detail"><b lang="ja">${w.word}（${w.reading}）</b> · ${w.meaning}</p>${example(w)}<button class="btn wide" data-next>${s.i===s.cards.length-1?'Finish quiz':'Next word'}</button>`;
@@ -211,6 +213,7 @@ document.addEventListener('click',e=>{
   else if('addSong' in d)songEditor(false);
   else if('editSong' in d)songEditor(true);
   else if(d.songMode)startSongPractice(d.songMode);
+  else if(d.equip)equipBuddy(d.equip);
   else if(d.pack!==undefined)visitShop(PACKS[Number(d.pack)]);
   else if(d.route!==undefined){route=routes[Number(d.route)];state.route=route.name;page='desk';save();draw();window.scrollTo(0,0);}
   else if(d.level!==undefined){route=undefined;state.route=null;selected=Number(d.level);state.selected=selected;bankLevel=levels[selected];save();draw();}

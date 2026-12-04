@@ -78,7 +78,7 @@ function showSongs(){
     ${track?`<div id="spotifyMount"></div><a class="link" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/track/${track}">Open track in Spotify</a>`:''}
     <p id="syncNote" aria-live="polite">${song.times?.length?'Timed lyrics · press play in Spotify':'Untimed lyrics · use the line controls'}</p>
     <div class="actions"><button id="previousLyric" class="outline">Previous line</button><button id="nextLyric" class="outline">Next line</button>${song.times?.length?'<button id="resumeLyrics" class="link">Resume sync</button>':'<button id="resumeLyrics" hidden></button>'}<label><input type="checkbox" id="followLines" checked> Auto-scroll</label></div>
-    <div id="lyricRows" class="lyricReader"></div><small id="readingStatus">Loading Japanese readings…</small><div id="savedLyricPicks"></div>
+    <div id="englishControls" class="englishControls" role="status"></div><div id="lyricRows" class="lyricReader"></div><small id="readingStatus">Loading Japanese readings…</small><div id="savedLyricPicks"></div>
     ${song.lyricsSource?'<small>Lyrics from LRCLIB</small>':''}
     ${song.id==='sakura'?'<small>Traditional song · opening excerpt, modern spelling. Recordings may use a different verse.</small>':''}</div>
     <div class="sectionhead"><h2>Words in this excerpt</h2><small>${words.length} words</small></div>

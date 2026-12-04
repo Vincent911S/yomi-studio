@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yomi Studio · Japanese practice</title><style>*{box-sizing:border-box} :root{--ink:#252d46;--red:#ab4539;--bg:#fafaf7;--line:#dcddd5;--muted:#646963;--serif:Georgia,'Yu Mincho',serif}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Segoe UI',Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #cd8652;outline-offset:3px}aside{position:fixed;inset:0 auto 0 0;width:216px;background:#222a42;color:#faf8ef;padding:35px 18px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;margin:0 6px 50px;font:25px var(--serif);letter-spacing:-1px}.brand b{background:#ae5145;border:1px solid #d48372;box-shadow:inset 0 0 0 3px #ae5145,inset 0 0 0 4px #d48372;font:27px/40px var(--serif);width:40px;text-align:center}.navlabel,.eyebrow{font:600 11px/1.5 'Segoe UI',sans-serif;letter-spacing:1.8px}.navlabel{color:#b6bac6;margin:0 14px 12px}nav button{display:flex;align-items:center;gap:12px;text-align:left;width:100%;border:0;background:none;color:#cfd2db;border-radius:6px;padding:12px 14px;margin-bottom:6px;font-size:15px}nav button.active{background:#3c435b;color:white;box-shadow:inset 3px 0 #d88972}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}footer{margin-top:auto;border-top:1px solid #44495b;padding:20px 4px 0;display:flex;align-items:center;gap:12px}small{display:block;font-size:13px;color:var(--muted)}footer small{color:#bdc0cb}.avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#e3d6be;color:#303344;font:20px var(--serif)}main{margin-left:216px}header{padding:17px 4.5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}header i{font-style:normal;padding:0 10px;color:#999}header strong{color:var(--ink);font-weight:500}.date{display:flex;gap:8px;align-items:center}#view{max-width:1500px;margin:auto;padding:28px 4.5% 60px}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 30px/1.18 var(--serif)}h1{font-size:clamp(36px,3vw,52px);letter-spacing:-1.7px}h2{font-size:26px;letter-spacing:-.6px}h3{font-size:22px}.intro{margin:5px 0 22px;color:var(--muted)}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #cfcebf;border-radius:9px;background:#f1ecdc;min-height:246px;display:flex;align-items:center}.hero canvas{position:absolute;right:0;top:0;width:52%;height:100%;z-index:-1}.heroText{padding:28px 3.3%;width:55%}.eyebrow{color:var(--red);display:flex;align-items:center;gap:8px}.hero h2{font-size:clamp(32px,3vw,49px);margin:10px 0}.hero p{color:#525750;max-width:390px;font-size:15px}.btn{background:var(--red);border:1px solid var(--red);color:white;padding:10px 19px;border-radius:5px;font-weight:600;display:inline-flex;align-items:center;gap:8px}.hero .btn{margin:17px 0 0}.meta{font-size:13px;color:#606659;margin-left:12px}.cols{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;margin:20px 0}.panel,.path{background:#fff;border:1px solid var(--line);border-radius:8px}.panel{padding:21px 24px}.panelTitle{display:flex;align-items:center;justify-content:space-between;gap:10px}.panelTitle svg{color:#7a7d77}.wordRow{display:flex;align-items:center;gap:22px;margin:18px 0 13px}.tile{display:grid;place-items:center;background-color:#f5f2e7;background-image:linear-gradient(90deg,transparent 49.4%,#dedacc 50%,transparent 50.6%),linear-gradient(transparent 49.4%,#dedacc 50%,transparent 50.6%);border:1px solid #dcd8c9;border-radius:5px;min-width:88px;height:80px;font:36px var(--serif)}.jp{font-family:'Yu Mincho','Noto Serif JP',serif}.wordRow strong{font-size:19px}.sample{border-top:1px solid var(--line);padding-top:12px;font-size:17px}.sample small{margin-top:4px}.meter{height:7px;border-radius:6px;background:#e8e9e2;overflow:hidden;margin:9px 0 16px}.meter b{display:block;background:#77836a;height:100%}.goal{margin:21px 0 0;display:flex;justify-content:space-between;font-size:14px}.stats{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:12px}.stats b{font:25px var(--serif);display:block}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:26px 0 13px}.pathgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.path{padding:15px;display:flex;flex-direction:column;gap:6px}.path.current{border-color:#bcb5a2;background:#f7f5ed}.path .mark{font:23px var(--serif);color:#7c816f}.pill{font-size:12px;color:#746248}.link{border:0;background:none;padding:0;color:var(--red);font-size:14px}.list{display:grid;gap:10px}.list article{padding:15px 20px}.list summary{cursor:pointer}.search{padding:10px;width:100%;border:1px solid var(--line);border-radius:5px;margin:8px 0 16px}dialog{width:min(540px,92vw);padding:28px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--bg)}dialog::backdrop{background:#1b2134aa}.question{font-size:48px;text-align:center;margin:20px 0}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}.choice{padding:12px;border:1px solid var(--line);background:white;border-radius:6px;color:var(--ink)}.choice.correct{background:#e4ecdf;border-color:#698463}.choice.wrong{background:#f8e5e1;border-color:var(--red)}.feedback{margin:14px 0}.detail{margin:12px 0}.dim{color:var(--muted)}@media(max-width:1100px){aside{width:185px}.brand{font-size:22px}main{margin-left:185px}.meta{display:block;margin:6px 0 0}.heroText{width:57%}.path{padding:12px}.panel{padding:18px}}@media(max-width:760px){aside{position:static;width:auto;padding:12px 16px;display:block}.brand{margin:0 0 10px}.brand b{line-height:30px;width:30px;font-size:21px}.navlabel,footer{display:none}nav{display:flex}nav button{justify-content:center;padding:8px 5px;margin:0;font-size:13px;gap:5px}nav button.active{box-shadow:inset 0 -2px #d88972}main{margin:0}header{padding:12px 4%}#view{padding:20px 4%}.cols{grid-template-columns:1fr}.pathgrid{grid-template-columns:1fr 1fr}.heroText{width:65%;padding:19px}.hero canvas{width:43%}.hero h2{font-size:30px}.hero p{font-size:14px}.hero{min-height:240px}.date svg{display:none}}
 </style><style>.deskTitle,.unit,.result,.actions,.filters{display:flex;align-items:center;gap:12px}.deskTitle,.result{justify-content:space-between}.xpBadge{background:#f6ecd5;border:1px solid #ddc993;border-radius:20px;padding:6px 14px;color:#725526;font-weight:650;white-space:nowrap}.actions,.filters{flex-wrap:wrap;margin:16px 0 0}.hero .btn{margin:0}.outline,.filters button{background:#fffaf0;border:1px solid #bcad96;border-radius:5px;color:var(--ink);font-weight:600;padding:10px 15px}.filters button{background:#fff;padding:6px 13px}.filters button[aria-pressed=true]{background:var(--ink);color:white}.example{border-top:1px solid var(--line);padding-top:12px}.example p{font-size:19px}.example small,.romaji{margin-top:4px}.romaji{display:block;font-size:14px;color:#795243;font-style:italic}.jlpt-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.jlpt-path .path{text-align:left;color:var(--ink)}.jlpt-path .path:disabled{color:#626760;background:#f2f3ee;cursor:default}.jlpt-path .current{border:1px solid #bd7560;box-shadow:inset 0 3px #bd7560}.level-id{font:23px Georgia,serif}.unit{padding:13px 16px}.unitNo{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#f0efe7;color:#6f644f;flex-shrink:0}.unitActions{display:flex;gap:14px;margin-left:auto}.studyFace{text-align:center;padding:18px 8px;background:#f4f1e7;border:1px solid #dad5c4;border-radius:9px}.studyFace .question{margin:8px 0}.studyFace.turned{animation:flip-in .24s ease-out}.result{color:#784f36;background:#f3eee1;padding:8px 12px;border-radius:5px}.wide{justify-content:center;width:100%;margin-top:15px}.endStamp{font-size:36px;color:#b57833}.matchBoard{display:grid;grid-template-columns:1fr 1fr;gap:10px}.matchBoard .choice{min-height:48px}.matchBoard [aria-pressed=true]{box-shadow:0 0 0 2px var(--red)}.matchBoard .correct{opacity:.65}.matchNote{min-height:28px;margin:12px 0 0}.gameLink{margin-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:3px}dialog{max-height:90dvh;overflow:auto}nav button span{width:20px;text-align:center}button:hover:not(:disabled){filter:brightness(.96)}@keyframes flip-in{from{transform:perspective(500px) rotateY(20deg);opacity:.45}to{transform:rotateY(0);opacity:1}}@media(prefers-reduced-motion:reduce){.studyFace.turned{animation:none}}@media(max-width:850px){.jlpt-path{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}.heroText{width:64%}}@media(max-width:540px){.hero canvas{width:36%}.heroText{width:74%}.xpBadge{padding:4px 9px;font-size:14px}.jlpt-path{grid-template-columns:repeat(3,minmax(0,1fr))}.sectionhead{gap:12px}.sectionhead small{text-align:right}.unitActions{flex-direction:column;gap:4px}.hero h2{font-size:30px}.hero .actions{gap:6px}.actions button{font-size:14px;padding:8px 10px}}
-.routeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.routeGrid .btn{margin-top:12px}.routeTitle{display:flex;align-items:center;gap:12px;margin:12px 0}.routeTitle .tile{min-width:50px;height:50px;font-size:25px}.topicBanner{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:1px solid #d1d4c9;border-radius:7px;background:#eef0e8;padding:15px 20px;color:var(--ink)}.topicBanner b{font-size:14px}.topicBanner strong{font:22px Georgia,serif}@media(max-width:500px){nav button{font-size:12px}nav button span{display:none}}.odds{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:13px;margin:8px 0}.pack0{background:#faf2e8}.pack1{background:#efeff7}.btn:disabled{opacity:.55;cursor:default}.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:11px}.print{display:grid;text-align:center;align-content:center;gap:4px;border:1px solid #c6cabe;border-radius:8px;background:#f2f3eb;padding:12px 5px;min-height:155px}.print b{font:38px Georgia,serif}.print span{font-size:13px}.rarity1{background:#e1efe7;border-color:#a4c8ae}.rarity2{background:#e4e9fa;border-color:#a3b1d5}.rarity3{background:linear-gradient(145deg,#ffedbb,#efd3ae,#faf1cd);border-color:#c5a563}.print.missing{background:#f3f2ee;border-style:dashed;color:#696b68}.reveal .print{animation:flip-in .35s ease-out}@media(prefers-reduced-motion:reduce){.reveal .print{animation:none}}@media(max-width:760px){nav{flex-wrap:wrap}nav button{width:auto;flex:1}}.songPanel{margin:18px 0}.songPanel iframe{display:block;width:100%;height:152px;border:0;border-radius:12px;margin:16px 0 4px}.songForm{display:grid;gap:12px;margin-top:15px}.songForm label{display:grid;gap:4px}.songForm input,.songForm textarea,#songPick{font:inherit;padding:8px;border:1px solid var(--line);border-radius:5px;max-width:100%}.songForm textarea{resize:vertical}.lyricLines{white-space:pre-wrap;font-size:25px;line-height:2.15;margin:16px 0 0;overflow-wrap:anywhere}.lyricLines rt{font-size:12px;color:#85483d}.songPanel .romaji{white-space:pre-wrap}.songPanel h2{margin-top:5px}#songError{color:var(--red)}.lyricReader{max-height:48vh;overflow:auto;overscroll-behavior:contain;margin:14px 0}.songLine{border-left:4px solid transparent;padding:9px 12px;font-size:24px;line-height:1.65}.songLine[aria-current=true]{border-color:var(--red);background:#f8efe0;font-weight:700}.songLine small{font-size:15px;color:#775541}.songLine.rest{font-size:15px;color:#777}.lyricChar{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted #988572;padding:0}.lyricChar:hover,.lyricChar:focus-visible{background:#f4ddaf}.songPanel #spotifyMount{min-height:152px}#savedLyricPicks button,#importResult button{margin:4px}.songForm [hidden]{display:none!important}#syncNote{margin-top:12px}</style></head>
-<body><aside><div class="brand"><b lang="ja">読</b><span>Yomi Studio</span></div><div class="navlabel">WORKSPACE</div><nav id="nav"></nav><footer><span class="avatar">V</span><div>Vincent<small>Personal workspace</small></div></footer></aside><main><header><span>Workspace <i>/</i> <strong id="crumb">Study desk</strong></span><span class="date" id="date"></span></header><section id="view"></section></main><dialog id="lesson" aria-label="Study session"><div id="practice"></div></dialog><script>const WORDS = [
+.routeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.routeGrid .btn{margin-top:12px}.routeTitle{display:flex;align-items:center;gap:12px;margin:12px 0}.routeTitle .tile{min-width:50px;height:50px;font-size:25px}.topicBanner{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:1px solid #d1d4c9;border-radius:7px;background:#eef0e8;padding:15px 20px;color:var(--ink)}.topicBanner b{font-size:14px}.topicBanner strong{font:22px Georgia,serif}@media(max-width:500px){nav button{font-size:12px}nav button span{display:none}}.odds{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:13px;margin:8px 0}.pack0{background:#faf2e8}.pack1{background:#efeff7}.btn:disabled{opacity:.55;cursor:default}.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:11px}.print{display:grid;text-align:center;align-content:center;gap:4px;border:1px solid #c6cabe;border-radius:8px;background:#f2f3eb;padding:12px 5px;min-height:155px}.print b{font:38px Georgia,serif}.print span{font-size:13px}.rarity1{background:#e1efe7;border-color:#a4c8ae}.rarity2{background:#e4e9fa;border-color:#a3b1d5}.rarity3{background:linear-gradient(145deg,#ffedbb,#efd3ae,#faf1cd);border-color:#c5a563}.print.missing{background:#f3f2ee;border-style:dashed;color:#696b68}.reveal .print{animation:flip-in .35s ease-out}@media(prefers-reduced-motion:reduce){.reveal .print{animation:none}}@media(max-width:760px){nav{flex-wrap:wrap}nav button{width:auto;flex:1}}.songPanel{margin:18px 0}.songPanel iframe{display:block;width:100%;height:152px;border:0;border-radius:12px;margin:16px 0 4px}.songForm{display:grid;gap:12px;margin-top:15px}.songForm label{display:grid;gap:4px}.songForm input,.songForm textarea,#songPick{font:inherit;padding:8px;border:1px solid var(--line);border-radius:5px;max-width:100%}.songForm textarea{resize:vertical}.lyricLines{white-space:pre-wrap;font-size:25px;line-height:2.15;margin:16px 0 0;overflow-wrap:anywhere}.lyricLines rt{font-size:12px;color:#85483d}.songPanel .romaji{white-space:pre-wrap}.songPanel h2{margin-top:5px}#songError{color:var(--red)}.lyricReader{max-height:48vh;overflow:auto;overscroll-behavior:contain;margin:14px 0}.songLine{border-left:4px solid transparent;padding:9px 12px;font-size:24px;line-height:1.65}.songLine[aria-current=true]{border-color:var(--red);background:#f8efe0;font-weight:700}.songLine small{font-size:15px;color:#775541}.songLine.rest{font-size:15px;color:#777}.lyricChar{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted #988572;padding:0}.lyricChar:hover,.lyricChar:focus-visible{background:#f4ddaf}.songPanel #spotifyMount{min-height:152px}#savedLyricPicks button,#importResult button{margin:4px}.songForm [hidden]{display:none!important}#syncNote{margin-top:12px}.buddySlot{display:flex;align-items:center;gap:5px;margin-left:auto;margin-right:12px}.buddySlot[hidden]{display:none}.chibiArt{width:88px;height:auto;object-fit:contain}.buddySlot img{width:45px}.buddySlot strong{font-size:13px}.buddySlot small{font-size:12px}.lessonBuddy{justify-content:flex-end;margin:0 0 12px}.buddyPortrait.silhouette img{filter:brightness(0);opacity:.14}.print .outline{margin:4px auto;padding:4px 12px;font-size:13px}.englishControls{font-size:13px;color:var(--muted);margin-top:12px}.englishControls button{margin-left:8px}.songLine .englishLine{font:15px/1.45 "Segoe UI",sans-serif;color:var(--ink);margin:4px 0}.englishLine:empty{display:none}@media(max-width:600px){header .buddySlot span{display:none}header .buddySlot{margin-right:4px}}</style></head>
+<body><aside><div class="brand"><b lang="ja">読</b><span>Yomi Studio</span></div><div class="navlabel">WORKSPACE</div><nav id="nav"></nav><footer><span class="avatar">V</span><div>Vincent<small>Personal workspace</small></div></footer></aside><main><header><span>Workspace <i>/</i> <strong id="crumb">Study desk</strong></span><div class="buddySlot" data-buddy-slot hidden></div><span class="date" id="date"></span></header><section id="view"></section></main><dialog id="lesson" aria-label="Study session"><div class="buddySlot lessonBuddy" data-buddy-slot hidden></div><div id="practice"></div></dialog><script>const WORDS = [
   {
     "word": "予定",
     "reading": "よてい",
@@ -1043,6 +1043,115 @@
     ['Reporting progress','進捗 前提 懸念 根拠 方策 打開']
   ]}
 ];
+</script><script>const CHIBIS=[
+  ['Rain frog','#83bda4','frog','💧'],['Mountain bear','#be9b83','bear','🏔️'],['River otter','#bf9273','otter','🐚'],['Flower bunny','#e7b4be','rabbit','🌼'],['Cloud lamb','#c4cedd','sheep','☁️'],
+  ['Sakura fox','#eda6ad','fox','🌸'],['Bamboo panda','#95b79a','panda','🎋'],['Lantern firefly','#789488','bug','✨'],['Camellia cat','#cc9da9','cat','🌺'],
+  ['Moon rabbit','#aaa4cf','rabbit','🌙'],['Maple tanuki','#c59679','tanuki','🍁'],['Star kitten','#89a8c5','cat','⭐'],['Ember phoenix','#ee976f','bird','🔥'],['Jade kirin','#8dbca8','kirin','🌟']
+];
+const buddyArt=new Map();
+function buddyImage(i){
+  if(buddyArt.has(i))return buddyArt.get(i);
+  const [,coat,kind,charm]=CHIBIS[i],c=document.createElement('canvas');c.width=120;c.height=112;
+  const g=c.getContext('2d');g.scale(2,2);g.lineWidth=1.1;g.lineJoin='round';
+  const ink='#51434e',cream='#fff0d6';
+  function oval(x,y,a,b,color,edge=true){g.beginPath();g.ellipse(x,y,a,b,0,0,Math.PI*2);g.fillStyle=color;g.fill();if(edge){g.strokeStyle=ink;g.stroke();}}
+  function poly(points,color){g.beginPath();points.forEach(([x,y],j)=>j?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.fillStyle=color;g.fill();g.strokeStyle=ink;g.stroke();}
+  oval(30,50,18,2,'#50405b22',false);
+  if(kind==='bug'){oval(13,35,8,6,'#d8efea');oval(47,35,8,6,'#d8efea');}
+  if(['cat','fox','otter','tanuki','kirin'].includes(kind))oval(44,39,8,5,coat);
+  if(kind==='bird')poly([[36,43],[47,35],[49,25],[52,30],[54,20],[56,32],[50,43],[39,46]],'#f9c365');
+  oval(30,39,13,11,coat);oval(30,40,7,7,cream,false);oval(21,47,5,3,coat);oval(39,47,5,3,coat);
+  oval(17,38,4,5,coat);oval(43,38,4,5,coat);
+  for(const x of [18,42]){
+    if(kind==='rabbit'){oval(x,12,4,10,coat);oval(x,11,1.8,6,'#df98aa',false);}
+    else if(['cat','fox','kirin','tanuki'].includes(kind)){poly([[x-6,22],[x-3,6],[x+7,19]],coat);poly([[x-3,17],[x-2,11],[x+2,16]],'#e3a3a8');}
+    else if(kind!=='bird')oval(x,16,6,6,kind==='panda'?ink:coat);
+  }
+  oval(30,26,20,15,coat);oval(30,30,15,10,cream,false);
+  if(kind==='sheep')for(const [x,y] of [[15,19],[20,15],[26,13],[32,14],[38,15],[43,19]])oval(x,y,5,4,'#fff9e9',false);
+  for(const x of [23,36]){
+    if(['panda','tanuki'].includes(kind))oval(x,27,5,4,'#897680',false);
+    oval(x,27,1.9,2.6,ink,false);oval(x-.5,26,.7,.7,'white',false);
+    oval(x+(x<30?-4:4),32,2.2,1.1,'#e89ca9',false);
+  }
+  if(kind==='bird')poly([[27,30],[33,30],[30,34]],'#f0aa52');
+  else{g.beginPath();g.moveTo(27,31);g.quadraticCurveTo(30,35,33,31);g.strokeStyle=ink;g.stroke();}
+  if(kind==='kirin')poly([[26,16],[30,2],[33,15]],'#edcd87');
+  g.font='11px "Segoe UI Emoji",sans-serif';g.fillText(charm,35,19);
+  const image=c.toDataURL();buddyArt.set(i,image);return image;
+}
+function buddyIcon(i){return '<img class="chibiArt" src="'+buddyImage(i)+'" alt="'+CHIBIS[i][0]+'">';}
+function equippedIndex(){return printCatalog.findIndex(p=>p.word===state.buddy);}
+function showBuddy(message=''){
+  const i=equippedIndex();
+  for(const el of document.querySelectorAll('[data-buddy-slot]')){
+    el.hidden=i<0;
+    if(i<0){el.replaceChildren();continue;}
+    el.innerHTML=buddyIcon(i)+'<span><strong>'+CHIBIS[i][0]+'</strong><small>'+(message||'Studying with you')+'</small></span>';
+    if(message&&!matchMedia('(prefers-reduced-motion: reduce)').matches)el.querySelector('img').animate([{transform:'translateY(0)'},{transform:'translateY(-5px)'},{transform:'translateY(0)'}],{duration:360});
+  }
+}
+function equipBuddy(word){
+  if(!printCatalog.some(p=>p.word===word)||!chest.copies[word])return;
+  state.buddy=state.buddy===word?null:word;save();paintShop();showBuddy();
+}
+</script><script>const starterEnglish=new Map([['桜 さくら','Cherry blossoms, cherry blossoms.'],['弥生の空は','The sky in the third lunar month…']]);
+let englishJob=0;
+function englishCache(line){
+  if(starterEnglish.has(line))return starterEnglish.get(line);
+  try{return localStorage.getItem('yomi-english-v1:'+line)||'';}catch{return '';}
+}
+function englishRow(line){
+  const value=englishCache(line);
+  return '<small class="englishLine" lang="en">'+safeSongText(value)+'</small>';
+}
+async function onlineEnglish(line){
+  if(new TextEncoder().encode(line).length>500)throw Error('This line exceeds the online translator’s length limit.');
+  const url=new URL('https://api.mymemory.translated.net/get');
+  url.searchParams.set('q',line);url.searchParams.set('langpair','ja|en');
+  const res=await fetch(url,{signal:AbortSignal.timeout(12000)});
+  if(!res.ok)throw Error('The online translator is unavailable.');
+  const data=await res.json();
+  if(Number(data.responseStatus)!==200||data.quotaFinished||!data.responseData?.translatedText)throw Error('The online translator is unavailable or has reached its quota.');
+  const decoder=document.createElement('textarea');decoder.innerHTML=data.responseData.translatedText;
+  return decoder.value;
+}
+function bindEnglish(song){
+  const job=++englishJob,host=$('#lyricRows'),controls=$('#englishControls');
+  const lines=song.lines.split(/\r?\n/),unique=[...new Set(lines.filter(l=>l.trim()))];
+  const english=new Map(unique.map(l=>[l,englishCache(l)]));
+  function refresh(){
+    host.querySelectorAll('.englishLine').forEach(el=>{el.textContent=english.get(lines[Number(el.parentNode.dataset.line)])||'';});
+  }
+  async function run(remote=false){
+    controls.replaceChildren();let translator,failed='';
+    const active=()=>job===englishJob&&host.isConnected;
+    const missing=unique.filter(l=>!english.get(l));
+    if(!missing.length){refresh();return;}
+    try{
+      if(!remote){
+        if(!window.Translator)throw Error('On-device translation is unavailable.');
+        translator=await window.Translator.create({sourceLanguage:'ja',targetLanguage:'en'});
+      }
+      controls.textContent='Translating lines into English…';
+      for(const l of missing){
+        if(!active())return;
+        const value=/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(l)?(remote?await onlineEnglish(l):await translator.translate(l)):l;
+        english.set(l,value);try{localStorage.setItem('yomi-english-v1:'+l,value);}catch{}
+        if(active())refresh();
+      }
+    }catch(e){failed=e.message;}finally{translator?.destroy();if(active()){controls.replaceChildren();if(failed&&!remote&&song.lyricsSource==='LRCLIB'){void run(true);}else if(failed)buttons(failed);else controls.textContent='English · machine translation';}}
+  }
+  function buttons(message){
+    controls.textContent=message+' ';
+    if(window.Translator){const b=document.createElement('button');b.className='link';b.textContent='Translate on device';b.onclick=()=>run();controls.append(b);}
+    const web=document.createElement('button');web.className='link';web.textContent='Translate lines with MyMemory';web.onclick=()=>run(true);controls.append(web);
+  }
+  if(unique.every(l=>english.get(l))){refresh();return;}
+  if(window.Translator)run();
+  else if(song.lyricsSource==='LRCLIB')run(true);
+  else buttons('English translation');
+}
 </script><script>const PACKS = [
   {name:'Festival pack',price:30,size:3,odds:[65,25,9,1],mark:'祭'},
   {name:'Moonlight pack',price:75,size:5,odds:[40,38,18,4],mark:'月'}
@@ -1100,16 +1209,17 @@ async function chestTransaction(pack){
   });
 }
 function collectible(p,quantity,reveal=false){
-  return `<article class="print rarity${p.tier} ${quantity?'owned':'missing'}"><small>${RARITIES[p.tier]}</small><b lang="ja">${quantity?p.word:'？'}</b><span>${quantity?p.kana:'Uncollected'}</span><strong>${quantity?p.name:'Hidden card'}</strong>${quantity&&!reveal?'<small>×'+quantity+' owned</small>':''}</article>`;
+  const i=printCatalog.indexOf(p),equipped=state.buddy===p.word;
+  return `<article class="print rarity${p.tier} ${quantity?'owned':'missing'}"><small>${RARITIES[p.tier]}</small><div class="buddyPortrait ${quantity?'':'silhouette'}">${buddyIcon(i)}</div><strong>${quantity?CHIBIS[i][0]:'Mystery companion'}</strong><span>${quantity?p.word+' · '+p.kana:'Uncollected'}</span>${quantity&&!reveal?`<small>×${quantity} owned</small><button class="outline" data-equip="${p.word}" aria-pressed="${equipped}">${equipped?'Unequip':'Equip'}</button>`:''}</article>`;
 }
 function paintShop(){
   const balance=Math.max(0,state.xp-chest.spent);
-  $('#view').innerHTML=`<div class="deskTitle"><div><h1>Card shop</h1><p class="intro">Spend study XP on collectible Japanese prints.</p></div><span class="xpBadge">✦ ${balance} XP available</span></div><div class="routeGrid">${PACKS.map((p,i)=>`<article class="panel pack pack${i}"><div class="eyebrow">${p.size} CARDS</div><div class="routeTitle"><span class="tile">${p.mark}</span><h2>${p.name}</h2></div><small>Chance per card</small><div class="odds">${p.odds.map((o,j)=>'<span>'+RARITIES[j]+' '+o+'%</span>').join('')}</div><button class="btn" data-pack="${i}" ${shopBusy||balance<p.price?'disabled':''}>Open for ${p.price} XP</button></article>`).join('')}</div><p role="status">${shopMessage}</p>${chest.latest.length?`<div class="sectionhead"><h2>Latest pulls</h2></div><div class="prints reveal">${chest.latest.map(w=>collectible(printCatalog.find(p=>p.word===w),1,true)).join('')}</div>`:''}<div class="sectionhead"><h2>Your collection</h2><small>${Object.keys(chest.copies).length} / ${printCatalog.length} collected</small></div><div class="prints">${printCatalog.map(p=>collectible(p,chest.copies[p.word]||0)).join('')}</div>`;
+  $('#view').innerHTML=`<div class="deskTitle"><div><h1>Card shop</h1><p class="intro">Open packs with study XP. Equip a chibi to join your study sessions.</p></div><span class="xpBadge">✦ ${balance} XP available</span></div><div class="routeGrid">${PACKS.map((p,i)=>`<article class="panel pack pack${i}"><div class="eyebrow">${p.size} CARDS</div><div class="routeTitle"><span class="tile">${p.mark}</span><h2>${p.name}</h2></div><small>Chance per card</small><div class="odds">${p.odds.map((o,j)=>'<span>'+RARITIES[j]+' '+o+'%</span>').join('')}</div><button class="btn" data-pack="${i}" ${shopBusy||balance<p.price?'disabled':''}>Open for ${p.price} XP</button></article>`).join('')}</div><p role="status">${shopMessage}</p>${chest.latest.length?`<div class="sectionhead"><h2>Latest pulls</h2></div><div class="prints reveal">${chest.latest.map(w=>collectible(printCatalog.find(p=>p.word===w),1,true)).join('')}</div>`:''}<div class="sectionhead"><h2>Your companions</h2><small>${Object.keys(chest.copies).length} / ${printCatalog.length} collected</small></div><div class="prints">${printCatalog.map(p=>collectible(p,chest.copies[p.word]||0)).join('')}</div>`;
 }
 async function visitShop(pack){
   if(shopBusy)return;
   shopBusy=true;shopMessage='';paintShop();
-  try{chest=await chestTransaction(pack);if(pack)shopMessage=pack.name+' opened.';}
+  try{chest=await chestTransaction(pack);if(pack){shopMessage=pack.name+' opened.';if(!Object.hasOwn(state,'buddy')){state.buddy=chest.latest[0];save();showBuddy();}}}
   catch(e){shopMessage=e?.message?.startsWith('Earn a little')?e.message:'Collection storage is unavailable. No XP was spent.';}
   finally{shopBusy=false;if(page==='shop')paintShop();}
 }
@@ -1218,7 +1328,7 @@ function renderLyricRows(song,tokenizer){
       return `<button class="lyricChar" data-char="${id}" aria-label="Study ${esc(c)}">${esc(c)}</button>`;
     }).join('')).join('');
     const romaji=manual.length===lines.length&&manual[n]?manual[n]:parts.map(p=>p.latin).join(' ').replace(/\s+/g,' ').trim();
-    return `<div class="songLine" data-line="${n}"><div lang="ja">${japanese}</div><small lang="ja-Latn">${esc(romaji)}</small></div>`;
+    return `<div class="songLine" data-line="${n}"><div lang="ja">${japanese}</div><small lang="ja-Latn">${esc(romaji)}</small>${englishRow(line)}</div>`;
   }).join('');
   host.onclick=e=>{const b=e.target.closest('[data-char]');if(b)openCharacter(song,tokens[Number(b.dataset.char)]);};
 }
@@ -1286,7 +1396,7 @@ function bindLyricImport(){
   backup.onsubmit=e=>{e.preventDefault();run(backup.elements.title.value.trim());};
 }
 function attachLyricReader(song){
-  drawSavedPicks(song);renderLyricRows(song,null);bindLyricImport();bindFollow(song);
+  drawSavedPicks(song);renderLyricRows(song,null);bindLyricImport();bindFollow(song);bindEnglish(song);
   const hint=$('#readingStatus');
   loadJapaneseTokenizer().then(t=>{
     if(!hint.isConnected)return;renderLyricRows(song,t);hint.textContent='Tap a kanji to see its reading in this word.';
@@ -1372,7 +1482,7 @@ function showSongs(){
     ${track?`<div id="spotifyMount"></div><a class="link" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/track/${track}">Open track in Spotify</a>`:''}
     <p id="syncNote" aria-live="polite">${song.times?.length?'Timed lyrics · press play in Spotify':'Untimed lyrics · use the line controls'}</p>
     <div class="actions"><button id="previousLyric" class="outline">Previous line</button><button id="nextLyric" class="outline">Next line</button>${song.times?.length?'<button id="resumeLyrics" class="link">Resume sync</button>':'<button id="resumeLyrics" hidden></button>'}<label><input type="checkbox" id="followLines" checked> Auto-scroll</label></div>
-    <div id="lyricRows" class="lyricReader"></div><small id="readingStatus">Loading Japanese readings…</small><div id="savedLyricPicks"></div>
+    <div id="englishControls" class="englishControls" role="status"></div><div id="lyricRows" class="lyricReader"></div><small id="readingStatus">Loading Japanese readings…</small><div id="savedLyricPicks"></div>
     ${song.lyricsSource?'<small>Lyrics from LRCLIB</small>':''}
     ${song.id==='sakura'?'<small>Traditional song · opening excerpt, modern spelling. Recordings may use a different verse.</small>':''}</div>
     <div class="sectionhead"><h2>Words in this excerpt</h2><small>${words.length} words</small></div>
@@ -1493,6 +1603,7 @@ function unitList(){
   }).join('')}</div>`;
 }
 function draw(){
+  showBuddy();
   $('#crumb').textContent=pageNames[page];
   $('#nav').innerHTML=Object.keys(pageNames).map(k=>`<button class="${k===page?'active':''}" data-page="${k}"><span aria-hidden="true">${glyph[k]}</span>${pageNames[k]}</button>`).join('');
   if(page==='songs'){showSongs();return;}
@@ -1578,6 +1689,7 @@ function shuffle(array){
 }
 const currentWord=()=>session.cards[session.i];
 function showQuestion(){
+  showBuddy();
   const s=session,w=currentWord(),flash=s.mode==='flash';
   s.graded=false;s.flipped=false;
   const readings=shuffle([...new Set(curriculum.filter(v=>v.level===w.level&&v.reading!==w.reading).map(v=>v.reading))]).slice(0,3);
@@ -1609,7 +1721,7 @@ function record(ok){
     if(!s.lyric&&!before&&complete(s.unit)){s.newUnit=true;xp+=25;}
     if(openLevel()>beforeLevel){selected=openLevel();state.selected=selected;}
   }
-  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();if(!s.lyric)draw();
+  state.logs.push({t:now,ok,mode:s.mode});s.right+=Number(ok);state.xp+=xp;s.xp+=xp;save();if(!s.lyric)draw();showBuddy(ok?'Nice reading!':'Let’s try it again.');
   if(flash){advance();return;}
   document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;b.classList.toggle('correct',b.dataset.answer===w.reading);});
   $('#feedback').innerHTML=`<div class="result"><strong>${ok?'Correct!':'Reading: '+w.reading}</strong><span>${xp?'+'+xp+' XP':''} ${s.combo>=2?' · '+s.combo+' combo':''}</span></div><p class="detail"><b lang="ja">${w.word}（${w.reading}）</b> · ${w.meaning}</p>${example(w)}<button class="btn wide" data-next>${s.i===s.cards.length-1?'Finish quiz':'Next word'}</button>`;
@@ -1629,6 +1741,7 @@ document.addEventListener('click',e=>{
   else if('addSong' in d)songEditor(false);
   else if('editSong' in d)songEditor(true);
   else if(d.songMode)startSongPractice(d.songMode);
+  else if(d.equip)equipBuddy(d.equip);
   else if(d.pack!==undefined)visitShop(PACKS[Number(d.pack)]);
   else if(d.route!==undefined){route=routes[Number(d.route)];state.route=route.name;page='desk';save();draw();window.scrollTo(0,0);}
   else if(d.level!==undefined){route=undefined;state.route=null;selected=Number(d.level);state.selected=selected;bankLevel=levels[selected];save();draw();}
