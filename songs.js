@@ -72,15 +72,19 @@ function showSongs(){
   const song=selectedSong(),esc=safeSongText;
   const words=lyricWords(song),track=/^[a-zA-Z0-9]{22}$/.test(song.track)?song.track:'';
   $('#view').innerHTML=`<h1>Song study</h1><p class="intro">Listen for a line you recognize, then practice reading it.</p>
-    <div class="actions"><label>Song <select id="songPick">${songShelf().map(s=>`<option value="${esc(s.id)}" ${s.id===song.id?'selected':''}>${esc(s.title)}</option>`).join('')}</select></label><button class="btn" data-add-song>Add a song</button></div>
+    <div class="panel songForm"><label>Import lyrics from Spotify<input id="trackImport" placeholder="Paste a Spotify track link"></label><div id="importResult" aria-live="polite"></div><form id="titleLookup" hidden><label>Search by song title<input name="title" required></label><button class="outline">Find lyrics</button></form></div>
+    <div class="actions"><label>Song <select id="songPick">${songShelf().map(s=>`<option value="${esc(s.id)}" ${s.id===song.id?'selected':''}>${esc(s.title)}</option>`).join('')}</select></label><button class="btn" data-add-song>Add lyrics manually</button></div>
     <div class="panel songPanel"><div class="eyebrow">LISTEN & READ</div><h2>${esc(song.title)}</h2>
-    ${track?`<iframe title="Spotify track player" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/track/${track}"></iframe><a class="link" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/track/${track}">Open track in Spotify</a>`:''}
-    <div class="lyricLines" lang="ja">${lyricParts(song).map(p=>p.entry&&p.text?`<ruby>${esc(p.text)}<rt>${esc(p.entry.reading)}</rt></ruby>`:esc(p.text)).join('')}</div>
-    ${song.guide?`<p class="romaji">${esc(song.guide)}</p>`:''}
+    ${track?`<div id="spotifyMount"></div><a class="link" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/track/${track}">Open track in Spotify</a>`:''}
+    <p id="syncNote" aria-live="polite">${song.times?.length?'Timed lyrics · press play in Spotify':'Untimed lyrics · use the line controls'}</p>
+    <div class="actions"><button id="previousLyric" class="outline">Previous line</button><button id="nextLyric" class="outline">Next line</button>${song.times?.length?'<button id="resumeLyrics" class="link">Resume sync</button>':'<button id="resumeLyrics" hidden></button>'}<label><input type="checkbox" id="followLines" checked> Auto-scroll</label></div>
+    <div id="lyricRows" class="lyricReader"></div><small id="readingStatus">Loading Japanese readings…</small><div id="savedLyricPicks"></div>
+    ${song.lyricsSource?'<small>Lyrics from LRCLIB</small>':''}
     ${song.id==='sakura'?'<small>Traditional song · opening excerpt, modern spelling. Recordings may use a different verse.</small>':''}</div>
     <div class="sectionhead"><h2>Words in this excerpt</h2><small>${words.length} words</small></div>
     <div class="list">${words.map(w=>`<div class="panel unit"><strong lang="ja">${esc(w.word)}</strong><span>${esc(w.reading)}${' · '+esc(w.latin||songRomaji(w.reading))}</span><small>${esc(w.meaning)}</small></div>`).join('')||'<p>Add a word and its reading below to start practicing this excerpt.</p>'}</div>
     <div class="actions"><button class="btn" data-song-mode="quiz" ${words.length?'':'disabled'}>Quiz these readings</button><button class="outline" data-song-mode="flash" ${words.length?'':'disabled'}>Study flashcards</button>${song.id!=='sakura'?'<button class="link" data-edit-song>Edit song or add a reading</button>':''}</div>`;
+  attachLyricReader(song);
   $('#songPick').onchange=e=>{songId=e.target.value;showSongs();};
 }
 function songEditor(edit){
@@ -88,7 +92,7 @@ function songEditor(edit){
   $('#practice').innerHTML=`<div class="panelTitle"><h2>${edit?'Edit song':'Add a song'}</h2><button class="link" data-close>Close</button></div><form id="songForm" class="songForm">
   <label>Song title<input name="title" required maxlength="100" value="${esc(s.title)}"></label>
   <label>Spotify track link or URI<input name="track" placeholder="https://open.spotify.com/track/…" value="${s.track?'https://open.spotify.com/track/'+s.track:''}"></label>
-  <label>Japanese excerpt<textarea name="lines" rows="3" required maxlength="1200" placeholder="Paste the lines you want to learn">${esc(s.lines)}</textarea></label>
+  <label>Japanese excerpt<textarea name="lines" rows="3" required maxlength="65000" placeholder="Paste the lines you want to learn">${esc(s.lines)}</textarea></label>
   <label>Line romaji (optional)<input name="guide" maxlength="2000" value="${esc(s.guide)}"></label>
   <label>Extra readings (optional)<small>One per line: word | hiragana | meaning. Use this for a word we missed or a reading specific to this song.</small><textarea name="terms" rows="3" placeholder="景色 | けしき | scenery">${esc(s.terms.map(w=>[w.word,w.reading,w.meaning].join(' | ')).join('\n'))}</textarea></label>
   <small>Spotify supplies the player. Paste the excerpt yourself. Your songs are saved in this browser.</small><p id="songError" role="alert"></p><button class="btn">Save song</button></form>`;
@@ -104,13 +108,13 @@ function songEditor(edit){
       if(fields.length!==3||!lines.includes(fields[0])||! /^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}々ー]+$/u.test(fields[0])||! /^[ぁ-ゖー]+$/.test(fields[1])||!fields[2])return error('Each extra reading needs a word from the excerpt, hiragana, and a meaning separated by |.');
       terms.push({word:fields[0],reading:fields[1],meaning:fields[2]});
     }
-    const record={id:edit?s.id:crypto.randomUUID(),title:val('title'),track:track||'',lines,guide:val('guide'),terms};
+    const record={...(edit && lines===s.lines && track===(s.track||null)?{times:s.times,lyricsSource:s.lyricsSource}:{}),id:edit?s.id:crypto.randomUUID(),title:val('title'),track:track||'',lines,guide:val('guide'),terms};
     state.songs=[...(state.songs||[]).filter(old=>old.id!==record.id),record];songId=record.id;save();$('#lesson').close();showSongs();
   };
 }
-function startSongPractice(mode){
+function startSongPractice(mode,selection){
   const song=selectedSong();
-  const cards=lyricWords(song).map(w=>{
+  const cards=(selection||lyricWords(song)).map(w=>{
     const line=song.lines.split('\n').find(l=>l.includes(w.word))||w.word;
     return {word:w.word,reading:w.reading,meaning:safeSongText(w.meaning),sentence:safeSongText(line),kana:w.reading,romaji:w.latin||songRomaji(w.reading),english:'',level:vocabulary.get(w.word)?.level||'N5',topic:'Song study'};
   }).sort((a,b)=>Number(passed(a))-Number(passed(b))||card(a).due-card(b).due);
